@@ -3,11 +3,15 @@
   "versions": [
     {
       "patches": "*",
-      "onModifySpAPriority": 5,
       "flags": {},
       "name": "Hadron Engine",
       "rating": 4.5,
       "num": 289,
+      "handlers": {
+        "onModifySpA": {
+          "priority": 5
+        }
+      },
       "shortDesc": "On switch-in, summons Electric Terrain. During Electric Terrain, Sp. Atk is 1.3333×."
     }
   ]

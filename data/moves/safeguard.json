@@ -17,8 +17,12 @@
       "sideCondition": "safeguard",
       "condition": {
         "duration": 5,
-        "onSideResidualOrder": 26,
-        "onSideResidualSubOrder": 3
+        "handlers": {
+          "onSideResidual": {
+            "order": 26,
+            "subOrder": 3
+          }
+        }
       },
       "target": "allySide",
       "type": "Normal",

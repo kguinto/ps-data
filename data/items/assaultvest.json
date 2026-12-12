@@ -8,9 +8,13 @@
       "fling": {
         "basePower": 80
       },
-      "onModifySpDPriority": 1,
       "num": 640,
       "gen": 6,
+      "handlers": {
+        "onModifySpD": {
+          "priority": 1
+        }
+      },
       "shortDesc": "Holder's Sp. Def is 1.5×, but it can only select damaging moves."
     }
   ]

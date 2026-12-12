@@ -9,9 +9,13 @@
         "basePower": 70,
         "status": "psn"
       },
-      "onBasePowerPriority": 15,
       "num": 245,
       "gen": 2,
+      "handlers": {
+        "onBasePower": {
+          "priority": 15
+        }
+      },
       "shortDesc": "Holder's Poison-type attacks have 1.2× power."
     }
   ]

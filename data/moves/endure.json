@@ -18,7 +18,11 @@
       "volatileStatus": "endure",
       "condition": {
         "duration": 1,
-        "onDamagePriority": -10
+        "handlers": {
+          "onDamage": {
+            "priority": -10
+          }
+        }
       },
       "target": "self",
       "type": "Normal",

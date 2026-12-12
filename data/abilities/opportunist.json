@@ -3,12 +3,18 @@
   "versions": [
     {
       "patches": "*",
-      "onAnySwitchInPriority": -3,
-      "onResidualOrder": 29,
       "flags": {},
       "name": "Opportunist",
       "rating": 3,
       "num": 290,
+      "handlers": {
+        "onAnySwitchIn": {
+          "priority": -3
+        },
+        "onResidual": {
+          "order": 29
+        }
+      },
       "shortDesc": "When an opposing Pokemon has a stat stage raised, this Pokemon copies the effect."
     }
   ]

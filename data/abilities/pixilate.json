@@ -3,12 +3,18 @@
   "versions": [
     {
       "patches": "*",
-      "onModifyTypePriority": -1,
-      "onBasePowerPriority": 23,
       "flags": {},
       "name": "Pixilate",
       "rating": 4,
       "num": 182,
+      "handlers": {
+        "onBasePower": {
+          "priority": 23
+        },
+        "onModifyType": {
+          "priority": -1
+        }
+      },
       "desc": "This Pokemon's Normal-type moves become Fairy-type moves and have their power multiplied by 1.2. This effect comes after other effects that change a move's type, but before Ion Deluge and Electrify's effects.",
       "shortDesc": "This Pokemon's Normal-type moves become Fairy type and have 1.2× power."
     }

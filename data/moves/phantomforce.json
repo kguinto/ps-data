@@ -22,7 +22,11 @@
       "breaksProtect": true,
       "condition": {
         "duration": 2,
-        "onInvulnerability": false
+        "handlers": {
+          "onInvulnerability": {
+            "value": false
+          }
+        }
       },
       "target": "normal",
       "type": "Ghost",

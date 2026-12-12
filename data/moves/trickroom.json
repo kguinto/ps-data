@@ -17,8 +17,12 @@
       "pseudoWeather": "trickroom",
       "condition": {
         "duration": 5,
-        "onFieldResidualOrder": 27,
-        "onFieldResidualSubOrder": 1
+        "handlers": {
+          "onFieldResidual": {
+            "order": 27,
+            "subOrder": 1
+          }
+        }
       },
       "target": "all",
       "type": "Psychic",

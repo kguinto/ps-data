@@ -18,8 +18,14 @@
       },
       "condition": {
         "duration": 2,
-        "onBeforeMovePriority": 6,
-        "onResidualOrder": 22
+        "handlers": {
+          "onBeforeMove": {
+            "priority": 6
+          },
+          "onResidual": {
+            "order": 22
+          }
+        }
       },
       "secondary": {
         "chance": 100

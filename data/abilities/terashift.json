@@ -3,7 +3,6 @@
   "versions": [
     {
       "patches": "*",
-      "onSwitchInPriority": 2,
       "flags": {
         "failroleplay": 1,
         "noreceiver": 1,
@@ -16,6 +15,11 @@
       "name": "Tera Shift",
       "rating": 3,
       "num": 307,
+      "handlers": {
+        "onSwitchIn": {
+          "priority": 2
+        }
+      },
       "shortDesc": "If this Pokemon is a Terapagos, it transforms into its Terastal Form on entry."
     }
   ]

@@ -3,11 +3,15 @@
   "versions": [
     {
       "patches": "*",
-      "onModifyTypePriority": -1,
       "flags": {},
       "name": "Liquid Voice",
       "rating": 1.5,
       "num": 204,
+      "handlers": {
+        "onModifyType": {
+          "priority": -1
+        }
+      },
       "desc": "This Pokemon's sound-based moves become Water-type moves. This effect comes after other effects that change a move's type, but before Ion Deluge and Electrify's effects.",
       "shortDesc": "This Pokemon's sound-based moves become Water type."
     }

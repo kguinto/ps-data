@@ -17,7 +17,11 @@
       },
       "slotCondition": "Wish",
       "condition": {
-        "onResidualOrder": 4
+        "handlers": {
+          "onResidual": {
+            "order": 4
+          }
+        }
       },
       "target": "self",
       "type": "Normal",
@@ -46,7 +50,11 @@
       },
       "slotCondition": "Wish",
       "condition": {
-        "onResidualOrder": 4
+        "handlers": {
+          "onResidual": {
+            "order": 4
+          }
+        }
       },
       "target": "self",
       "type": "Normal",

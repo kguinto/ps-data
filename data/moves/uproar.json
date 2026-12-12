@@ -24,9 +24,15 @@
       },
       "condition": {
         "duration": 3,
-        "onResidualOrder": 28,
-        "onResidualSubOrder": 1,
-        "onLockMove": "uproar"
+        "handlers": {
+          "onLockMove": {
+            "value": "uproar"
+          },
+          "onResidual": {
+            "order": 28,
+            "subOrder": 1
+          }
+        }
       },
       "target": "randomNormal",
       "type": "Normal",

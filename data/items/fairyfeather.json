@@ -8,9 +8,13 @@
       "fling": {
         "basePower": 10
       },
-      "onBasePowerPriority": 15,
       "num": 2401,
       "gen": 9,
+      "handlers": {
+        "onBasePower": {
+          "priority": 15
+        }
+      },
       "shortDesc": "Holder's Fairy-type attacks have 1.2× power."
     }
   ]

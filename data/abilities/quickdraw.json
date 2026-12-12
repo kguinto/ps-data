@@ -3,11 +3,15 @@
   "versions": [
     {
       "patches": "*",
-      "onFractionalPriorityPriority": -1,
       "flags": {},
       "name": "Quick Draw",
       "rating": 2.5,
       "num": 259,
+      "handlers": {
+        "onFractionalPriority": {
+          "priority": -1
+        }
+      },
       "shortDesc": "This Pokemon has a 30% chance to move first in its priority bracket with attacking moves."
     }
   ]

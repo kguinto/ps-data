@@ -18,7 +18,11 @@
       "volatileStatus": "magnetrise",
       "condition": {
         "duration": 5,
-        "onResidualOrder": 18
+        "handlers": {
+          "onResidual": {
+            "order": 18
+          }
+        }
       },
       "target": "self",
       "type": "Electric",

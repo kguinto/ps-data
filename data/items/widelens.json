@@ -8,9 +8,13 @@
       "fling": {
         "basePower": 10
       },
-      "onSourceModifyAccuracyPriority": -2,
       "num": 265,
       "gen": 4,
+      "handlers": {
+        "onSourceModifyAccuracy": {
+          "priority": -2
+        }
+      },
       "shortDesc": "The accuracy of attacks by the holder is 1.1×."
     }
   ]

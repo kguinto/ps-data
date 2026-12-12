@@ -3,12 +3,16 @@
   "versions": [
     {
       "patches": "*",
-      "onResidualOrder": 28,
-      "onResidualSubOrder": 2,
       "flags": {},
       "name": "Cud Chew",
       "rating": 2,
       "num": 291,
+      "handlers": {
+        "onResidual": {
+          "order": 28,
+          "subOrder": 2
+        }
+      },
       "shortDesc": "If this Pokemon eats a Berry, it will eat that Berry again at the end of the next turn."
     }
   ]

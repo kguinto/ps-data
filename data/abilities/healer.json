@@ -3,12 +3,16 @@
   "versions": [
     {
       "patches": "*",
-      "onResidualOrder": 5,
-      "onResidualSubOrder": 3,
       "flags": {},
       "name": "Healer",
       "rating": 0,
       "num": 131,
+      "handlers": {
+        "onResidual": {
+          "order": 5,
+          "subOrder": 3
+        }
+      },
       "desc": "50% chance this Pokemon's ally has its non-volatile status condition cured at the end of each turn.",
       "shortDesc": "50% chance this Pokemon's ally has its status cured at the end of each turn."
     }

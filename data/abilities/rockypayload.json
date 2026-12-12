@@ -3,12 +3,18 @@
   "versions": [
     {
       "patches": "*",
-      "onModifyAtkPriority": 5,
-      "onModifySpAPriority": 5,
       "flags": {},
       "name": "Rocky Payload",
       "rating": 3.5,
       "num": 276,
+      "handlers": {
+        "onModifyAtk": {
+          "priority": 5
+        },
+        "onModifySpA": {
+          "priority": 5
+        }
+      },
       "shortDesc": "This Pokemon's offensive stat is multiplied by 1.5 while using a Rock-type attack."
     }
   ]

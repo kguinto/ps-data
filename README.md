@@ -14,6 +14,7 @@ don't exist yet. Until they do, `data/` is the only output.
 data/
   manifest.json                                 # repository, synced commit, per-table sources
   patches.json                                  # the patch list
+  handlers.json                                 # declared handlers per kind (see Handlers)
   pokedex/      bulbasaur.json  …               # one file per entity, versioned by patch
   abilities/    adaptability.json  …
   moves/        rockslide.json  …
@@ -64,6 +65,8 @@ No version means the entity doesn't exist in that patch.
 [Spotting new patches](#spotting-new-patches)), and per table the source
 `paths` read at the synced commit and the `count` of entity files. The count
 lets anything that reads a table directory check that it found every file.
+`handlers` lists the `sim/` files `handlers.json` is read from and the
+commits whose declarations it merges.
 
 ### Tables
 
@@ -85,6 +88,108 @@ Handler functions are dropped when serialising, so changes that live only in
 code (the stat formula in `scripts.ts`, status handlers in `conditions.ts`, an
 ability's handler) leave no trace in the tables. `patches.json` lists every
 file a patch touched, and the sync prints the ones the tables can't see.
+
+### Handlers
+
+Showdown attaches behaviour to an entity through event handlers named
+`on<Event>`. The functions are dropped, but two kinds of handler data survive,
+and the sync groups them into `handlers` on the object that held them (an
+entry, or a move's `condition`):
+
+```json
+"handlers": {
+  "onResidual": { "order": 28, "subOrder": 3 },
+  "onCriticalHit": { "value": false }
+}
+```
+
+- `order`, `priority` and `subOrder` are the handler's scheduling fields,
+  upstream `onResidualOrder`, `onResidualPriority` and `onResidualSubOrder`.
+  The engine reads them as `${handler}Order` and so on (`resolvePriority` in
+  `sim/battle.ts`) to decide which effect runs first.
+- `value` is a handler upstream writes as a constant instead of a function:
+  `onCriticalHit: false` (Battle Armor), `onFractionalPriority: -0.1` (Stall),
+  `onLockMove: "uproar"`.
+- Keys are the handler names exactly as upstream spells them, sorted. An
+  object without handler data has no `handlers`.
+
+Everything about handlers comes from the engine's own type declarations,
+never from the spelling of a key. At each commit it reads, the sync parses
+`sim/dex-*.ts` and `sim/global-types.ts` with the TypeScript parser and
+resolves names as TypeScript does (a file's own declarations, then its
+imports, then the globals).
+
+**Kinds.** Which handlers an object may have depends on what it is. There are
+six kinds, each named after the upstream data types it covers:
+
+| Kind | Upstream types | Where |
+|---|---|---|
+| `move` | `MoveData`, `ModdedMoveData` | a move |
+| `ability` | `AbilityData`, `ModdedAbilityData` | an ability |
+| `item` | `ItemData`, `ModdedItemData` | an item |
+| `condition` | `ConditionData`, `ModdedConditionData` | a `condition` |
+| `secondaryEffect` | `SecondaryEffect` | a move's `secondary`, `secondaries` and `self` |
+| `hitEffect` | `HitEffect` | a secondary effect's `self` |
+
+That list of type names is the only hand-kept input. Where each kind applies
+is read from upstream: a table's kind from the annotation on its export
+(`export const Moves: import('../sim/dex-moves').MoveDataTable`, whose entries
+are `MoveData`), and a nested object's from the declared type of the field
+holding it (`MoveData.condition: ConditionData`). Every file a table is built
+from must agree. An object of any other type (`flags`, a Pokédex entry) may
+have no handlers.
+
+**Handlers of a kind.** The `on*` members of its types, following `extends`,
+`Partial`, `Omit`, unions and intersections (a class's `implements` clauses
+add nothing). By declared type:
+
+- `number`: a scheduling field. The engine builds these names from the
+  handler names, and upstream calls its own list incomplete, so the sync
+  accepts any handler of the kind plus `Order`, `SubOrder` or `Priority`.
+- `string`: plain data that happens to be named `on…` (`onPlate`, `onDrive`,
+  `onMemory`). It stays where it is.
+- anything else: a handler.
+
+That is why `onFractionalPriority` and `onModifyPriority` are handlers with a
+`value`, not the `priority` of handlers called `onFractional` and `onModify`.
+
+**Constants.** The values a handler may hold are the non-function parts of
+its declared type: `onCriticalHit?: fn | boolean` may be a boolean,
+`onFractionalPriority?: fn | -0.1 | -0.2` only those two numbers, and a
+function-only handler no constant at all. Indexed accesses like
+`CommonHandlers['ExtResultMove']` are followed. The same name can differ by
+kind: `onTryHitSide` may be a boolean on a condition but only a function on a
+move.
+
+The sync throws on an `on<Capital>` key that isn't a handler of the object's
+kind or one of its scheduling fields, on a constant its declared type doesn't
+allow, and on any declaration it can't read.
+
+### `handlers.json`
+
+`data/handlers.json` lists, per kind, everything above: its upstream `types`,
+the `children` fields that hold another kind, the data `fields` named `on…`,
+and every declared handler with the constants it may be, as JSON Schema
+fragments (`[]` for functions only):
+
+```json
+"condition": {
+  "types": ["ConditionData", "ModdedConditionData"],
+  "children": {},
+  "fields": [],
+  "handlers": {
+    "onInvulnerability": [{ "type": "boolean" }],
+    "onLockMove": [{ "type": "string" }],
+    "onResidual": [],
+    "…": []
+  }
+}
+```
+
+It merges the declarations of every commit the tables were built from (the
+synced commit and both ends of each patch; `manifest.json` lists them under
+`handlers`), so it covers every version in `data/`. The planned packages
+will generate their handler types from it.
 
 ## Patches
 

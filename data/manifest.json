@@ -53,5 +53,25 @@
       ],
       "count": 25
     }
+  },
+  "handlers": {
+    "paths": [
+      "sim/dex-abilities.ts",
+      "sim/dex-conditions.ts",
+      "sim/dex-data.ts",
+      "sim/dex-items.ts",
+      "sim/dex-moves.ts",
+      "sim/dex-species.ts",
+      "sim/global-types.ts"
+    ],
+    "commits": [
+      "24c80eefdadc02bbcac1d3a3e69c9f89dad244f7",
+      "9e03ca09633b5348007b3f82ac44fc7fb303efb1",
+      "665f507b482364296086b8558b1454522d8341e8",
+      "81c39fb3facd0c82bc6753295b2b079190fa3e6f",
+      "812501ede865eea397cd6e9a6f040d73ff57cc84",
+      "75b873fd929db7ebf13288ba446ed5acde2c80d4",
+      "d5a4a8f1e89e9a996bf72665daf12dd851b48bda"
+    ]
   }
 }

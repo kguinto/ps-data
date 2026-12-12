@@ -21,8 +21,14 @@
       "condition": {
         "duration": 5,
         "noCopy": true,
-        "onResidualOrder": 17,
-        "onBeforeMovePriority": 7
+        "handlers": {
+          "onBeforeMove": {
+            "priority": 7
+          },
+          "onResidual": {
+            "order": 17
+          }
+        }
       },
       "target": "normal",
       "type": "Normal",

@@ -3,11 +3,15 @@
   "versions": [
     {
       "patches": "*",
-      "onBasePowerPriority": 24,
       "flags": {},
       "name": "Rivalry",
       "rating": 0,
       "num": 79,
+      "handlers": {
+        "onBasePower": {
+          "priority": 24
+        }
+      },
       "desc": "This Pokemon's attacks have their power multiplied by 1.25 against targets of the same gender or multiplied by 0.75 against targets of the opposite gender. There is no modifier if either this Pokemon or the target is genderless.",
       "shortDesc": "This Pokemon's attacks do 1.25× on same gender targets; 0.75× on opposite gender."
     }

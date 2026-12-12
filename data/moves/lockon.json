@@ -18,7 +18,11 @@
       "condition": {
         "noCopy": true,
         "duration": 2,
-        "onSourceInvulnerabilityPriority": 1
+        "handlers": {
+          "onSourceInvulnerability": {
+            "priority": 1
+          }
+        }
       },
       "target": "normal",
       "type": "Normal",

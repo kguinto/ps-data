@@ -8,9 +8,13 @@
       "fling": {
         "basePower": 100
       },
-      "onBasePowerPriority": 15,
       "num": 238,
       "gen": 2,
+      "handlers": {
+        "onBasePower": {
+          "priority": 15
+        }
+      },
       "shortDesc": "Holder's Rock-type attacks have 1.2× power."
     }
   ]

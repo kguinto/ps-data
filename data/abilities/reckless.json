@@ -3,11 +3,15 @@
   "versions": [
     {
       "patches": "*",
-      "onBasePowerPriority": 23,
       "flags": {},
       "name": "Reckless",
       "rating": 3,
       "num": 120,
+      "handlers": {
+        "onBasePower": {
+          "priority": 23
+        }
+      },
       "desc": "This Pokemon's attacks with recoil or crash damage have their power multiplied by 1.2. Does not affect Struggle.",
       "shortDesc": "This Pokemon's attacks with recoil or crash damage have 1.2× power; not Struggle."
     }

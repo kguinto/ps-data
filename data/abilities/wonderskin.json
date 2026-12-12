@@ -3,13 +3,17 @@
   "versions": [
     {
       "patches": "*",
-      "onModifyAccuracyPriority": 10,
       "flags": {
         "breakable": 1
       },
       "name": "Wonder Skin",
       "rating": 2,
       "num": 147,
+      "handlers": {
+        "onModifyAccuracy": {
+          "priority": 10
+        }
+      },
       "desc": "Non-damaging moves that check accuracy have their accuracy changed to 50% when used against this Pokemon. This effect comes before other effects that modify accuracy.",
       "shortDesc": "Status moves with accuracy checks are 50% accurate when used on this Pokemon."
     }

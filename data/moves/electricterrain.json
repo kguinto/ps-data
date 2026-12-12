@@ -18,9 +18,15 @@
       "condition": {
         "effectType": "Terrain",
         "duration": 5,
-        "onBasePowerPriority": 6,
-        "onFieldResidualOrder": 27,
-        "onFieldResidualSubOrder": 7
+        "handlers": {
+          "onBasePower": {
+            "priority": 6
+          },
+          "onFieldResidual": {
+            "order": 27,
+            "subOrder": 7
+          }
+        }
       },
       "target": "all",
       "type": "Electric",

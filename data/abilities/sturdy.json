@@ -3,13 +3,17 @@
   "versions": [
     {
       "patches": "*",
-      "onDamagePriority": -30,
       "flags": {
         "breakable": 1
       },
       "name": "Sturdy",
       "rating": 3,
       "num": 5,
+      "handlers": {
+        "onDamage": {
+          "priority": -30
+        }
+      },
       "desc": "If this Pokemon is at full HP, it survives one hit with at least 1 HP. OHKO moves fail when used against this Pokemon.",
       "shortDesc": "If this Pokemon is at full HP, it survives one hit with at least 1 HP. Immune to OHKO."
     }

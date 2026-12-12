@@ -18,7 +18,11 @@
       "volatileStatus": "helpinghand",
       "condition": {
         "duration": 1,
-        "onBasePowerPriority": 10
+        "handlers": {
+          "onBasePower": {
+            "priority": 10
+          }
+        }
       },
       "target": "adjacentAlly",
       "type": "Normal",

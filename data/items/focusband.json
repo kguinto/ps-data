@@ -8,9 +8,13 @@
       "fling": {
         "basePower": 10
       },
-      "onDamagePriority": -40,
       "num": 230,
       "gen": 2,
+      "handlers": {
+        "onDamage": {
+          "priority": -40
+        }
+      },
       "shortDesc": "Holder has a 10% chance to survive an attack that would KO it with 1 HP."
     }
   ]

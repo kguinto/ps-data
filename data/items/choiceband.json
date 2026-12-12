@@ -8,10 +8,14 @@
       "fling": {
         "basePower": 10
       },
-      "onModifyAtkPriority": 1,
       "isChoice": true,
       "num": 220,
       "gen": 3,
+      "handlers": {
+        "onModifyAtk": {
+          "priority": 1
+        }
+      },
       "shortDesc": "Holder's Attack is 1.5×, but it can only select the first move it executes."
     }
   ]

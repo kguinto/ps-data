@@ -3,13 +3,17 @@
   "versions": [
     {
       "patches": "*",
-      "onModifyAccuracyPriority": -1,
       "flags": {
         "breakable": 1
       },
       "name": "Sand Veil",
       "rating": 1.5,
       "num": 8,
+      "handlers": {
+        "onModifyAccuracy": {
+          "priority": -1
+        }
+      },
       "desc": "If Sandstorm is active, the accuracy of moves used against this Pokemon is multiplied by 0.8. This Pokemon takes no damage from Sandstorm.",
       "shortDesc": "If Sandstorm is active, this Pokemon's evasiveness is 1.25×; immunity to Sandstorm."
     }

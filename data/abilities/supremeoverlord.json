@@ -3,11 +3,15 @@
   "versions": [
     {
       "patches": "*",
-      "onBasePowerPriority": 21,
       "flags": {},
       "name": "Supreme Overlord",
       "rating": 4,
       "num": 293,
+      "handlers": {
+        "onBasePower": {
+          "priority": 21
+        }
+      },
       "desc": "This Pokemon's moves have their power multiplied by 1+(X × 0.1), where X is the total number of times any Pokemon has fainted on the user's side when this Ability became active, and X cannot be greater than 5.",
       "shortDesc": "This Pokemon's moves have 10% more power for each fainted ally, up to 5 allies."
     }

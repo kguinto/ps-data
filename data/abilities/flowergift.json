@@ -3,9 +3,6 @@
   "versions": [
     {
       "patches": "*",
-      "onSwitchInPriority": -2,
-      "onAllyModifyAtkPriority": 3,
-      "onAllyModifySpDPriority": 4,
       "flags": {
         "failroleplay": 1,
         "noreceiver": 1,
@@ -16,6 +13,17 @@
       "name": "Flower Gift",
       "rating": 1,
       "num": 122,
+      "handlers": {
+        "onAllyModifyAtk": {
+          "priority": 3
+        },
+        "onAllyModifySpD": {
+          "priority": 4
+        },
+        "onSwitchIn": {
+          "priority": -2
+        }
+      },
       "desc": "If this Pokemon is a Cherrim and Sun is active, it changes to Sunshine Form and the Attack and Special Defense of it and its allies are multiplied by 1.5. These effects are prevented if the Pokemon is holding a Utility Umbrella.",
       "shortDesc": "If user is Cherrim and Sun is active, it and allies' Attack and Sp. Def are 1.5×."
     }

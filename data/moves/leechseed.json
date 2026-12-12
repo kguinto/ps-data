@@ -18,7 +18,11 @@
       },
       "volatileStatus": "leechseed",
       "condition": {
-        "onResidualOrder": 8
+        "handlers": {
+          "onResidual": {
+            "order": 8
+          }
+        }
       },
       "target": "normal",
       "type": "Grass",

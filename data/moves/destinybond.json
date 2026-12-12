@@ -18,7 +18,11 @@
       "volatileStatus": "destinybond",
       "condition": {
         "noCopy": true,
-        "onBeforeMovePriority": -1
+        "handlers": {
+          "onBeforeMove": {
+            "priority": -1
+          }
+        }
       },
       "target": "self",
       "type": "Ghost",

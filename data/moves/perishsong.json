@@ -18,7 +18,11 @@
       },
       "condition": {
         "duration": 4,
-        "onResidualOrder": 24
+        "handlers": {
+          "onResidual": {
+            "order": 24
+          }
+        }
       },
       "target": "all",
       "type": "Normal",

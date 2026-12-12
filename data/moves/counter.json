@@ -20,7 +20,11 @@
       "condition": {
         "duration": 1,
         "noCopy": true,
-        "onRedirectTargetPriority": -1
+        "handlers": {
+          "onRedirectTarget": {
+            "priority": -1
+          }
+        }
       },
       "target": "scripted",
       "type": "Fighting",

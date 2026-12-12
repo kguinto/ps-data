@@ -10,9 +10,13 @@
         "basePower": 80,
         "type": "Flying"
       },
-      "onAfterSetStatusPriority": -1,
       "num": 157,
       "gen": 3,
+      "handlers": {
+        "onAfterSetStatus": {
+          "priority": -1
+        }
+      },
       "shortDesc": "Holder cures itself if it has a non-volatile status or is confused. Single use."
     }
   ]

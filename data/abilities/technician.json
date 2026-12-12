@@ -3,11 +3,15 @@
   "versions": [
     {
       "patches": "*",
-      "onBasePowerPriority": 30,
       "flags": {},
       "name": "Technician",
       "rating": 3.5,
       "num": 101,
+      "handlers": {
+        "onBasePower": {
+          "priority": 30
+        }
+      },
       "desc": "This Pokemon's moves of 60 power or less have their power multiplied by 1.5, including Struggle. This effect comes after a move's effect changes its own power.",
       "shortDesc": "This Pokemon's moves of 60 power or less have 1.5× power, including Struggle."
     }

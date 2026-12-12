@@ -18,11 +18,19 @@
       "condition": {
         "effectType": "Terrain",
         "duration": 5,
-        "onBasePowerPriority": 6,
-        "onResidualOrder": 5,
-        "onResidualSubOrder": 2,
-        "onFieldResidualOrder": 27,
-        "onFieldResidualSubOrder": 7
+        "handlers": {
+          "onBasePower": {
+            "priority": 6
+          },
+          "onFieldResidual": {
+            "order": 27,
+            "subOrder": 7
+          },
+          "onResidual": {
+            "order": 5,
+            "subOrder": 2
+          }
+        }
       },
       "target": "all",
       "type": "Grass",

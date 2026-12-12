@@ -19,7 +19,11 @@
       "volatileStatus": "electrify",
       "condition": {
         "duration": 1,
-        "onModifyTypePriority": -2
+        "handlers": {
+          "onModifyType": {
+            "priority": -2
+          }
+        }
       },
       "target": "normal",
       "type": "Electric",

@@ -3,13 +3,17 @@
   "versions": [
     {
       "patches": "*",
-      "onCriticalHit": false,
       "flags": {
         "breakable": 1
       },
       "name": "Battle Armor",
       "rating": 1,
       "num": 4,
+      "handlers": {
+        "onCriticalHit": {
+          "value": false
+        }
+      },
       "shortDesc": "This Pokemon cannot be struck by a critical hit."
     }
   ]
