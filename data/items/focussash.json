@@ -1,0 +1,17 @@
+{
+  "id": "focussash",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Focus Sash",
+      "spritenum": 151,
+      "fling": {
+        "basePower": 10
+      },
+      "onDamagePriority": -40,
+      "num": 275,
+      "gen": 4,
+      "shortDesc": "If holder's HP is full, will survive an attack that would KO it with 1 HP. Single use."
+    }
+  ]
+}

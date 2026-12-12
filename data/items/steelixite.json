@@ -1,0 +1,19 @@
+{
+  "id": "steelixite",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Steelixite",
+      "spritenum": 621,
+      "megaStone": {
+        "Steelix": "Steelix-Mega"
+      },
+      "itemUser": [
+        "Steelix"
+      ],
+      "num": 761,
+      "gen": 6,
+      "shortDesc": "If held by a Steelix, this item allows it to Mega Evolve in battle."
+    }
+  ]
+}

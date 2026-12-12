@@ -1,0 +1,26 @@
+{
+  "id": "shadowpunch",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 325,
+      "accuracy": true,
+      "basePower": 60,
+      "category": "Physical",
+      "name": "Shadow Punch",
+      "pp": 20,
+      "priority": 0,
+      "flags": {
+        "contact": 1,
+        "protect": 1,
+        "mirror": 1,
+        "punch": 1,
+        "metronome": 1
+      },
+      "target": "normal",
+      "type": "Ghost",
+      "contestType": "Clever",
+      "shortDesc": "This move does not check accuracy."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "swiftswim",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {},
+      "name": "Swift Swim",
+      "rating": 3,
+      "num": 33,
+      "desc": "If Rain is active, this Pokemon's Speed is doubled. This effect is prevented if this Pokemon is holding a Utility Umbrella.",
+      "shortDesc": "If Rain is active, this Pokemon's Speed is doubled."
+    }
+  ]
+}

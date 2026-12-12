@@ -1,0 +1,14 @@
+{
+  "id": "angerpoint",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {},
+      "name": "Anger Point",
+      "rating": 1,
+      "num": 83,
+      "desc": "If this Pokemon, but not its substitute, is struck by a critical hit, its Attack is raised by 12 stages.",
+      "shortDesc": "If this Pokemon (not its substitute) takes a critical hit, its Attack is raised 12 stages."
+    }
+  ]
+}

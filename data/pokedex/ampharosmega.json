@@ -1,0 +1,36 @@
+{
+  "id": "ampharosmega",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 181,
+      "name": "Ampharos-Mega",
+      "baseSpecies": "Ampharos",
+      "forme": "Mega",
+      "types": [
+        "Electric",
+        "Dragon"
+      ],
+      "baseStats": {
+        "hp": 90,
+        "atk": 95,
+        "def": 105,
+        "spa": 165,
+        "spd": 110,
+        "spe": 45
+      },
+      "abilities": {
+        "0": "Mold Breaker"
+      },
+      "heightm": 1.4,
+      "weightkg": 61.5,
+      "color": "Yellow",
+      "eggGroups": [
+        "Monster",
+        "Field"
+      ],
+      "requiredItem": "Ampharosite",
+      "formeName": "Mega Ampharos"
+    }
+  ]
+}

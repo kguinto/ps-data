@@ -1,0 +1,17 @@
+{
+  "id": "dragonfang",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Dragon Fang",
+      "spritenum": 106,
+      "fling": {
+        "basePower": 70
+      },
+      "onBasePowerPriority": 15,
+      "num": 250,
+      "gen": 2,
+      "shortDesc": "Holder's Dragon-type attacks have 1.2× power."
+    }
+  ]
+}

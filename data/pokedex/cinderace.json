@@ -1,0 +1,39 @@
+{
+  "id": "cinderace",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 815,
+      "name": "Cinderace",
+      "types": [
+        "Fire"
+      ],
+      "genderRatio": {
+        "M": 0.875,
+        "F": 0.125
+      },
+      "baseStats": {
+        "hp": 80,
+        "atk": 116,
+        "def": 75,
+        "spa": 65,
+        "spd": 75,
+        "spe": 119
+      },
+      "abilities": {
+        "0": "Blaze",
+        "H": "Libero"
+      },
+      "heightm": 1.4,
+      "weightkg": 33,
+      "color": "White",
+      "prevo": "Raboot",
+      "evoLevel": 35,
+      "eggGroups": [
+        "Field",
+        "Human-Like"
+      ],
+      "canGigantamax": "G-Max Fireball"
+    }
+  ]
+}

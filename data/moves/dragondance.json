@@ -1,0 +1,32 @@
+{
+  "id": "dragondance",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 349,
+      "accuracy": true,
+      "basePower": 0,
+      "category": "Status",
+      "name": "Dragon Dance",
+      "pp": 20,
+      "priority": 0,
+      "flags": {
+        "snatch": 1,
+        "dance": 1,
+        "metronome": 1
+      },
+      "boosts": {
+        "atk": 1,
+        "spe": 1
+      },
+      "target": "self",
+      "type": "Dragon",
+      "zMove": {
+        "effect": "clearnegativeboost"
+      },
+      "contestType": "Cool",
+      "desc": "Raises the user's Attack and Speed by 1 stage.",
+      "shortDesc": "Raises the user's Attack and Speed by 1."
+    }
+  ]
+}

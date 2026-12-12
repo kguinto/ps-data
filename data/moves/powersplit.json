@@ -1,0 +1,30 @@
+{
+  "id": "powersplit",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 471,
+      "accuracy": true,
+      "basePower": 0,
+      "category": "Status",
+      "name": "Power Split",
+      "pp": 10,
+      "priority": 0,
+      "flags": {
+        "protect": 1,
+        "allyanim": 1,
+        "metronome": 1
+      },
+      "target": "normal",
+      "type": "Psychic",
+      "zMove": {
+        "boost": {
+          "spe": 1
+        }
+      },
+      "contestType": "Clever",
+      "desc": "The user and the target have their Attack and Special Attack stats set to be equal to the average of the user and the target's Attack and Special Attack stats, respectively, rounded down. Stat stage changes are unaffected.",
+      "shortDesc": "Averages Attack and Sp. Atk stats with target."
+    }
+  ]
+}

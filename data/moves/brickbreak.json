@@ -1,0 +1,26 @@
+{
+  "id": "brickbreak",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 280,
+      "accuracy": 100,
+      "basePower": 75,
+      "category": "Physical",
+      "name": "Brick Break",
+      "pp": 15,
+      "priority": 0,
+      "flags": {
+        "contact": 1,
+        "protect": 1,
+        "mirror": 1,
+        "metronome": 1
+      },
+      "target": "normal",
+      "type": "Fighting",
+      "contestType": "Cool",
+      "desc": "If this attack does not miss, the effects of Reflect, Light Screen, and Aurora Veil end for the target's side of the field before damage is calculated.",
+      "shortDesc": "Destroys screens, unless the target is immune."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "shadowtag",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {},
+      "name": "Shadow Tag",
+      "rating": 5,
+      "num": 23,
+      "desc": "Prevents opposing Pokemon from choosing to switch out, unless they are holding a Shed Shell, are a Ghost type, or also have this Ability.",
+      "shortDesc": "Prevents foes from choosing to switch unless they also have this Ability."
+    }
+  ]
+}

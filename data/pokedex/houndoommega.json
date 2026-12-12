@@ -1,0 +1,35 @@
+{
+  "id": "houndoommega",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 229,
+      "name": "Houndoom-Mega",
+      "baseSpecies": "Houndoom",
+      "forme": "Mega",
+      "types": [
+        "Dark",
+        "Fire"
+      ],
+      "baseStats": {
+        "hp": 75,
+        "atk": 90,
+        "def": 90,
+        "spa": 140,
+        "spd": 90,
+        "spe": 115
+      },
+      "abilities": {
+        "0": "Solar Power"
+      },
+      "heightm": 1.9,
+      "weightkg": 49.5,
+      "color": "Black",
+      "eggGroups": [
+        "Field"
+      ],
+      "requiredItem": "Houndoominite",
+      "formeName": "Mega Houndoom"
+    }
+  ]
+}

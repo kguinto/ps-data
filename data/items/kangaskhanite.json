@@ -1,0 +1,19 @@
+{
+  "id": "kangaskhanite",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Kangaskhanite",
+      "spritenum": 592,
+      "megaStone": {
+        "Kangaskhan": "Kangaskhan-Mega"
+      },
+      "itemUser": [
+        "Kangaskhan"
+      ],
+      "num": 675,
+      "gen": 6,
+      "shortDesc": "If held by a Kangaskhan, this item allows it to Mega Evolve in battle."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "myceliummight",
+  "versions": [
+    {
+      "patches": "*",
+      "onFractionalPriorityPriority": -1,
+      "flags": {},
+      "name": "Mycelium Might",
+      "rating": 2,
+      "num": 298,
+      "desc": "This Pokemon's Status moves ignore certain Abilities of other Pokemon, and go last among Pokemon using the same or greater priority moves.",
+      "shortDesc": "This Pokemon's Status moves go last in their priority bracket and ignore Abilities."
+    }
+  ]
+}

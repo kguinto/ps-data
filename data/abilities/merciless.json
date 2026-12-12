@@ -1,0 +1,13 @@
+{
+  "id": "merciless",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {},
+      "name": "Merciless",
+      "rating": 1.5,
+      "num": 196,
+      "shortDesc": "This Pokemon's attacks are critical hits if the target is poisoned."
+    }
+  ]
+}

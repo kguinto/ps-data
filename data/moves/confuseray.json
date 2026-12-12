@@ -1,0 +1,32 @@
+{
+  "id": "confuseray",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 109,
+      "accuracy": 100,
+      "basePower": 0,
+      "category": "Status",
+      "name": "Confuse Ray",
+      "pp": 10,
+      "priority": 0,
+      "flags": {
+        "protect": 1,
+        "reflectable": 1,
+        "mirror": 1,
+        "metronome": 1
+      },
+      "volatileStatus": "confusion",
+      "target": "normal",
+      "type": "Ghost",
+      "zMove": {
+        "boost": {
+          "spa": 1
+        }
+      },
+      "contestType": "Clever",
+      "desc": "Causes the target to become confused.",
+      "shortDesc": "Confuses the target."
+    }
+  ]
+}

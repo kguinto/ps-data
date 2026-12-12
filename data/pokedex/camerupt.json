@@ -1,0 +1,42 @@
+{
+  "id": "camerupt",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 323,
+      "name": "Camerupt",
+      "types": [
+        "Fire",
+        "Ground"
+      ],
+      "baseStats": {
+        "hp": 70,
+        "atk": 100,
+        "def": 70,
+        "spa": 105,
+        "spd": 75,
+        "spe": 40
+      },
+      "abilities": {
+        "0": "Magma Armor",
+        "1": "Solid Rock",
+        "H": "Anger Point"
+      },
+      "heightm": 1.9,
+      "weightkg": 220,
+      "color": "Red",
+      "prevo": "Numel",
+      "evoLevel": 33,
+      "eggGroups": [
+        "Field"
+      ],
+      "otherFormes": [
+        "Camerupt-Mega"
+      ],
+      "formeOrder": [
+        "Camerupt",
+        "Camerupt-Mega"
+      ]
+    }
+  ]
+}

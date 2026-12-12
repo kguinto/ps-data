@@ -1,0 +1,19 @@
+{
+  "id": "blastoisinite",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Blastoisinite",
+      "spritenum": 583,
+      "megaStone": {
+        "Blastoise": "Blastoise-Mega"
+      },
+      "itemUser": [
+        "Blastoise"
+      ],
+      "num": 661,
+      "gen": 6,
+      "shortDesc": "If held by a Blastoise, this item allows it to Mega Evolve in battle."
+    }
+  ]
+}

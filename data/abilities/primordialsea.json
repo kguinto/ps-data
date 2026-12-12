@@ -1,0 +1,14 @@
+{
+  "id": "primordialsea",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {},
+      "name": "Primordial Sea",
+      "rating": 4.5,
+      "num": 189,
+      "desc": "On switch-in, the weather becomes Heavy Rain, which includes all the effects of Rain and prevents damaging Fire-type moves from executing. This weather remains in effect until this Ability is no longer active for any Pokemon, or the weather is changed by the Delta Stream or Desolate Land Abilities.",
+      "shortDesc": "On switch-in, heavy rain begins until this Ability is not active in battle."
+    }
+  ]
+}

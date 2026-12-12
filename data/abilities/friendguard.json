@@ -1,0 +1,15 @@
+{
+  "id": "friendguard",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {
+        "breakable": 1
+      },
+      "name": "Friend Guard",
+      "rating": 0,
+      "num": 132,
+      "shortDesc": "This Pokemon's allies receive 3/4 damage from other Pokemon's attacks."
+    }
+  ]
+}

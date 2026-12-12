@@ -1,0 +1,18 @@
+{
+  "id": "choiceband",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Choice Band",
+      "spritenum": 68,
+      "fling": {
+        "basePower": 10
+      },
+      "onModifyAtkPriority": 1,
+      "isChoice": true,
+      "num": 220,
+      "gen": 3,
+      "shortDesc": "Holder's Attack is 1.5×, but it can only select the first move it executes."
+    }
+  ]
+}

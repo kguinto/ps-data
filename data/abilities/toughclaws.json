@@ -1,0 +1,14 @@
+{
+  "id": "toughclaws",
+  "versions": [
+    {
+      "patches": "*",
+      "onBasePowerPriority": 21,
+      "flags": {},
+      "name": "Tough Claws",
+      "rating": 3.5,
+      "num": 181,
+      "shortDesc": "This Pokemon's contact moves have their power multiplied by 1.3."
+    }
+  ]
+}

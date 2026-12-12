@@ -1,0 +1,11 @@
+{
+  "id": "relaxed",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Relaxed",
+      "plus": "def",
+      "minus": "spe"
+    }
+  ]
+}

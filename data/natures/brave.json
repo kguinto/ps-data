@@ -1,0 +1,11 @@
+{
+  "id": "brave",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Brave",
+      "plus": "atk",
+      "minus": "spe"
+    }
+  ]
+}

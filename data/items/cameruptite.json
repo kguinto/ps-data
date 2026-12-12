@@ -1,0 +1,19 @@
+{
+  "id": "cameruptite",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Cameruptite",
+      "spritenum": 625,
+      "megaStone": {
+        "Camerupt": "Camerupt-Mega"
+      },
+      "itemUser": [
+        "Camerupt"
+      ],
+      "num": 767,
+      "gen": 6,
+      "shortDesc": "If held by a Camerupt, this item allows it to Mega Evolve in battle."
+    }
+  ]
+}

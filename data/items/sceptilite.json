@@ -1,0 +1,19 @@
+{
+  "id": "sceptilite",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Sceptilite",
+      "spritenum": 613,
+      "megaStone": {
+        "Sceptile": "Sceptile-Mega"
+      },
+      "itemUser": [
+        "Sceptile"
+      ],
+      "num": 753,
+      "gen": 6,
+      "shortDesc": "If held by a Sceptile, this item allows it to Mega Evolve in battle."
+    }
+  ]
+}

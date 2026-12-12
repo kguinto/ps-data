@@ -1,0 +1,38 @@
+{
+  "id": "gourgeistsuper",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 711,
+      "name": "Gourgeist-Super",
+      "baseSpecies": "Gourgeist",
+      "forme": "Super",
+      "types": [
+        "Ghost",
+        "Grass"
+      ],
+      "baseStats": {
+        "hp": 85,
+        "atk": 100,
+        "def": 122,
+        "spa": 58,
+        "spd": 75,
+        "spe": 54
+      },
+      "abilities": {
+        "0": "Pickup",
+        "1": "Frisk",
+        "H": "Insomnia"
+      },
+      "heightm": 1.7,
+      "weightkg": 39,
+      "color": "Brown",
+      "prevo": "Pumpkaboo-Super",
+      "evoType": "trade",
+      "eggGroups": [
+        "Amorphous"
+      ],
+      "formeName": "Jumbo Variety"
+    }
+  ]
+}

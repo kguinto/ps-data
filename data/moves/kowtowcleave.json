@@ -1,0 +1,25 @@
+{
+  "id": "kowtowcleave",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 869,
+      "accuracy": true,
+      "basePower": 85,
+      "category": "Physical",
+      "name": "Kowtow Cleave",
+      "pp": 10,
+      "priority": 0,
+      "flags": {
+        "contact": 1,
+        "protect": 1,
+        "mirror": 1,
+        "metronome": 1,
+        "slicing": 1
+      },
+      "target": "normal",
+      "type": "Dark",
+      "shortDesc": "This move does not check accuracy."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "hustle",
+  "versions": [
+    {
+      "patches": "*",
+      "onModifyAtkPriority": 5,
+      "onSourceModifyAccuracyPriority": -1,
+      "flags": {},
+      "name": "Hustle",
+      "rating": 3.5,
+      "num": 55,
+      "desc": "This Pokemon's Attack is multiplied by 1.5 and the accuracy of its physical attacks is multiplied by 0.8.",
+      "shortDesc": "This Pokemon's Attack is 1.5× and accuracy of its physical attacks is 0.8×."
+    }
+  ]
+}

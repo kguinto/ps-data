@@ -1,0 +1,34 @@
+{
+  "id": "dedenne",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 702,
+      "name": "Dedenne",
+      "types": [
+        "Electric",
+        "Fairy"
+      ],
+      "baseStats": {
+        "hp": 67,
+        "atk": 58,
+        "def": 57,
+        "spa": 81,
+        "spd": 67,
+        "spe": 101
+      },
+      "abilities": {
+        "0": "Cheek Pouch",
+        "1": "Pickup",
+        "H": "Plus"
+      },
+      "heightm": 0.2,
+      "weightkg": 2.2,
+      "color": "Yellow",
+      "eggGroups": [
+        "Field",
+        "Fairy"
+      ]
+    }
+  ]
+}

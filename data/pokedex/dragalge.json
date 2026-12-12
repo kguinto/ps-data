@@ -1,0 +1,43 @@
+{
+  "id": "dragalge",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 691,
+      "name": "Dragalge",
+      "types": [
+        "Poison",
+        "Dragon"
+      ],
+      "baseStats": {
+        "hp": 65,
+        "atk": 75,
+        "def": 90,
+        "spa": 97,
+        "spd": 123,
+        "spe": 44
+      },
+      "abilities": {
+        "0": "Poison Point",
+        "1": "Poison Touch",
+        "H": "Adaptability"
+      },
+      "heightm": 1.8,
+      "weightkg": 81.5,
+      "color": "Brown",
+      "prevo": "Skrelp",
+      "evoLevel": 48,
+      "eggGroups": [
+        "Water 1",
+        "Dragon"
+      ],
+      "otherFormes": [
+        "Dragalge-Mega"
+      ],
+      "formeOrder": [
+        "Dragalge",
+        "Dragalge-Mega"
+      ]
+    }
+  ]
+}

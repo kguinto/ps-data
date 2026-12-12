@@ -1,0 +1,13 @@
+{
+  "id": "prismarmor",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {},
+      "name": "Prism Armor",
+      "rating": 3,
+      "num": 232,
+      "shortDesc": "This Pokemon receives 3/4 damage from supereffective attacks."
+    }
+  ]
+}

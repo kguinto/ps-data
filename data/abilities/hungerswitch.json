@@ -1,0 +1,22 @@
+{
+  "id": "hungerswitch",
+  "versions": [
+    {
+      "patches": "*",
+      "onResidualOrder": 29,
+      "flags": {
+        "failroleplay": 1,
+        "noreceiver": 1,
+        "noentrain": 1,
+        "notrace": 1,
+        "failskillswap": 1,
+        "notransform": 1
+      },
+      "name": "Hunger Switch",
+      "rating": 1,
+      "num": 258,
+      "desc": "If this Pokemon is a Morpeko, it changes formes between its Full Belly Mode and Hangry Mode at the end of each turn.",
+      "shortDesc": "If Morpeko, it changes between Full Belly and Hangry Mode at the end of each turn."
+    }
+  ]
+}

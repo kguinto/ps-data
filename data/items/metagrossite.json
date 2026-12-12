@@ -1,0 +1,19 @@
+{
+  "id": "metagrossite",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Metagrossite",
+      "spritenum": 618,
+      "megaStone": {
+        "Metagross": "Metagross-Mega"
+      },
+      "itemUser": [
+        "Metagross"
+      ],
+      "num": 758,
+      "gen": 6,
+      "shortDesc": "If held by a Metagross, this item allows it to Mega Evolve in battle."
+    }
+  ]
+}

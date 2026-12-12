@@ -1,0 +1,20 @@
+{
+  "id": "mistyseed",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Misty Seed",
+      "spritenum": 666,
+      "fling": {
+        "basePower": 10
+      },
+      "onSwitchInPriority": -1,
+      "boosts": {
+        "spd": 1
+      },
+      "num": 883,
+      "gen": 7,
+      "shortDesc": "If the terrain is Misty Terrain, raises holder's Sp. Def by 1 stage. Single use."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "floette",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 670,
+      "name": "Floette",
+      "baseForme": "Red",
+      "types": [
+        "Fairy"
+      ],
+      "gender": "F",
+      "baseStats": {
+        "hp": 54,
+        "atk": 45,
+        "def": 47,
+        "spa": 75,
+        "spd": 98,
+        "spe": 52
+      },
+      "abilities": {
+        "0": "Flower Veil",
+        "H": "Symbiosis"
+      },
+      "heightm": 0.2,
+      "weightkg": 0.9,
+      "color": "White",
+      "prevo": "Flabébé",
+      "evoLevel": 19,
+      "evos": [
+        "Florges"
+      ],
+      "eggGroups": [
+        "Fairy"
+      ],
+      "otherFormes": [
+        "Floette-Eternal",
+        "Floette-Mega"
+      ],
+      "cosmeticFormes": [
+        "Floette-Blue",
+        "Floette-Orange",
+        "Floette-White",
+        "Floette-Yellow"
+      ],
+      "formeOrder": [
+        "Floette",
+        "Floette-Yellow",
+        "Floette-Orange",
+        "Floette-Blue",
+        "Floette-White",
+        "Floette-Eternal",
+        "Floette-Mega"
+      ],
+      "formeName": "Red Flower"
+    }
+  ]
+}

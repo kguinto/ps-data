@@ -1,0 +1,36 @@
+{
+  "id": "castformsnowy",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 351,
+      "name": "Castform-Snowy",
+      "baseSpecies": "Castform",
+      "forme": "Snowy",
+      "types": [
+        "Ice"
+      ],
+      "baseStats": {
+        "hp": 70,
+        "atk": 70,
+        "def": 70,
+        "spa": 70,
+        "spd": 70,
+        "spe": 70
+      },
+      "abilities": {
+        "0": "Forecast"
+      },
+      "heightm": 0.3,
+      "weightkg": 0.8,
+      "color": "White",
+      "eggGroups": [
+        "Fairy",
+        "Amorphous"
+      ],
+      "requiredAbility": "Forecast",
+      "battleOnly": "Castform",
+      "formeName": "Snowy Form"
+    }
+  ]
+}

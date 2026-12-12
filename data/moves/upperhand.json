@@ -1,0 +1,29 @@
+{
+  "id": "upperhand",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 918,
+      "accuracy": 100,
+      "basePower": 65,
+      "category": "Physical",
+      "name": "Upper Hand",
+      "pp": 15,
+      "priority": 3,
+      "flags": {
+        "contact": 1,
+        "protect": 1,
+        "mirror": 1,
+        "metronome": 1
+      },
+      "secondary": {
+        "chance": 100,
+        "volatileStatus": "flinch"
+      },
+      "target": "normal",
+      "type": "Fighting",
+      "desc": "Has a 100% chance to make the target flinch. Fails if the target did not select a physical or special attack for use this turn with altered priority greater than 0, or if the target moves before the user.",
+      "shortDesc": "100% flinch. Fails unless target using priority attack."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rkssystem",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {
+        "failroleplay": 1,
+        "noreceiver": 1,
+        "noentrain": 1,
+        "notrace": 1,
+        "failskillswap": 1,
+        "cantsuppress": 1
+      },
+      "name": "RKS System",
+      "rating": 4,
+      "num": 225,
+      "shortDesc": "If this Pokemon is a Silvally, its type changes to match its held Memory."
+    }
+  ]
+}

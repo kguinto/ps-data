@@ -1,0 +1,45 @@
+{
+  "id": "polteageist",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 855,
+      "name": "Polteageist",
+      "baseForme": "Phony",
+      "types": [
+        "Ghost"
+      ],
+      "gender": "N",
+      "baseStats": {
+        "hp": 60,
+        "atk": 65,
+        "def": 65,
+        "spa": 134,
+        "spd": 114,
+        "spe": 70
+      },
+      "abilities": {
+        "0": "Weak Armor",
+        "H": "Cursed Body"
+      },
+      "heightm": 0.2,
+      "weightkg": 0.4,
+      "color": "Purple",
+      "prevo": "Sinistea",
+      "evoType": "useItem",
+      "evoItem": "Cracked Pot",
+      "eggGroups": [
+        "Mineral",
+        "Amorphous"
+      ],
+      "otherFormes": [
+        "Polteageist-Antique"
+      ],
+      "formeOrder": [
+        "Polteageist",
+        "Polteageist-Antique"
+      ],
+      "formeName": "Phony Form"
+    }
+  ]
+}

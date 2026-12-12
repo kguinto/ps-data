@@ -1,0 +1,34 @@
+{
+  "id": "flygon",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 330,
+      "name": "Flygon",
+      "types": [
+        "Ground",
+        "Dragon"
+      ],
+      "baseStats": {
+        "hp": 80,
+        "atk": 100,
+        "def": 80,
+        "spa": 80,
+        "spd": 80,
+        "spe": 100
+      },
+      "abilities": {
+        "0": "Levitate"
+      },
+      "heightm": 2,
+      "weightkg": 82,
+      "color": "Green",
+      "prevo": "Vibrava",
+      "evoLevel": 45,
+      "eggGroups": [
+        "Bug",
+        "Dragon"
+      ]
+    }
+  ]
+}

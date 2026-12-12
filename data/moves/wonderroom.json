@@ -1,0 +1,35 @@
+{
+  "id": "wonderroom",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 472,
+      "accuracy": true,
+      "basePower": 0,
+      "category": "Status",
+      "name": "Wonder Room",
+      "pp": 10,
+      "priority": 0,
+      "flags": {
+        "mirror": 1,
+        "metronome": 1
+      },
+      "pseudoWeather": "wonderroom",
+      "condition": {
+        "duration": 5,
+        "onFieldResidualOrder": 27,
+        "onFieldResidualSubOrder": 5
+      },
+      "target": "all",
+      "type": "Psychic",
+      "zMove": {
+        "boost": {
+          "spd": 1
+        }
+      },
+      "contestType": "Clever",
+      "desc": "For 5 turns, all active Pokemon have their Defense and Special Defense stats swapped. Stat stage changes are unaffected. If this move is used during the effect, the effect ends.",
+      "shortDesc": "For 5 turns, all Defense and Sp. Def stats switch."
+    }
+  ]
+}

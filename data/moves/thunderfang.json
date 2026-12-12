@@ -1,0 +1,37 @@
+{
+  "id": "thunderfang",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 422,
+      "accuracy": 95,
+      "basePower": 65,
+      "category": "Physical",
+      "name": "Thunder Fang",
+      "pp": 15,
+      "priority": 0,
+      "flags": {
+        "contact": 1,
+        "protect": 1,
+        "mirror": 1,
+        "metronome": 1,
+        "bite": 1
+      },
+      "secondaries": [
+        {
+          "chance": 10,
+          "status": "par"
+        },
+        {
+          "chance": 10,
+          "volatileStatus": "flinch"
+        }
+      ],
+      "target": "normal",
+      "type": "Electric",
+      "contestType": "Cool",
+      "desc": "Has a 10% chance to paralyze the target and a 10% chance to make it flinch.",
+      "shortDesc": "10% chance to paralyze. 10% chance to flinch."
+    }
+  ]
+}

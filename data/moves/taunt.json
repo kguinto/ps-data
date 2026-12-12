@@ -1,0 +1,38 @@
+{
+  "id": "taunt",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 269,
+      "accuracy": 100,
+      "basePower": 0,
+      "category": "Status",
+      "name": "Taunt",
+      "pp": 20,
+      "priority": 0,
+      "flags": {
+        "protect": 1,
+        "reflectable": 1,
+        "mirror": 1,
+        "bypasssub": 1,
+        "metronome": 1
+      },
+      "volatileStatus": "taunt",
+      "condition": {
+        "duration": 3,
+        "onResidualOrder": 15,
+        "onBeforeMovePriority": 5
+      },
+      "target": "normal",
+      "type": "Dark",
+      "zMove": {
+        "boost": {
+          "atk": 1
+        }
+      },
+      "contestType": "Clever",
+      "desc": "Prevents the target from using non-damaging moves for its next three turns. Pokemon with the Oblivious Ability or protected by the Aroma Veil Ability are immune.",
+      "shortDesc": "Target can't use status moves its next 3 turns."
+    }
+  ]
+}

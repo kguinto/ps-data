@@ -1,0 +1,19 @@
+{
+  "id": "blazikenite",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Blazikenite",
+      "spritenum": 584,
+      "megaStone": {
+        "Blaziken": "Blaziken-Mega"
+      },
+      "itemUser": [
+        "Blaziken"
+      ],
+      "num": 664,
+      "gen": 6,
+      "shortDesc": "If held by a Blaziken, this item allows it to Mega Evolve in battle."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "starmie",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 121,
+      "name": "Starmie",
+      "types": [
+        "Water",
+        "Psychic"
+      ],
+      "gender": "N",
+      "baseStats": {
+        "hp": 60,
+        "atk": 75,
+        "def": 85,
+        "spa": 100,
+        "spd": 85,
+        "spe": 115
+      },
+      "abilities": {
+        "0": "Illuminate",
+        "1": "Natural Cure",
+        "H": "Analytic"
+      },
+      "heightm": 1.1,
+      "weightkg": 80,
+      "color": "Purple",
+      "prevo": "Staryu",
+      "evoType": "useItem",
+      "evoItem": "Water Stone",
+      "eggGroups": [
+        "Water 3"
+      ],
+      "otherFormes": [
+        "Starmie-Mega"
+      ],
+      "formeOrder": [
+        "Starmie",
+        "Starmie-Mega"
+      ]
+    }
+  ]
+}

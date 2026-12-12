@@ -1,0 +1,27 @@
+{
+  "id": "boomburst",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 586,
+      "accuracy": 100,
+      "basePower": 140,
+      "category": "Special",
+      "name": "Boomburst",
+      "pp": 10,
+      "priority": 0,
+      "flags": {
+        "protect": 1,
+        "mirror": 1,
+        "sound": 1,
+        "bypasssub": 1,
+        "metronome": 1
+      },
+      "target": "allAdjacent",
+      "type": "Normal",
+      "contestType": "Tough",
+      "desc": "No additional effect.",
+      "shortDesc": "No additional effect. Hits adjacent Pokemon."
+    }
+  ]
+}

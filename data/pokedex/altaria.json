@@ -1,0 +1,42 @@
+{
+  "id": "altaria",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 334,
+      "name": "Altaria",
+      "types": [
+        "Dragon",
+        "Flying"
+      ],
+      "baseStats": {
+        "hp": 75,
+        "atk": 70,
+        "def": 90,
+        "spa": 70,
+        "spd": 105,
+        "spe": 80
+      },
+      "abilities": {
+        "0": "Natural Cure",
+        "H": "Cloud Nine"
+      },
+      "heightm": 1.1,
+      "weightkg": 20.6,
+      "color": "Blue",
+      "prevo": "Swablu",
+      "evoLevel": 35,
+      "eggGroups": [
+        "Flying",
+        "Dragon"
+      ],
+      "otherFormes": [
+        "Altaria-Mega"
+      ],
+      "formeOrder": [
+        "Altaria",
+        "Altaria-Mega"
+      ]
+    }
+  ]
+}

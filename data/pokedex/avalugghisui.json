@@ -1,0 +1,39 @@
+{
+  "id": "avalugghisui",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 713,
+      "name": "Avalugg-Hisui",
+      "baseSpecies": "Avalugg",
+      "forme": "Hisui",
+      "types": [
+        "Ice",
+        "Rock"
+      ],
+      "baseStats": {
+        "hp": 95,
+        "atk": 127,
+        "def": 184,
+        "spa": 34,
+        "spd": 36,
+        "spe": 38
+      },
+      "abilities": {
+        "0": "Strong Jaw",
+        "1": "Ice Body",
+        "H": "Sturdy"
+      },
+      "heightm": 1.4,
+      "weightkg": 262.4,
+      "color": "Blue",
+      "prevo": "Bergmite",
+      "evoLevel": 37,
+      "eggGroups": [
+        "Monster",
+        "Mineral"
+      ],
+      "formeName": "Hisuian Form"
+    }
+  ]
+}

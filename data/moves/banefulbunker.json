@@ -1,0 +1,35 @@
+{
+  "id": "banefulbunker",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 661,
+      "accuracy": true,
+      "basePower": 0,
+      "category": "Status",
+      "name": "Baneful Bunker",
+      "pp": 5,
+      "priority": 4,
+      "flags": {
+        "noassist": 1,
+        "failcopycat": 1
+      },
+      "stallingMove": true,
+      "volatileStatus": "banefulbunker",
+      "condition": {
+        "duration": 1,
+        "onTryHitPriority": 3
+      },
+      "target": "self",
+      "type": "Poison",
+      "zMove": {
+        "boost": {
+          "def": 1
+        }
+      },
+      "contestType": "Tough",
+      "desc": "The user is protected from most attacks made by other Pokemon during this turn, and Pokemon making contact with the user become poisoned. This move has a 1/X chance of being successful, where X starts at 1 and triples each time this move is successfully used. X resets to 1 if this move fails, if the user's last move used is not Baneful Bunker, Burning Bulwark, Detect, Endure, King's Shield, Max Guard, Obstruct, Protect, Quick Guard, Silk Trap, Spiky Shield, or Wide Guard, or if it was one of those moves and the user's protection was broken. Fails if the user moves last this turn.",
+      "shortDesc": "Protects from moves. Contact: poison."
+    }
+  ]
+}

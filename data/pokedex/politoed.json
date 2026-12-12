@@ -1,0 +1,35 @@
+{
+  "id": "politoed",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 186,
+      "name": "Politoed",
+      "types": [
+        "Water"
+      ],
+      "baseStats": {
+        "hp": 90,
+        "atk": 75,
+        "def": 75,
+        "spa": 90,
+        "spd": 100,
+        "spe": 70
+      },
+      "abilities": {
+        "0": "Water Absorb",
+        "1": "Damp",
+        "H": "Drizzle"
+      },
+      "heightm": 1.1,
+      "weightkg": 33.9,
+      "color": "Green",
+      "prevo": "Poliwhirl",
+      "evoType": "trade",
+      "evoItem": "King's Rock",
+      "eggGroups": [
+        "Water 1"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "forretress",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 205,
+      "name": "Forretress",
+      "types": [
+        "Bug",
+        "Steel"
+      ],
+      "baseStats": {
+        "hp": 75,
+        "atk": 90,
+        "def": 140,
+        "spa": 60,
+        "spd": 60,
+        "spe": 40
+      },
+      "abilities": {
+        "0": "Sturdy",
+        "H": "Overcoat"
+      },
+      "heightm": 1.2,
+      "weightkg": 125.8,
+      "color": "Purple",
+      "prevo": "Pineco",
+      "evoLevel": 31,
+      "eggGroups": [
+        "Bug"
+      ]
+    }
+  ]
+}

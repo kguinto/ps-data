@@ -1,0 +1,18 @@
+{
+  "id": "choicespecs",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Choice Specs",
+      "spritenum": 70,
+      "fling": {
+        "basePower": 10
+      },
+      "onModifySpAPriority": 1,
+      "isChoice": true,
+      "num": 297,
+      "gen": 4,
+      "shortDesc": "Holder's Sp. Atk is 1.5×, but it can only select the first move it executes."
+    }
+  ]
+}

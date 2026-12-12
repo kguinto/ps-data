@@ -1,0 +1,34 @@
+{
+  "id": "mabosstiff",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 943,
+      "name": "Mabosstiff",
+      "types": [
+        "Dark"
+      ],
+      "baseStats": {
+        "hp": 80,
+        "atk": 120,
+        "def": 90,
+        "spa": 60,
+        "spd": 70,
+        "spe": 85
+      },
+      "abilities": {
+        "0": "Intimidate",
+        "1": "Guard Dog",
+        "H": "Stakeout"
+      },
+      "heightm": 1.1,
+      "weightkg": 61,
+      "color": "Gray",
+      "prevo": "Maschiff",
+      "evoLevel": 30,
+      "eggGroups": [
+        "Field"
+      ]
+    }
+  ]
+}

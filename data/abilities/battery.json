@@ -1,0 +1,14 @@
+{
+  "id": "battery",
+  "versions": [
+    {
+      "patches": "*",
+      "onAllyBasePowerPriority": 22,
+      "flags": {},
+      "name": "Battery",
+      "rating": 0,
+      "num": 217,
+      "shortDesc": "This Pokemon's allies have the power of their special attacks multiplied by 1.3."
+    }
+  ]
+}

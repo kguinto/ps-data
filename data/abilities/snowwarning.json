@@ -1,0 +1,13 @@
+{
+  "id": "snowwarning",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {},
+      "name": "Snow Warning",
+      "rating": 4,
+      "num": 117,
+      "shortDesc": "On switch-in, this Pokemon summons Snow."
+    }
+  ]
+}

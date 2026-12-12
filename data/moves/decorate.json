@@ -1,0 +1,26 @@
+{
+  "id": "decorate",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 777,
+      "accuracy": true,
+      "basePower": 0,
+      "category": "Status",
+      "name": "Decorate",
+      "pp": 15,
+      "priority": 0,
+      "flags": {
+        "allyanim": 1
+      },
+      "boosts": {
+        "atk": 2,
+        "spa": 2
+      },
+      "target": "normal",
+      "type": "Fairy",
+      "desc": "Raises the target's Attack and Special Attack by 2 stages.",
+      "shortDesc": "Raises the target's Attack and Sp. Atk by 2."
+    }
+  ]
+}

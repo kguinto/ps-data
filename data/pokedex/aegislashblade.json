@@ -1,0 +1,36 @@
+{
+  "id": "aegislashblade",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 681,
+      "name": "Aegislash-Blade",
+      "baseSpecies": "Aegislash",
+      "forme": "Blade",
+      "types": [
+        "Steel",
+        "Ghost"
+      ],
+      "baseStats": {
+        "hp": 60,
+        "atk": 140,
+        "def": 50,
+        "spa": 140,
+        "spd": 50,
+        "spe": 60
+      },
+      "abilities": {
+        "0": "Stance Change"
+      },
+      "heightm": 1.7,
+      "weightkg": 53,
+      "color": "Brown",
+      "eggGroups": [
+        "Mineral"
+      ],
+      "requiredAbility": "Stance Change",
+      "battleOnly": "Aegislash",
+      "formeName": "Blade Forme"
+    }
+  ]
+}

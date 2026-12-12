@@ -1,0 +1,16 @@
+{
+  "id": "ironball",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Iron Ball",
+      "spritenum": 224,
+      "fling": {
+        "basePower": 130
+      },
+      "num": 278,
+      "gen": 4,
+      "shortDesc": "Holder is grounded, Speed halved. If Flying type, takes neutral Ground damage."
+    }
+  ]
+}

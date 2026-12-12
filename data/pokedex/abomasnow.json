@@ -1,0 +1,42 @@
+{
+  "id": "abomasnow",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 460,
+      "name": "Abomasnow",
+      "types": [
+        "Grass",
+        "Ice"
+      ],
+      "baseStats": {
+        "hp": 90,
+        "atk": 92,
+        "def": 75,
+        "spa": 92,
+        "spd": 85,
+        "spe": 60
+      },
+      "abilities": {
+        "0": "Snow Warning",
+        "H": "Soundproof"
+      },
+      "heightm": 2.2,
+      "weightkg": 135.5,
+      "color": "White",
+      "prevo": "Snover",
+      "evoLevel": 40,
+      "eggGroups": [
+        "Monster",
+        "Grass"
+      ],
+      "otherFormes": [
+        "Abomasnow-Mega"
+      ],
+      "formeOrder": [
+        "Abomasnow",
+        "Abomasnow-Mega"
+      ]
+    }
+  ]
+}

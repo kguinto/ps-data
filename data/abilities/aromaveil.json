@@ -1,0 +1,16 @@
+{
+  "id": "aromaveil",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {
+        "breakable": 1
+      },
+      "name": "Aroma Veil",
+      "rating": 2,
+      "num": 165,
+      "desc": "This Pokemon and its allies cannot become affected by Attract, Disable, Encore, Heal Block, Taunt, or Torment.",
+      "shortDesc": "Protects user/allies from Attract, Disable, Encore, Heal Block, Taunt, and Torment."
+    }
+  ]
+}

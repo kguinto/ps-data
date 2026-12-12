@@ -1,0 +1,34 @@
+{
+  "id": "vanilluxe",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 584,
+      "name": "Vanilluxe",
+      "types": [
+        "Ice"
+      ],
+      "baseStats": {
+        "hp": 71,
+        "atk": 95,
+        "def": 85,
+        "spa": 110,
+        "spd": 95,
+        "spe": 79
+      },
+      "abilities": {
+        "0": "Ice Body",
+        "1": "Snow Warning",
+        "H": "Weak Armor"
+      },
+      "heightm": 1.3,
+      "weightkg": 57.5,
+      "color": "White",
+      "prevo": "Vanillish",
+      "evoLevel": 47,
+      "eggGroups": [
+        "Mineral"
+      ]
+    }
+  ]
+}

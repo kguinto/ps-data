@@ -1,0 +1,71 @@
+{
+  "id": "malamarmega",
+  "versions": [
+    {
+      "patches": "<2026.6.17",
+      "num": 687,
+      "name": "Malamar-Mega",
+      "baseSpecies": "Malamar",
+      "forme": "Mega",
+      "types": [
+        "Dark",
+        "Psychic"
+      ],
+      "baseStats": {
+        "hp": 86,
+        "atk": 102,
+        "def": 88,
+        "spa": 98,
+        "spd": 120,
+        "spe": 88
+      },
+      "abilities": {
+        "0": "Contrary",
+        "1": "Suction Cups",
+        "H": "Infiltrator"
+      },
+      "heightm": 2.9,
+      "weightkg": 69.8,
+      "color": "Blue",
+      "eggGroups": [
+        "Water 1",
+        "Water 2"
+      ],
+      "requiredItem": "Malamarite",
+      "gen": 9,
+      "formeName": "Mega Malamar"
+    },
+    {
+      "patches": ">=2026.6.17",
+      "num": 687,
+      "name": "Malamar-Mega",
+      "baseSpecies": "Malamar",
+      "forme": "Mega",
+      "types": [
+        "Dark",
+        "Psychic"
+      ],
+      "baseStats": {
+        "hp": 86,
+        "atk": 102,
+        "def": 88,
+        "spa": 98,
+        "spd": 120,
+        "spe": 88
+      },
+      "abilities": {
+        "0": "Contrary"
+      },
+      "heightm": 2.9,
+      "weightkg": 69.8,
+      "color": "Blue",
+      "eggGroups": [
+        "Water 1",
+        "Water 2"
+      ],
+      "requiredItem": "Malamarite",
+      "gen": 9,
+      "formeName": "Mega Malamar"
+    }
+  ]
+}

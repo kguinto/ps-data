@@ -1,0 +1,13 @@
+{
+  "id": "frisk",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {},
+      "name": "Frisk",
+      "rating": 1.5,
+      "num": 119,
+      "shortDesc": "On switch-in, this Pokemon identifies the held items of all opposing Pokemon."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "raichualola",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 26,
+      "name": "Raichu-Alola",
+      "baseSpecies": "Raichu",
+      "forme": "Alola",
+      "types": [
+        "Electric",
+        "Psychic"
+      ],
+      "baseStats": {
+        "hp": 60,
+        "atk": 85,
+        "def": 50,
+        "spa": 95,
+        "spd": 85,
+        "spe": 110
+      },
+      "abilities": {
+        "0": "Surge Surfer"
+      },
+      "heightm": 0.7,
+      "weightkg": 21,
+      "color": "Brown",
+      "prevo": "Pikachu",
+      "evoType": "useItem",
+      "evoItem": "Thunder Stone",
+      "evoRegion": "Alola",
+      "eggGroups": [
+        "Field",
+        "Fairy"
+      ],
+      "formeName": "Alolan Form"
+    }
+  ]
+}

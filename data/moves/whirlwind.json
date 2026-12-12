@@ -1,0 +1,36 @@
+{
+  "id": "whirlwind",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 18,
+      "accuracy": true,
+      "basePower": 0,
+      "category": "Status",
+      "name": "Whirlwind",
+      "pp": 20,
+      "priority": -6,
+      "flags": {
+        "reflectable": 1,
+        "mirror": 1,
+        "bypasssub": 1,
+        "allyanim": 1,
+        "metronome": 1,
+        "noassist": 1,
+        "failcopycat": 1,
+        "wind": 1
+      },
+      "forceSwitch": true,
+      "target": "normal",
+      "type": "Normal",
+      "zMove": {
+        "boost": {
+          "spd": 1
+        }
+      },
+      "contestType": "Clever",
+      "desc": "The target is forced to switch out and be replaced with a random unfainted ally. Fails if the target is the last unfainted Pokemon in its party, or if the target used Ingrain previously or has the Suction Cups Ability.",
+      "shortDesc": "Forces the target to switch to a random ally."
+    }
+  ]
+}

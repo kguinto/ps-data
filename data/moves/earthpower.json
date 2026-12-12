@@ -1,0 +1,32 @@
+{
+  "id": "earthpower",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 414,
+      "accuracy": 100,
+      "basePower": 90,
+      "category": "Special",
+      "name": "Earth Power",
+      "pp": 10,
+      "priority": 0,
+      "flags": {
+        "protect": 1,
+        "mirror": 1,
+        "nonsky": 1,
+        "metronome": 1
+      },
+      "secondary": {
+        "chance": 10,
+        "boosts": {
+          "spd": -1
+        }
+      },
+      "target": "normal",
+      "type": "Ground",
+      "contestType": "Beautiful",
+      "desc": "Has a 10% chance to lower the target's Special Defense by 1 stage.",
+      "shortDesc": "10% chance to lower the target's Sp. Def by 1."
+    }
+  ]
+}

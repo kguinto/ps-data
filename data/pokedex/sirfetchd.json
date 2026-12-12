@@ -1,0 +1,35 @@
+{
+  "id": "sirfetchd",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 865,
+      "name": "Sirfetch’d",
+      "types": [
+        "Fighting"
+      ],
+      "baseStats": {
+        "hp": 62,
+        "atk": 135,
+        "def": 95,
+        "spa": 68,
+        "spd": 82,
+        "spe": 65
+      },
+      "abilities": {
+        "0": "Steadfast",
+        "H": "Scrappy"
+      },
+      "heightm": 0.8,
+      "weightkg": 117,
+      "color": "White",
+      "prevo": "Farfetch’d-Galar",
+      "evoType": "other",
+      "evoCondition": "Land 3 critical hits in 1 battle",
+      "eggGroups": [
+        "Flying",
+        "Field"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "ditto",
+  "versions": [
+    {
+      "patches": "*",
+      "moves": [
+        "transform"
+      ]
+    }
+  ]
+}

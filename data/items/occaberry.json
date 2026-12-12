@@ -1,0 +1,18 @@
+{
+  "id": "occaberry",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Occa Berry",
+      "spritenum": 311,
+      "isBerry": true,
+      "naturalGift": {
+        "basePower": 80,
+        "type": "Fire"
+      },
+      "num": 184,
+      "gen": 4,
+      "shortDesc": "Halves damage taken from a supereffective Fire-type attack. Single use."
+    }
+  ]
+}

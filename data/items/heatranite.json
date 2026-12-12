@@ -1,0 +1,19 @@
+{
+  "id": "heatranite",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Heatranite",
+      "spritenum": 503,
+      "megaStone": {
+        "Heatran": "Heatran-Mega"
+      },
+      "itemUser": [
+        "Heatran"
+      ],
+      "num": 2567,
+      "gen": 9,
+      "shortDesc": "If held by a Heatran, this item allows it to Mega Evolve in battle."
+    }
+  ]
+}

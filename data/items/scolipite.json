@@ -1,0 +1,19 @@
+{
+  "id": "scolipite",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Scolipite",
+      "spritenum": 554,
+      "megaStone": {
+        "Scolipede": "Scolipede-Mega"
+      },
+      "itemUser": [
+        "Scolipede"
+      ],
+      "num": 2571,
+      "gen": 9,
+      "shortDesc": "If held by a Scolipede, this item allows it to Mega Evolve in battle."
+    }
+  ]
+}

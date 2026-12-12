@@ -1,0 +1,14 @@
+{
+  "id": "hugepower",
+  "versions": [
+    {
+      "patches": "*",
+      "onModifyAtkPriority": 5,
+      "flags": {},
+      "name": "Huge Power",
+      "rating": 5,
+      "num": 37,
+      "shortDesc": "This Pokemon's Attack is doubled."
+    }
+  ]
+}

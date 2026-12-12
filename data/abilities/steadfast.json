@@ -1,0 +1,13 @@
+{
+  "id": "steadfast",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {},
+      "name": "Steadfast",
+      "rating": 1,
+      "num": 80,
+      "shortDesc": "If this Pokemon flinches, its Speed is raised by 1 stage."
+    }
+  ]
+}

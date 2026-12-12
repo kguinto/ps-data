@@ -1,0 +1,15 @@
+{
+  "id": "vitalspirit",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {
+        "breakable": 1
+      },
+      "name": "Vital Spirit",
+      "rating": 1.5,
+      "num": 72,
+      "shortDesc": "This Pokemon cannot fall asleep. Gaining this Ability while asleep cures it."
+    }
+  ]
+}

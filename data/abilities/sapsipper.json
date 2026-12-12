@@ -1,0 +1,17 @@
+{
+  "id": "sapsipper",
+  "versions": [
+    {
+      "patches": "*",
+      "onTryHitPriority": 1,
+      "flags": {
+        "breakable": 1
+      },
+      "name": "Sap Sipper",
+      "rating": 3,
+      "num": 157,
+      "desc": "This Pokemon is immune to Grass-type moves and raises its Attack by 1 stage when hit by a Grass-type move.",
+      "shortDesc": "This Pokemon's Attack is raised 1 stage if hit by a Grass move; Grass immunity."
+    }
+  ]
+}

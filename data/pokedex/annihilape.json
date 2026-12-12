@@ -1,0 +1,36 @@
+{
+  "id": "annihilape",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 979,
+      "name": "Annihilape",
+      "types": [
+        "Fighting",
+        "Ghost"
+      ],
+      "baseStats": {
+        "hp": 110,
+        "atk": 115,
+        "def": 80,
+        "spa": 50,
+        "spd": 90,
+        "spe": 90
+      },
+      "abilities": {
+        "0": "Vital Spirit",
+        "1": "Inner Focus",
+        "H": "Defiant"
+      },
+      "heightm": 1.2,
+      "weightkg": 56,
+      "color": "Gray",
+      "prevo": "Primeape",
+      "evoType": "other",
+      "evoCondition": "Use Rage Fist 20 times and level-up",
+      "eggGroups": [
+        "Field"
+      ]
+    }
+  ]
+}

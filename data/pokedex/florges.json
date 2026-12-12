@@ -1,0 +1,50 @@
+{
+  "id": "florges",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 671,
+      "name": "Florges",
+      "baseForme": "Red",
+      "types": [
+        "Fairy"
+      ],
+      "gender": "F",
+      "baseStats": {
+        "hp": 78,
+        "atk": 65,
+        "def": 68,
+        "spa": 112,
+        "spd": 154,
+        "spe": 75
+      },
+      "abilities": {
+        "0": "Flower Veil",
+        "H": "Symbiosis"
+      },
+      "heightm": 1.1,
+      "weightkg": 10,
+      "color": "White",
+      "prevo": "Floette",
+      "evoType": "useItem",
+      "evoItem": "Shiny Stone",
+      "eggGroups": [
+        "Fairy"
+      ],
+      "cosmeticFormes": [
+        "Florges-Blue",
+        "Florges-Orange",
+        "Florges-White",
+        "Florges-Yellow"
+      ],
+      "formeOrder": [
+        "Florges",
+        "Florges-Yellow",
+        "Florges-Orange",
+        "Florges-Blue",
+        "Florges-White"
+      ],
+      "formeName": "Red Flower"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "houndstone",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 972,
+      "name": "Houndstone",
+      "types": [
+        "Ghost"
+      ],
+      "baseStats": {
+        "hp": 72,
+        "atk": 101,
+        "def": 100,
+        "spa": 50,
+        "spd": 97,
+        "spe": 68
+      },
+      "abilities": {
+        "0": "Sand Rush",
+        "H": "Fluffy"
+      },
+      "heightm": 2,
+      "weightkg": 15,
+      "color": "White",
+      "prevo": "Greavard",
+      "evoLevel": 30,
+      "evoCondition": "at night",
+      "eggGroups": [
+        "Field"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "hospitality",
+  "versions": [
+    {
+      "patches": "*",
+      "onSwitchInPriority": -2,
+      "flags": {},
+      "name": "Hospitality",
+      "rating": 0,
+      "num": 299,
+      "shortDesc": "On switch-in, this Pokemon restores 1/4 of its ally's maximum HP, rounded down."
+    }
+  ]
+}

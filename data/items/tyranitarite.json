@@ -1,0 +1,19 @@
+{
+  "id": "tyranitarite",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Tyranitarite",
+      "spritenum": 607,
+      "megaStone": {
+        "Tyranitar": "Tyranitar-Mega"
+      },
+      "itemUser": [
+        "Tyranitar"
+      ],
+      "num": 669,
+      "gen": 6,
+      "shortDesc": "If held by a Tyranitar, this item allows it to Mega Evolve in battle."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "aerialace",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 332,
+      "accuracy": true,
+      "basePower": 60,
+      "category": "Physical",
+      "name": "Aerial Ace",
+      "pp": 20,
+      "priority": 0,
+      "flags": {
+        "contact": 1,
+        "protect": 1,
+        "mirror": 1,
+        "distance": 1,
+        "metronome": 1,
+        "slicing": 1
+      },
+      "target": "any",
+      "type": "Flying",
+      "contestType": "Cool",
+      "shortDesc": "This move does not check accuracy."
+    }
+  ]
+}

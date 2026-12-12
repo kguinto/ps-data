@@ -1,0 +1,37 @@
+{
+  "id": "roserade",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 407,
+      "name": "Roserade",
+      "types": [
+        "Grass",
+        "Poison"
+      ],
+      "baseStats": {
+        "hp": 60,
+        "atk": 70,
+        "def": 65,
+        "spa": 125,
+        "spd": 105,
+        "spe": 90
+      },
+      "abilities": {
+        "0": "Natural Cure",
+        "1": "Poison Point",
+        "H": "Technician"
+      },
+      "heightm": 0.9,
+      "weightkg": 14.5,
+      "color": "Green",
+      "prevo": "Roselia",
+      "evoType": "useItem",
+      "evoItem": "Shiny Stone",
+      "eggGroups": [
+        "Fairy",
+        "Grass"
+      ]
+    }
+  ]
+}

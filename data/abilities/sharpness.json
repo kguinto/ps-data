@@ -1,0 +1,14 @@
+{
+  "id": "sharpness",
+  "versions": [
+    {
+      "patches": "*",
+      "onBasePowerPriority": 19,
+      "flags": {},
+      "name": "Sharpness",
+      "rating": 3.5,
+      "num": 292,
+      "shortDesc": "This Pokemon's slicing moves have their power multiplied by 1.5."
+    }
+  ]
+}

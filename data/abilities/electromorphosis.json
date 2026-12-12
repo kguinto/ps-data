@@ -1,0 +1,14 @@
+{
+  "id": "electromorphosis",
+  "versions": [
+    {
+      "patches": "*",
+      "onDamagingHitOrder": 1,
+      "flags": {},
+      "name": "Electromorphosis",
+      "rating": 3,
+      "num": 280,
+      "shortDesc": "This Pokemon gains the Charge effect when it takes a hit from an attack."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "clearbody",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {
+        "breakable": 1
+      },
+      "name": "Clear Body",
+      "rating": 2,
+      "num": 29,
+      "shortDesc": "Prevents other Pokemon from lowering this Pokemon's stat stages."
+    }
+  ]
+}

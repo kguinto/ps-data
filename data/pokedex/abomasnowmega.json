@@ -1,0 +1,36 @@
+{
+  "id": "abomasnowmega",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 460,
+      "name": "Abomasnow-Mega",
+      "baseSpecies": "Abomasnow",
+      "forme": "Mega",
+      "types": [
+        "Grass",
+        "Ice"
+      ],
+      "baseStats": {
+        "hp": 90,
+        "atk": 132,
+        "def": 105,
+        "spa": 132,
+        "spd": 105,
+        "spe": 30
+      },
+      "abilities": {
+        "0": "Snow Warning"
+      },
+      "heightm": 2.7,
+      "weightkg": 185,
+      "color": "White",
+      "eggGroups": [
+        "Monster",
+        "Grass"
+      ],
+      "requiredItem": "Abomasite",
+      "formeName": "Mega Abomasnow"
+    }
+  ]
+}

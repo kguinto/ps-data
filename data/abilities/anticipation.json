@@ -1,0 +1,14 @@
+{
+  "id": "anticipation",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {},
+      "name": "Anticipation",
+      "rating": 0.5,
+      "num": 107,
+      "desc": "On switch-in, this Pokemon is alerted if any opposing Pokemon has an attacking move with a type that is super effective against this Pokemon, or any OHKO move. This effect considers Hidden Power to be its determined type, and every other move to be its original type.",
+      "shortDesc": "On switch-in, this Pokemon shudders if any foe has a supereffective or OHKO move."
+    }
+  ]
+}

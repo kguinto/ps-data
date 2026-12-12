@@ -1,0 +1,14 @@
+{
+  "id": "toxicchain",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {},
+      "name": "Toxic Chain",
+      "rating": 4.5,
+      "num": 305,
+      "desc": "This Pokemon's attacks have a 30% chance of badly poisoning. This effect comes before a move's inherent secondary effect chance.",
+      "shortDesc": "This Pokemon's attacks have a 30% chance of badly poisoning."
+    }
+  ]
+}

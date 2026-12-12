@@ -1,0 +1,20 @@
+{
+  "id": "forecast",
+  "versions": [
+    {
+      "patches": "*",
+      "onSwitchInPriority": -2,
+      "flags": {
+        "failroleplay": 1,
+        "noreceiver": 1,
+        "noentrain": 1,
+        "notrace": 1
+      },
+      "name": "Forecast",
+      "rating": 2,
+      "num": 59,
+      "desc": "If this Pokemon is a Castform, its type changes to the current weather condition's type, except Sandstorm. This effect is prevented if this Pokemon is holding a Utility Umbrella and the weather is Rain or Sun.",
+      "shortDesc": "Castform's type changes to the current weather condition's type, except Sandstorm."
+    }
+  ]
+}

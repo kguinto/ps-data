@@ -1,0 +1,17 @@
+{
+  "id": "widelens",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Wide Lens",
+      "spritenum": 537,
+      "fling": {
+        "basePower": 10
+      },
+      "onSourceModifyAccuracyPriority": -2,
+      "num": 265,
+      "gen": 4,
+      "shortDesc": "The accuracy of attacks by the holder is 1.1×."
+    }
+  ]
+}

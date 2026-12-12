@@ -1,0 +1,41 @@
+{
+  "id": "staraptor",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 398,
+      "name": "Staraptor",
+      "types": [
+        "Normal",
+        "Flying"
+      ],
+      "baseStats": {
+        "hp": 85,
+        "atk": 120,
+        "def": 70,
+        "spa": 50,
+        "spd": 60,
+        "spe": 100
+      },
+      "abilities": {
+        "0": "Intimidate",
+        "H": "Reckless"
+      },
+      "heightm": 1.2,
+      "weightkg": 24.9,
+      "color": "Brown",
+      "prevo": "Staravia",
+      "evoLevel": 34,
+      "eggGroups": [
+        "Flying"
+      ],
+      "otherFormes": [
+        "Staraptor-Mega"
+      ],
+      "formeOrder": [
+        "Staraptor",
+        "Staraptor-Mega"
+      ]
+    }
+  ]
+}

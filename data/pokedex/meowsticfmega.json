@@ -1,0 +1,37 @@
+{
+  "id": "meowsticfmega",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 678,
+      "name": "Meowstic-F-Mega",
+      "baseSpecies": "Meowstic",
+      "forme": "F-Mega",
+      "types": [
+        "Psychic"
+      ],
+      "gender": "F",
+      "baseStats": {
+        "hp": 74,
+        "atk": 48,
+        "def": 76,
+        "spa": 143,
+        "spd": 101,
+        "spe": 124
+      },
+      "abilities": {
+        "0": "Trace"
+      },
+      "heightm": 0.8,
+      "weightkg": 10.1,
+      "color": "White",
+      "eggGroups": [
+        "Field"
+      ],
+      "requiredItem": "Meowsticite",
+      "battleOnly": "Meowstic-F",
+      "gen": 9,
+      "formeName": "Mega Meowstic (Female)"
+    }
+  ]
+}

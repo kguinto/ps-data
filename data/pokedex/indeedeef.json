@@ -1,0 +1,37 @@
+{
+  "id": "indeedeef",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 876,
+      "name": "Indeedee-F",
+      "baseSpecies": "Indeedee",
+      "forme": "F",
+      "types": [
+        "Psychic",
+        "Normal"
+      ],
+      "gender": "F",
+      "baseStats": {
+        "hp": 70,
+        "atk": 55,
+        "def": 65,
+        "spa": 95,
+        "spd": 105,
+        "spe": 85
+      },
+      "abilities": {
+        "0": "Own Tempo",
+        "1": "Synchronize",
+        "H": "Psychic Surge"
+      },
+      "heightm": 0.9,
+      "weightkg": 28,
+      "color": "Purple",
+      "eggGroups": [
+        "Fairy"
+      ],
+      "formeName": "Female"
+    }
+  ]
+}

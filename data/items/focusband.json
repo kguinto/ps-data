@@ -1,0 +1,17 @@
+{
+  "id": "focusband",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Focus Band",
+      "spritenum": 150,
+      "fling": {
+        "basePower": 10
+      },
+      "onDamagePriority": -40,
+      "num": 230,
+      "gen": 2,
+      "shortDesc": "Holder has a 10% chance to survive an attack that would KO it with 1 HP."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "chandelurite",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Chandelurite",
+      "spritenum": 557,
+      "megaStone": {
+        "Chandelure": "Chandelure-Mega"
+      },
+      "itemUser": [
+        "Chandelure"
+      ],
+      "num": 2574,
+      "gen": 9,
+      "shortDesc": "If held by a Chandelure, this item allows it to Mega Evolve in battle."
+    }
+  ]
+}

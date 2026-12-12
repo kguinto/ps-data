@@ -1,0 +1,25 @@
+{
+  "id": "lashout",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 808,
+      "accuracy": 100,
+      "basePower": 75,
+      "category": "Physical",
+      "name": "Lash Out",
+      "pp": 5,
+      "priority": 0,
+      "flags": {
+        "contact": 1,
+        "protect": 1,
+        "mirror": 1,
+        "metronome": 1
+      },
+      "target": "normal",
+      "type": "Dark",
+      "desc": "Power doubles if the user had a stat stage lowered this turn.",
+      "shortDesc": "2× power if the user had a stat lowered this turn."
+    }
+  ]
+}

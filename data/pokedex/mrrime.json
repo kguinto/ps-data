@@ -1,0 +1,35 @@
+{
+  "id": "mrrime",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 866,
+      "name": "Mr. Rime",
+      "types": [
+        "Ice",
+        "Psychic"
+      ],
+      "baseStats": {
+        "hp": 80,
+        "atk": 85,
+        "def": 75,
+        "spa": 110,
+        "spd": 100,
+        "spe": 70
+      },
+      "abilities": {
+        "0": "Tangled Feet",
+        "1": "Screen Cleaner",
+        "H": "Ice Body"
+      },
+      "heightm": 1.5,
+      "weightkg": 58.2,
+      "color": "Purple",
+      "prevo": "Mr. Mime-Galar",
+      "evoLevel": 42,
+      "eggGroups": [
+        "Human-Like"
+      ]
+    }
+  ]
+}

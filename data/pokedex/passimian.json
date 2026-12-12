@@ -1,0 +1,31 @@
+{
+  "id": "passimian",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 766,
+      "name": "Passimian",
+      "types": [
+        "Fighting"
+      ],
+      "baseStats": {
+        "hp": 100,
+        "atk": 120,
+        "def": 90,
+        "spa": 40,
+        "spd": 60,
+        "spe": 80
+      },
+      "abilities": {
+        "0": "Receiver",
+        "H": "Defiant"
+      },
+      "heightm": 2,
+      "weightkg": 82.8,
+      "color": "White",
+      "eggGroups": [
+        "Field"
+      ]
+    }
+  ]
+}

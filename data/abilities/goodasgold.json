@@ -1,0 +1,15 @@
+{
+  "id": "goodasgold",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {
+        "breakable": 1
+      },
+      "name": "Good as Gold",
+      "rating": 5,
+      "num": 283,
+      "shortDesc": "This Pokemon is immune to Status moves."
+    }
+  ]
+}

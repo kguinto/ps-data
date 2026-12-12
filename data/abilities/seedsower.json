@@ -1,0 +1,13 @@
+{
+  "id": "seedsower",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {},
+      "name": "Seed Sower",
+      "rating": 2.5,
+      "num": 269,
+      "shortDesc": "When this Pokemon is hit by an attack, the effect of Grassy Terrain begins."
+    }
+  ]
+}

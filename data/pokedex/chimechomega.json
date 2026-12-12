@@ -1,0 +1,36 @@
+{
+  "id": "chimechomega",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 358,
+      "name": "Chimecho-Mega",
+      "baseSpecies": "Chimecho",
+      "forme": "Mega",
+      "types": [
+        "Psychic",
+        "Steel"
+      ],
+      "baseStats": {
+        "hp": 75,
+        "atk": 50,
+        "def": 110,
+        "spa": 135,
+        "spd": 120,
+        "spe": 65
+      },
+      "abilities": {
+        "0": "Levitate"
+      },
+      "heightm": 1.2,
+      "weightkg": 8,
+      "color": "Blue",
+      "eggGroups": [
+        "Amorphous"
+      ],
+      "requiredItem": "Chimechite",
+      "gen": 9,
+      "formeName": "Mega Chimecho"
+    }
+  ]
+}

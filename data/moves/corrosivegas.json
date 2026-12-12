@@ -1,0 +1,26 @@
+{
+  "id": "corrosivegas",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 810,
+      "accuracy": 100,
+      "basePower": 0,
+      "category": "Status",
+      "name": "Corrosive Gas",
+      "pp": 20,
+      "priority": 0,
+      "flags": {
+        "protect": 1,
+        "reflectable": 1,
+        "mirror": 1,
+        "allyanim": 1,
+        "metronome": 1
+      },
+      "target": "allAdjacent",
+      "type": "Poison",
+      "desc": "The target loses its held item. This move cannot cause Pokemon with the Sticky Hold Ability to lose their held item or cause a Kyogre, Groudon, Dialga, Palkia, Giratina, Arceus, Genesect, Silvally, Zacian, Zamazenta, Paradox Pokemon, or Ogerpon to lose their Blue Orb, Red Orb, Adamant Crystal, Lustrous Globe, Griseous Core, Plate, Drive, Memory, Rusted Sword, Rusted Shield, Booster Energy, or Mask, respectively. In this case, Paradox Pokemon include every species with the Protosynthesis and Quark Drive Abilities, except Gouging Fire, Raging Bolt, Iron Boulder, and Iron Crown. Items lost to this move cannot be regained with Recycle or the Harvest Ability.",
+      "shortDesc": "Removes adjacent Pokemon's held items."
+    }
+  ]
+}

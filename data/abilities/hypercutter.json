@@ -1,0 +1,15 @@
+{
+  "id": "hypercutter",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {
+        "breakable": 1
+      },
+      "name": "Hyper Cutter",
+      "rating": 1.5,
+      "num": 52,
+      "shortDesc": "Prevents other Pokemon from lowering this Pokemon's Attack stat stage."
+    }
+  ]
+}

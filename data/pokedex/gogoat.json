@@ -1,0 +1,33 @@
+{
+  "id": "gogoat",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 673,
+      "name": "Gogoat",
+      "types": [
+        "Grass"
+      ],
+      "baseStats": {
+        "hp": 123,
+        "atk": 100,
+        "def": 62,
+        "spa": 97,
+        "spd": 81,
+        "spe": 68
+      },
+      "abilities": {
+        "0": "Sap Sipper",
+        "H": "Grass Pelt"
+      },
+      "heightm": 1.7,
+      "weightkg": 91,
+      "color": "Brown",
+      "prevo": "Skiddo",
+      "evoLevel": 32,
+      "eggGroups": [
+        "Field"
+      ]
+    }
+  ]
+}

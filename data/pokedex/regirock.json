@@ -1,0 +1,35 @@
+{
+  "id": "regirock",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 377,
+      "name": "Regirock",
+      "types": [
+        "Rock"
+      ],
+      "gender": "N",
+      "baseStats": {
+        "hp": 80,
+        "atk": 100,
+        "def": 200,
+        "spa": 50,
+        "spd": 100,
+        "spe": 50
+      },
+      "abilities": {
+        "0": "Clear Body",
+        "H": "Sturdy"
+      },
+      "heightm": 1.7,
+      "weightkg": 230,
+      "color": "Brown",
+      "tags": [
+        "Sub-Legendary"
+      ],
+      "eggGroups": [
+        "Undiscovered"
+      ]
+    }
+  ]
+}

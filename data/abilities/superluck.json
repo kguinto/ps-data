@@ -1,0 +1,13 @@
+{
+  "id": "superluck",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {},
+      "name": "Super Luck",
+      "rating": 1.5,
+      "num": 105,
+      "shortDesc": "This Pokemon's critical hit ratio is raised by 1 stage."
+    }
+  ]
+}

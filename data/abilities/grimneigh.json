@@ -1,0 +1,14 @@
+{
+  "id": "grimneigh",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {},
+      "name": "Grim Neigh",
+      "rating": 3,
+      "num": 265,
+      "desc": "This Pokemon's Special Attack is raised by 1 stage if it attacks and knocks out another Pokemon.",
+      "shortDesc": "This Pokemon's Sp. Atk is raised by 1 stage if it attacks and KOes another Pokemon."
+    }
+  ]
+}

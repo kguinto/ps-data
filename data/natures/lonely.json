@@ -1,0 +1,11 @@
+{
+  "id": "lonely",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Lonely",
+      "plus": "atk",
+      "minus": "def"
+    }
+  ]
+}

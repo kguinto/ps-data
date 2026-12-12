@@ -1,0 +1,19 @@
+{
+  "id": "baxcalibrite",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Baxcalibrite",
+      "spritenum": 514,
+      "megaStone": {
+        "Baxcalibur": "Baxcalibur-Mega"
+      },
+      "itemUser": [
+        "Baxcalibur"
+      ],
+      "num": 2648,
+      "gen": 9,
+      "shortDesc": "If held by a Baxcalibur, this item allows it to Mega Evolve in battle."
+    }
+  ]
+}

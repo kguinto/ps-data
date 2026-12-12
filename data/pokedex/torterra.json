@@ -1,0 +1,39 @@
+{
+  "id": "torterra",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 389,
+      "name": "Torterra",
+      "types": [
+        "Grass",
+        "Ground"
+      ],
+      "genderRatio": {
+        "M": 0.875,
+        "F": 0.125
+      },
+      "baseStats": {
+        "hp": 95,
+        "atk": 109,
+        "def": 105,
+        "spa": 75,
+        "spd": 85,
+        "spe": 56
+      },
+      "abilities": {
+        "0": "Overgrow",
+        "H": "Shell Armor"
+      },
+      "heightm": 2.2,
+      "weightkg": 310,
+      "color": "Green",
+      "prevo": "Grotle",
+      "evoLevel": 32,
+      "eggGroups": [
+        "Monster",
+        "Grass"
+      ]
+    }
+  ]
+}

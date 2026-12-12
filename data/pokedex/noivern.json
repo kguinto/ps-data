@@ -1,0 +1,36 @@
+{
+  "id": "noivern",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 715,
+      "name": "Noivern",
+      "types": [
+        "Flying",
+        "Dragon"
+      ],
+      "baseStats": {
+        "hp": 85,
+        "atk": 70,
+        "def": 80,
+        "spa": 97,
+        "spd": 80,
+        "spe": 123
+      },
+      "abilities": {
+        "0": "Frisk",
+        "1": "Infiltrator",
+        "H": "Telepathy"
+      },
+      "heightm": 1.5,
+      "weightkg": 85,
+      "color": "Purple",
+      "prevo": "Noibat",
+      "evoLevel": 48,
+      "eggGroups": [
+        "Flying",
+        "Dragon"
+      ]
+    }
+  ]
+}

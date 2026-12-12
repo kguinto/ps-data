@@ -1,0 +1,24 @@
+{
+  "id": "hydropump",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 56,
+      "accuracy": 80,
+      "basePower": 110,
+      "category": "Special",
+      "name": "Hydro Pump",
+      "pp": 5,
+      "priority": 0,
+      "flags": {
+        "protect": 1,
+        "mirror": 1,
+        "metronome": 1
+      },
+      "target": "normal",
+      "type": "Water",
+      "contestType": "Beautiful",
+      "shortDesc": "No additional effect."
+    }
+  ]
+}

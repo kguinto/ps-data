@@ -1,0 +1,32 @@
+{
+  "id": "toxic",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 92,
+      "accuracy": 90,
+      "basePower": 0,
+      "category": "Status",
+      "name": "Toxic",
+      "pp": 10,
+      "priority": 0,
+      "flags": {
+        "protect": 1,
+        "reflectable": 1,
+        "mirror": 1,
+        "metronome": 1
+      },
+      "status": "tox",
+      "target": "normal",
+      "type": "Poison",
+      "zMove": {
+        "boost": {
+          "def": 1
+        }
+      },
+      "contestType": "Clever",
+      "desc": "Badly poisons the target. If a Poison-type Pokemon uses this move, the target cannot avoid the attack, even if the target is in the middle of a two-turn move.",
+      "shortDesc": "Badly poisons the target. Poison types can't miss."
+    }
+  ]
+}

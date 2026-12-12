@@ -1,0 +1,16 @@
+{
+  "id": "shedskin",
+  "versions": [
+    {
+      "patches": "*",
+      "onResidualOrder": 5,
+      "onResidualSubOrder": 3,
+      "flags": {},
+      "name": "Shed Skin",
+      "rating": 3,
+      "num": 61,
+      "desc": "This Pokemon has a 33% chance to have its non-volatile status condition cured at the end of each turn.",
+      "shortDesc": "This Pokemon has a 33% chance to have its status cured at the end of each turn."
+    }
+  ]
+}

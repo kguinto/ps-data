@@ -1,0 +1,30 @@
+{
+  "id": "frenzyplant",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 338,
+      "accuracy": 90,
+      "basePower": 150,
+      "category": "Special",
+      "name": "Frenzy Plant",
+      "pp": 5,
+      "priority": 0,
+      "flags": {
+        "recharge": 1,
+        "protect": 1,
+        "mirror": 1,
+        "nonsky": 1,
+        "metronome": 1
+      },
+      "self": {
+        "volatileStatus": "mustrecharge"
+      },
+      "target": "normal",
+      "type": "Grass",
+      "contestType": "Cool",
+      "desc": "If this move is successful, the user must recharge on the following turn and cannot select a move.",
+      "shortDesc": "User cannot move next turn."
+    }
+  ]
+}

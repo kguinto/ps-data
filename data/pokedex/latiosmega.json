@@ -1,0 +1,36 @@
+{
+  "id": "latiosmega",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 381,
+      "name": "Latios-Mega",
+      "baseSpecies": "Latios",
+      "forme": "Mega",
+      "types": [
+        "Dragon",
+        "Psychic"
+      ],
+      "gender": "M",
+      "baseStats": {
+        "hp": 80,
+        "atk": 130,
+        "def": 100,
+        "spa": 160,
+        "spd": 120,
+        "spe": 110
+      },
+      "abilities": {
+        "0": "Levitate"
+      },
+      "heightm": 2.3,
+      "weightkg": 70,
+      "color": "Purple",
+      "eggGroups": [
+        "Undiscovered"
+      ],
+      "requiredItem": "Latiosite",
+      "formeName": "Mega Latios"
+    }
+  ]
+}

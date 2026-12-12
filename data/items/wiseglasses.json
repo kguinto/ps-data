@@ -1,0 +1,17 @@
+{
+  "id": "wiseglasses",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Wise Glasses",
+      "spritenum": 539,
+      "fling": {
+        "basePower": 10
+      },
+      "onBasePowerPriority": 16,
+      "num": 267,
+      "gen": 4,
+      "shortDesc": "Holder's special attacks have 1.1× power."
+    }
+  ]
+}

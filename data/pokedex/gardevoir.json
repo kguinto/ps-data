@@ -1,0 +1,43 @@
+{
+  "id": "gardevoir",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 282,
+      "name": "Gardevoir",
+      "types": [
+        "Psychic",
+        "Fairy"
+      ],
+      "baseStats": {
+        "hp": 68,
+        "atk": 65,
+        "def": 65,
+        "spa": 125,
+        "spd": 115,
+        "spe": 80
+      },
+      "abilities": {
+        "0": "Synchronize",
+        "1": "Trace",
+        "H": "Telepathy"
+      },
+      "heightm": 1.6,
+      "weightkg": 48.4,
+      "color": "White",
+      "prevo": "Kirlia",
+      "evoLevel": 30,
+      "eggGroups": [
+        "Human-Like",
+        "Amorphous"
+      ],
+      "otherFormes": [
+        "Gardevoir-Mega"
+      ],
+      "formeOrder": [
+        "Gardevoir",
+        "Gardevoir-Mega"
+      ]
+    }
+  ]
+}

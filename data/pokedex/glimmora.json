@@ -1,0 +1,41 @@
+{
+  "id": "glimmora",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 970,
+      "name": "Glimmora",
+      "types": [
+        "Rock",
+        "Poison"
+      ],
+      "baseStats": {
+        "hp": 83,
+        "atk": 55,
+        "def": 90,
+        "spa": 130,
+        "spd": 81,
+        "spe": 86
+      },
+      "abilities": {
+        "0": "Toxic Debris",
+        "H": "Corrosion"
+      },
+      "heightm": 1.5,
+      "weightkg": 45,
+      "color": "Blue",
+      "prevo": "Glimmet",
+      "evoLevel": 35,
+      "eggGroups": [
+        "Mineral"
+      ],
+      "otherFormes": [
+        "Glimmora-Mega"
+      ],
+      "formeOrder": [
+        "Glimmora",
+        "Glimmora-Mega"
+      ]
+    }
+  ]
+}

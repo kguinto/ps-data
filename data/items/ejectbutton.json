@@ -1,0 +1,17 @@
+{
+  "id": "ejectbutton",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Eject Button",
+      "spritenum": 118,
+      "fling": {
+        "basePower": 30
+      },
+      "onAfterMoveSecondaryPriority": 2,
+      "num": 547,
+      "gen": 5,
+      "shortDesc": "If holder survives a hit, it immediately switches out to a chosen ally. Single use."
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "perrserker",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 863,
+      "name": "Perrserker",
+      "types": [
+        "Steel"
+      ],
+      "baseStats": {
+        "hp": 70,
+        "atk": 110,
+        "def": 100,
+        "spa": 50,
+        "spd": 60,
+        "spe": 50
+      },
+      "abilities": {
+        "0": "Battle Armor",
+        "1": "Tough Claws",
+        "H": "Steely Spirit"
+      },
+      "heightm": 0.8,
+      "weightkg": 28,
+      "color": "Brown",
+      "prevo": "Meowth-Galar",
+      "evoLevel": 28,
+      "eggGroups": [
+        "Field"
+      ]
+    }
+  ]
+}

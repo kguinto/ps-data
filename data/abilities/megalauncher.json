@@ -1,0 +1,15 @@
+{
+  "id": "megalauncher",
+  "versions": [
+    {
+      "patches": "*",
+      "onBasePowerPriority": 19,
+      "flags": {},
+      "name": "Mega Launcher",
+      "rating": 3,
+      "num": 178,
+      "desc": "This Pokemon's pulse moves have their power multiplied by 1.5. Heal Pulse restores 3/4 of a target's maximum HP, rounded half down.",
+      "shortDesc": "This Pokemon's pulse moves have 1.5× power. Heal Pulse heals 3/4 target's max HP."
+    }
+  ]
+}

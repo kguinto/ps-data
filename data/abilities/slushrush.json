@@ -1,0 +1,13 @@
+{
+  "id": "slushrush",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {},
+      "name": "Slush Rush",
+      "rating": 3,
+      "num": 202,
+      "shortDesc": "If Snow is active, this Pokemon's Speed is doubled."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "squawkabilly",
+  "versions": [
+    {
+      "patches": ">=2026.9.9",
+      "moves": [
+        "aerialace",
+        "aircutter",
+        "airslash",
+        "bravebird",
+        "copycat",
+        "doubleedge",
+        "dualwingbeat",
+        "endeavor",
+        "endure",
+        "facade",
+        "faketears",
+        "featherdance",
+        "finalgambit",
+        "flatter",
+        "fly",
+        "foulplay",
+        "gigaimpact",
+        "heatwave",
+        "helpinghand",
+        "hurricane",
+        "hyperbeam",
+        "hypervoice",
+        "lashout",
+        "lunge",
+        "partingshot",
+        "pounce",
+        "protect",
+        "quickattack",
+        "rest",
+        "reversal",
+        "roost",
+        "scaryface",
+        "seedbomb",
+        "sleeptalk",
+        "substitute",
+        "sunnyday",
+        "swagger",
+        "tailwind",
+        "taunt",
+        "thief",
+        "torment",
+        "uproar",
+        "uturn"
+      ]
+    }
+  ]
+}

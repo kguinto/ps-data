@@ -1,0 +1,17 @@
+{
+  "id": "muscleband",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Muscle Band",
+      "spritenum": 297,
+      "fling": {
+        "basePower": 10
+      },
+      "onBasePowerPriority": 16,
+      "num": 266,
+      "gen": 4,
+      "shortDesc": "Holder's physical attacks have 1.1× power."
+    }
+  ]
+}

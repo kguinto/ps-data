@@ -1,0 +1,35 @@
+{
+  "id": "sharpedomega",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 319,
+      "name": "Sharpedo-Mega",
+      "baseSpecies": "Sharpedo",
+      "forme": "Mega",
+      "types": [
+        "Water",
+        "Dark"
+      ],
+      "baseStats": {
+        "hp": 70,
+        "atk": 140,
+        "def": 70,
+        "spa": 110,
+        "spd": 65,
+        "spe": 105
+      },
+      "abilities": {
+        "0": "Strong Jaw"
+      },
+      "heightm": 2.5,
+      "weightkg": 130.3,
+      "color": "Blue",
+      "eggGroups": [
+        "Water 2"
+      ],
+      "requiredItem": "Sharpedonite",
+      "formeName": "Mega Sharpedo"
+    }
+  ]
+}

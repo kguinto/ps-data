@@ -1,0 +1,29 @@
+{
+  "id": "direclaw",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 827,
+      "accuracy": 100,
+      "basePower": 80,
+      "category": "Physical",
+      "name": "Dire Claw",
+      "pp": 15,
+      "priority": 0,
+      "flags": {
+        "contact": 1,
+        "protect": 1,
+        "mirror": 1,
+        "metronome": 1,
+        "slicing": 1
+      },
+      "secondary": {
+        "chance": 30
+      },
+      "target": "normal",
+      "type": "Poison",
+      "desc": "Has a 30% chance to cause the target to either fall asleep, become poisoned, or become paralyzed.",
+      "shortDesc": "30% chance to sleep, poison, or paralyze target."
+    }
+  ]
+}

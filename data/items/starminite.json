@@ -1,0 +1,19 @@
+{
+  "id": "starminite",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Starminite",
+      "spritenum": 546,
+      "megaStone": {
+        "Starmie": "Starmie-Mega"
+      },
+      "itemUser": [
+        "Starmie"
+      ],
+      "num": 2561,
+      "gen": 9,
+      "shortDesc": "If held by a Starmie, this item allows it to Mega Evolve in battle."
+    }
+  ]
+}

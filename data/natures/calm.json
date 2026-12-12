@@ -1,0 +1,11 @@
+{
+  "id": "calm",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Calm",
+      "plus": "spd",
+      "minus": "atk"
+    }
+  ]
+}

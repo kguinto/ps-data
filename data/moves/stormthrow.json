@@ -1,0 +1,27 @@
+{
+  "id": "stormthrow",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 480,
+      "accuracy": 100,
+      "basePower": 60,
+      "category": "Physical",
+      "name": "Storm Throw",
+      "pp": 10,
+      "priority": 0,
+      "flags": {
+        "contact": 1,
+        "protect": 1,
+        "mirror": 1,
+        "metronome": 1
+      },
+      "willCrit": true,
+      "target": "normal",
+      "type": "Fighting",
+      "contestType": "Cool",
+      "desc": "This move is always a critical hit unless the target is under the effect of Lucky Chant or has the Battle Armor or Shell Armor Abilities.",
+      "shortDesc": "Always results in a critical hit."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "blackglasses",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Black Glasses",
+      "spritenum": 35,
+      "fling": {
+        "basePower": 30
+      },
+      "onBasePowerPriority": 15,
+      "num": 240,
+      "gen": 2,
+      "shortDesc": "Holder's Dark-type attacks have 1.2× power."
+    }
+  ]
+}

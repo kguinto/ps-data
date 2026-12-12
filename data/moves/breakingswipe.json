@@ -1,0 +1,30 @@
+{
+  "id": "breakingswipe",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 784,
+      "accuracy": 100,
+      "basePower": 60,
+      "category": "Physical",
+      "name": "Breaking Swipe",
+      "pp": 15,
+      "priority": 0,
+      "flags": {
+        "contact": 1,
+        "protect": 1,
+        "mirror": 1
+      },
+      "secondary": {
+        "chance": 100,
+        "boosts": {
+          "atk": -1
+        }
+      },
+      "target": "allAdjacentFoes",
+      "type": "Dragon",
+      "desc": "Has a 100% chance to lower the target's Attack by 1 stage.",
+      "shortDesc": "100% chance to lower the foe(s) Attack by 1."
+    }
+  ]
+}

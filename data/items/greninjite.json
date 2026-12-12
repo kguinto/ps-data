@@ -1,0 +1,20 @@
+{
+  "id": "greninjite",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Greninjite",
+      "spritenum": 560,
+      "megaStone": {
+        "Greninja": "Greninja-Mega",
+        "Greninja-Bond": "Greninja-Mega"
+      },
+      "itemUser": [
+        "Greninja"
+      ],
+      "num": 2577,
+      "gen": 9,
+      "shortDesc": "If held by a Greninja, this item allows it to Mega Evolve in battle."
+    }
+  ]
+}

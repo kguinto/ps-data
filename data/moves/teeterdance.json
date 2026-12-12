@@ -1,0 +1,32 @@
+{
+  "id": "teeterdance",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 298,
+      "accuracy": 100,
+      "basePower": 0,
+      "category": "Status",
+      "name": "Teeter Dance",
+      "pp": 20,
+      "priority": 0,
+      "flags": {
+        "protect": 1,
+        "mirror": 1,
+        "dance": 1,
+        "metronome": 1
+      },
+      "volatileStatus": "confusion",
+      "target": "allAdjacent",
+      "type": "Normal",
+      "zMove": {
+        "boost": {
+          "spa": 1
+        }
+      },
+      "contestType": "Cute",
+      "desc": "Causes the target to become confused.",
+      "shortDesc": "Confuses adjacent Pokemon."
+    }
+  ]
+}

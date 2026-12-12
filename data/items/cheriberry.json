@@ -1,0 +1,18 @@
+{
+  "id": "cheriberry",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Cheri Berry",
+      "spritenum": 63,
+      "isBerry": true,
+      "naturalGift": {
+        "basePower": 80,
+        "type": "Fire"
+      },
+      "num": 149,
+      "gen": 3,
+      "shortDesc": "Holder cures itself if it is paralyzed. Single use."
+    }
+  ]
+}

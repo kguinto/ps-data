@@ -1,0 +1,34 @@
+{
+  "id": "espathra",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 956,
+      "name": "Espathra",
+      "types": [
+        "Psychic"
+      ],
+      "baseStats": {
+        "hp": 95,
+        "atk": 60,
+        "def": 60,
+        "spa": 101,
+        "spd": 60,
+        "spe": 105
+      },
+      "abilities": {
+        "0": "Opportunist",
+        "1": "Frisk",
+        "H": "Speed Boost"
+      },
+      "heightm": 1.9,
+      "weightkg": 90,
+      "color": "Yellow",
+      "prevo": "Flittle",
+      "evoLevel": 35,
+      "eggGroups": [
+        "Flying"
+      ]
+    }
+  ]
+}

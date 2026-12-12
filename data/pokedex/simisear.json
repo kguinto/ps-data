@@ -1,0 +1,38 @@
+{
+  "id": "simisear",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 514,
+      "name": "Simisear",
+      "types": [
+        "Fire"
+      ],
+      "genderRatio": {
+        "M": 0.875,
+        "F": 0.125
+      },
+      "baseStats": {
+        "hp": 75,
+        "atk": 98,
+        "def": 63,
+        "spa": 98,
+        "spd": 63,
+        "spe": 101
+      },
+      "abilities": {
+        "0": "Gluttony",
+        "H": "Blaze"
+      },
+      "heightm": 1,
+      "weightkg": 28,
+      "color": "Red",
+      "prevo": "Pansear",
+      "evoType": "useItem",
+      "evoItem": "Fire Stone",
+      "eggGroups": [
+        "Field"
+      ]
+    }
+  ]
+}

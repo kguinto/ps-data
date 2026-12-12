@@ -1,0 +1,34 @@
+{
+  "id": "garganacl",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 934,
+      "name": "Garganacl",
+      "types": [
+        "Rock"
+      ],
+      "baseStats": {
+        "hp": 100,
+        "atk": 100,
+        "def": 130,
+        "spa": 45,
+        "spd": 90,
+        "spe": 35
+      },
+      "abilities": {
+        "0": "Purifying Salt",
+        "1": "Sturdy",
+        "H": "Clear Body"
+      },
+      "heightm": 2.3,
+      "weightkg": 240,
+      "color": "Brown",
+      "prevo": "Naclstack",
+      "evoLevel": 38,
+      "eggGroups": [
+        "Mineral"
+      ]
+    }
+  ]
+}

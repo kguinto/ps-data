@@ -1,0 +1,19 @@
+{
+  "id": "pinsirite",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Pinsirite",
+      "spritenum": 602,
+      "megaStone": {
+        "Pinsir": "Pinsir-Mega"
+      },
+      "itemUser": [
+        "Pinsir"
+      ],
+      "num": 671,
+      "gen": 6,
+      "shortDesc": "If held by a Pinsir, this item allows it to Mega Evolve in battle."
+    }
+  ]
+}

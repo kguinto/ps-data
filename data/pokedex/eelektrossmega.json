@@ -1,0 +1,65 @@
+{
+  "id": "eelektrossmega",
+  "versions": [
+    {
+      "patches": "<2026.6.17",
+      "num": 604,
+      "name": "Eelektross-Mega",
+      "baseSpecies": "Eelektross",
+      "forme": "Mega",
+      "types": [
+        "Electric"
+      ],
+      "baseStats": {
+        "hp": 85,
+        "atk": 145,
+        "def": 80,
+        "spa": 135,
+        "spd": 90,
+        "spe": 80
+      },
+      "abilities": {
+        "0": "Levitate"
+      },
+      "heightm": 3,
+      "weightkg": 180,
+      "color": "Blue",
+      "eggGroups": [
+        "Amorphous"
+      ],
+      "requiredItem": "Eelektrossite",
+      "gen": 9,
+      "formeName": "Mega Eelektross"
+    },
+    {
+      "patches": ">=2026.6.17",
+      "num": 604,
+      "name": "Eelektross-Mega",
+      "baseSpecies": "Eelektross",
+      "forme": "Mega",
+      "types": [
+        "Electric"
+      ],
+      "baseStats": {
+        "hp": 85,
+        "atk": 145,
+        "def": 80,
+        "spa": 135,
+        "spd": 90,
+        "spe": 80
+      },
+      "abilities": {
+        "0": "Eelevate"
+      },
+      "heightm": 3,
+      "weightkg": 180,
+      "color": "Blue",
+      "eggGroups": [
+        "Amorphous"
+      ],
+      "requiredItem": "Eelektrossite",
+      "gen": 9,
+      "formeName": "Mega Eelektross"
+    }
+  ]
+}

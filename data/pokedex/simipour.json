@@ -1,0 +1,38 @@
+{
+  "id": "simipour",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 516,
+      "name": "Simipour",
+      "types": [
+        "Water"
+      ],
+      "genderRatio": {
+        "M": 0.875,
+        "F": 0.125
+      },
+      "baseStats": {
+        "hp": 75,
+        "atk": 98,
+        "def": 63,
+        "spa": 98,
+        "spd": 63,
+        "spe": 101
+      },
+      "abilities": {
+        "0": "Gluttony",
+        "H": "Torrent"
+      },
+      "heightm": 1,
+      "weightkg": 29,
+      "color": "Blue",
+      "prevo": "Panpour",
+      "evoType": "useItem",
+      "evoItem": "Water Stone",
+      "eggGroups": [
+        "Field"
+      ]
+    }
+  ]
+}

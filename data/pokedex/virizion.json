@@ -1,0 +1,35 @@
+{
+  "id": "virizion",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 640,
+      "name": "Virizion",
+      "types": [
+        "Grass",
+        "Fighting"
+      ],
+      "gender": "N",
+      "baseStats": {
+        "hp": 91,
+        "atk": 90,
+        "def": 72,
+        "spa": 90,
+        "spd": 129,
+        "spe": 108
+      },
+      "abilities": {
+        "0": "Justified"
+      },
+      "heightm": 2,
+      "weightkg": 200,
+      "color": "Green",
+      "tags": [
+        "Sub-Legendary"
+      ],
+      "eggGroups": [
+        "Undiscovered"
+      ]
+    }
+  ]
+}

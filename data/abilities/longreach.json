@@ -1,0 +1,13 @@
+{
+  "id": "longreach",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {},
+      "name": "Long Reach",
+      "rating": 1,
+      "num": 203,
+      "shortDesc": "This Pokemon's attacks do not make contact with the target."
+    }
+  ]
+}

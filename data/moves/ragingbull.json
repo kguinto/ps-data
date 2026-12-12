@@ -1,0 +1,24 @@
+{
+  "id": "ragingbull",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 873,
+      "accuracy": 100,
+      "basePower": 90,
+      "category": "Physical",
+      "name": "Raging Bull",
+      "pp": 10,
+      "priority": 0,
+      "flags": {
+        "contact": 1,
+        "protect": 1,
+        "mirror": 1
+      },
+      "target": "normal",
+      "type": "Normal",
+      "desc": "If this attack does not miss, the effects of Reflect, Light Screen, and Aurora Veil end for the target's side of the field before damage is calculated. If the user's current form is a Paldean Tauros, this move's type changes to match. Fighting type for Combat Breed, Fire type for Blaze Breed, and Water type for Aqua Breed.",
+      "shortDesc": "Destroys screens. Type depends on user's form."
+    }
+  ]
+}

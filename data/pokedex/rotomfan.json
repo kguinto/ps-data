@@ -1,0 +1,36 @@
+{
+  "id": "rotomfan",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 479,
+      "name": "Rotom-Fan",
+      "baseSpecies": "Rotom",
+      "forme": "Fan",
+      "types": [
+        "Electric",
+        "Flying"
+      ],
+      "gender": "N",
+      "baseStats": {
+        "hp": 50,
+        "atk": 65,
+        "def": 107,
+        "spa": 105,
+        "spd": 107,
+        "spe": 86
+      },
+      "abilities": {
+        "0": "Levitate"
+      },
+      "heightm": 0.3,
+      "weightkg": 0.3,
+      "color": "Red",
+      "eggGroups": [
+        "Amorphous"
+      ],
+      "changesFrom": "Rotom",
+      "formeName": "Fan Rotom"
+    }
+  ]
+}

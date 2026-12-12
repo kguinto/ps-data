@@ -1,0 +1,13 @@
+{
+  "id": "flamebody",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {},
+      "name": "Flame Body",
+      "rating": 2,
+      "num": 49,
+      "shortDesc": "30% chance a Pokemon making contact with this Pokemon will be burned."
+    }
+  ]
+}

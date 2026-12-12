@@ -1,0 +1,36 @@
+{
+  "id": "weavile",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 461,
+      "name": "Weavile",
+      "types": [
+        "Dark",
+        "Ice"
+      ],
+      "baseStats": {
+        "hp": 70,
+        "atk": 120,
+        "def": 65,
+        "spa": 45,
+        "spd": 85,
+        "spe": 125
+      },
+      "abilities": {
+        "0": "Pressure",
+        "H": "Pickpocket"
+      },
+      "heightm": 1.1,
+      "weightkg": 34,
+      "color": "Black",
+      "prevo": "Sneasel",
+      "evoType": "levelHold",
+      "evoItem": "Razor Claw",
+      "evoCondition": "at night",
+      "eggGroups": [
+        "Field"
+      ]
+    }
+  ]
+}

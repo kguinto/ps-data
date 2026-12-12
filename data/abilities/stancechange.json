@@ -1,0 +1,22 @@
+{
+  "id": "stancechange",
+  "versions": [
+    {
+      "patches": "*",
+      "onModifyMovePriority": 1,
+      "flags": {
+        "failroleplay": 1,
+        "noreceiver": 1,
+        "noentrain": 1,
+        "notrace": 1,
+        "failskillswap": 1,
+        "cantsuppress": 1
+      },
+      "name": "Stance Change",
+      "rating": 4,
+      "num": 176,
+      "desc": "If this Pokemon is an Aegislash, it changes to Blade Forme before using an attacking move, and changes to Shield Forme before using King's Shield.",
+      "shortDesc": "If Aegislash, changes Forme to Blade before attacks and Shield before King's Shield."
+    }
+  ]
+}

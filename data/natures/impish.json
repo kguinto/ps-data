@@ -1,0 +1,11 @@
+{
+  "id": "impish",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Impish",
+      "plus": "def",
+      "minus": "spa"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "cobalion",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 638,
+      "name": "Cobalion",
+      "types": [
+        "Steel",
+        "Fighting"
+      ],
+      "gender": "N",
+      "baseStats": {
+        "hp": 91,
+        "atk": 90,
+        "def": 129,
+        "spa": 90,
+        "spd": 72,
+        "spe": 108
+      },
+      "abilities": {
+        "0": "Justified"
+      },
+      "heightm": 2.1,
+      "weightkg": 250,
+      "color": "Blue",
+      "tags": [
+        "Sub-Legendary"
+      ],
+      "eggGroups": [
+        "Undiscovered"
+      ]
+    }
+  ]
+}

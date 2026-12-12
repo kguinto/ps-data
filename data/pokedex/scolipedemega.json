@@ -1,0 +1,69 @@
+{
+  "id": "scolipedemega",
+  "versions": [
+    {
+      "patches": "<2026.6.17",
+      "num": 545,
+      "name": "Scolipede-Mega",
+      "baseSpecies": "Scolipede",
+      "forme": "Mega",
+      "types": [
+        "Bug",
+        "Poison"
+      ],
+      "baseStats": {
+        "hp": 60,
+        "atk": 140,
+        "def": 149,
+        "spa": 75,
+        "spd": 99,
+        "spe": 62
+      },
+      "abilities": {
+        "0": "Poison Point",
+        "1": "Swarm",
+        "H": "Speed Boost"
+      },
+      "heightm": 3.2,
+      "weightkg": 230.5,
+      "color": "Red",
+      "eggGroups": [
+        "Bug"
+      ],
+      "requiredItem": "Scolipite",
+      "gen": 9,
+      "formeName": "Mega Scolipede"
+    },
+    {
+      "patches": ">=2026.6.17",
+      "num": 545,
+      "name": "Scolipede-Mega",
+      "baseSpecies": "Scolipede",
+      "forme": "Mega",
+      "types": [
+        "Bug",
+        "Poison"
+      ],
+      "baseStats": {
+        "hp": 60,
+        "atk": 140,
+        "def": 149,
+        "spa": 75,
+        "spd": 99,
+        "spe": 62
+      },
+      "abilities": {
+        "0": "Shell Armor"
+      },
+      "heightm": 3.2,
+      "weightkg": 230.5,
+      "color": "Red",
+      "eggGroups": [
+        "Bug"
+      ],
+      "requiredItem": "Scolipite",
+      "gen": 9,
+      "formeName": "Mega Scolipede"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "garchompitez",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Garchompite Z",
+      "spritenum": 501,
+      "megaStone": {
+        "Garchomp": "Garchomp-Mega-Z"
+      },
+      "itemUser": [
+        "Garchomp"
+      ],
+      "num": 2640,
+      "gen": 9,
+      "shortDesc": "If held by a Garchomp, this item allows it to Mega Evolve into Mega Garchomp Z."
+    }
+  ]
+}

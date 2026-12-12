@@ -1,0 +1,14 @@
+{
+  "id": "parentalbond",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {},
+      "name": "Parental Bond",
+      "rating": 4.5,
+      "num": 185,
+      "desc": "This Pokemon's damaging moves become multi-hit moves that hit twice. The second hit has its damage quartered. Does not affect Doom Desire, Dragon Darts, Dynamax Cannon, Endeavor, Explosion, Final Gambit, Fling, Future Sight, Ice Ball, Rollout, Self-Destruct, any multi-hit move, any move that has multiple targets, or any two-turn move.",
+      "shortDesc": "This Pokemon's damaging moves hit twice. The second hit has its damage quartered."
+    }
+  ]
+}

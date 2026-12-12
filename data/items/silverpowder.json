@@ -1,0 +1,17 @@
+{
+  "id": "silverpowder",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Silver Powder",
+      "spritenum": 447,
+      "fling": {
+        "basePower": 10
+      },
+      "onBasePowerPriority": 15,
+      "num": 222,
+      "gen": 2,
+      "shortDesc": "Holder's Bug-type attacks have 1.2× power."
+    }
+  ]
+}

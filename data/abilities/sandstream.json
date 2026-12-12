@@ -1,0 +1,13 @@
+{
+  "id": "sandstream",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {},
+      "name": "Sand Stream",
+      "rating": 4,
+      "num": 45,
+      "shortDesc": "On switch-in, this Pokemon summons Sandstorm."
+    }
+  ]
+}

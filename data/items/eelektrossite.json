@@ -1,0 +1,19 @@
+{
+  "id": "eelektrossite",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Eelektrossite",
+      "spritenum": 556,
+      "megaStone": {
+        "Eelektross": "Eelektross-Mega"
+      },
+      "itemUser": [
+        "Eelektross"
+      ],
+      "num": 2573,
+      "gen": 9,
+      "shortDesc": "If held by an Eelektross, this item allows it to Mega Evolve in battle."
+    }
+  ]
+}

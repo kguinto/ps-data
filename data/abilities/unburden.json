@@ -1,0 +1,15 @@
+{
+  "id": "unburden",
+  "versions": [
+    {
+      "patches": "*",
+      "condition": {},
+      "flags": {},
+      "name": "Unburden",
+      "rating": 3.5,
+      "num": 84,
+      "desc": "If this Pokemon loses its held item for any reason, its Speed is doubled as long as it remains active, has this Ability, and is not holding an item.",
+      "shortDesc": "Speed is doubled on held item loss; boost is lost if it switches, gets new item/Ability."
+    }
+  ]
+}

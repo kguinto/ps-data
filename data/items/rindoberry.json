@@ -1,0 +1,18 @@
+{
+  "id": "rindoberry",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Rindo Berry",
+      "spritenum": 409,
+      "isBerry": true,
+      "naturalGift": {
+        "basePower": 80,
+        "type": "Grass"
+      },
+      "num": 187,
+      "gen": 4,
+      "shortDesc": "Halves damage taken from a supereffective Grass-type attack. Single use."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "gardevoirite",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Gardevoirite",
+      "spritenum": 587,
+      "megaStone": {
+        "Gardevoir": "Gardevoir-Mega"
+      },
+      "itemUser": [
+        "Gardevoir"
+      ],
+      "num": 657,
+      "gen": 6,
+      "shortDesc": "If held by a Gardevoir, this item allows it to Mega Evolve in battle."
+    }
+  ]
+}

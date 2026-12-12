@@ -1,0 +1,60 @@
+{
+  "id": "alcremie",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 869,
+      "name": "Alcremie",
+      "baseForme": "Vanilla-Cream",
+      "types": [
+        "Fairy"
+      ],
+      "gender": "F",
+      "baseStats": {
+        "hp": 65,
+        "atk": 60,
+        "def": 75,
+        "spa": 110,
+        "spd": 121,
+        "spe": 64
+      },
+      "abilities": {
+        "0": "Sweet Veil",
+        "H": "Aroma Veil"
+      },
+      "heightm": 0.3,
+      "weightkg": 0.5,
+      "color": "White",
+      "prevo": "Milcery",
+      "evoType": "other",
+      "evoCondition": "spin while holding a Sweet",
+      "eggGroups": [
+        "Fairy",
+        "Amorphous"
+      ],
+      "cosmeticFormes": [
+        "Alcremie-Ruby-Cream",
+        "Alcremie-Matcha-Cream",
+        "Alcremie-Mint-Cream",
+        "Alcremie-Lemon-Cream",
+        "Alcremie-Salted-Cream",
+        "Alcremie-Ruby-Swirl",
+        "Alcremie-Caramel-Swirl",
+        "Alcremie-Rainbow-Swirl"
+      ],
+      "formeOrder": [
+        "Alcremie",
+        "Alcremie-Ruby-Cream",
+        "Alcremie-Matcha-Cream",
+        "Alcremie-Mint-Cream",
+        "Alcremie-Lemon-Cream",
+        "Alcremie-Salted-Cream",
+        "Alcremie-Ruby-Swirl",
+        "Alcremie-Caramel-Swirl",
+        "Alcremie-Rainbow-Swirl"
+      ],
+      "canGigantamax": "G-Max Finale",
+      "formeName": "Vanilla Cream"
+    }
+  ]
+}

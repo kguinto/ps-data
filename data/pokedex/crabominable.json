@@ -1,0 +1,43 @@
+{
+  "id": "crabominable",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 740,
+      "name": "Crabominable",
+      "types": [
+        "Fighting",
+        "Ice"
+      ],
+      "baseStats": {
+        "hp": 97,
+        "atk": 132,
+        "def": 77,
+        "spa": 62,
+        "spd": 67,
+        "spe": 43
+      },
+      "abilities": {
+        "0": "Hyper Cutter",
+        "1": "Iron Fist",
+        "H": "Anger Point"
+      },
+      "heightm": 1.7,
+      "weightkg": 180,
+      "color": "White",
+      "prevo": "Crabrawler",
+      "evoType": "useItem",
+      "evoItem": "Ice Stone",
+      "eggGroups": [
+        "Water 3"
+      ],
+      "otherFormes": [
+        "Crabominable-Mega"
+      ],
+      "formeOrder": [
+        "Crabominable",
+        "Crabominable-Mega"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "meowsticite",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Meowsticite",
+      "spritenum": 506,
+      "megaStone": {
+        "Meowstic": "Meowstic-M-Mega",
+        "Meowstic-F": "Meowstic-F-Mega"
+      },
+      "itemUser": [
+        "Meowstic",
+        "Meowstic-F"
+      ],
+      "num": 2643,
+      "gen": 9,
+      "shortDesc": "If held by a Meowstic, this item allows it to Mega Evolve in battle."
+    }
+  ]
+}

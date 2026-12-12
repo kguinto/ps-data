@@ -1,0 +1,16 @@
+{
+  "id": "scopelens",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Scope Lens",
+      "spritenum": 429,
+      "fling": {
+        "basePower": 30
+      },
+      "num": 232,
+      "gen": 2,
+      "shortDesc": "Holder's critical hit ratio is raised by 1 stage."
+    }
+  ]
+}

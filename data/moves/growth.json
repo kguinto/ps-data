@@ -1,0 +1,33 @@
+{
+  "id": "growth",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 74,
+      "accuracy": true,
+      "basePower": 0,
+      "category": "Status",
+      "name": "Growth",
+      "pp": 20,
+      "priority": 0,
+      "flags": {
+        "snatch": 1,
+        "metronome": 1
+      },
+      "boosts": {
+        "atk": 1,
+        "spa": 1
+      },
+      "target": "self",
+      "type": "Grass",
+      "zMove": {
+        "boost": {
+          "spa": 1
+        }
+      },
+      "contestType": "Beautiful",
+      "desc": "Raises the user's Attack and Special Attack by 1 stage. If the weather is Sun or Intense Sun, this move raises the user's Attack and Special Attack by 2 stages. If the user is holding Utility Umbrella, this move will only raise the user's Attack and Special Attack by 1 stage, even if the weather is Sun or Intense Sun.",
+      "shortDesc": "Raises user's Attack and Sp. Atk by 1; 2 in Sun."
+    }
+  ]
+}

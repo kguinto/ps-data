@@ -1,0 +1,42 @@
+{
+  "id": "gyarados",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 130,
+      "name": "Gyarados",
+      "types": [
+        "Water",
+        "Flying"
+      ],
+      "baseStats": {
+        "hp": 95,
+        "atk": 125,
+        "def": 79,
+        "spa": 60,
+        "spd": 100,
+        "spe": 81
+      },
+      "abilities": {
+        "0": "Intimidate",
+        "H": "Moxie"
+      },
+      "heightm": 6.5,
+      "weightkg": 235,
+      "color": "Blue",
+      "prevo": "Magikarp",
+      "evoLevel": 20,
+      "eggGroups": [
+        "Water 2",
+        "Dragon"
+      ],
+      "otherFormes": [
+        "Gyarados-Mega"
+      ],
+      "formeOrder": [
+        "Gyarados",
+        "Gyarados-Mega"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "heracronite",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Heracronite",
+      "spritenum": 590,
+      "megaStone": {
+        "Heracross": "Heracross-Mega"
+      },
+      "itemUser": [
+        "Heracross"
+      ],
+      "num": 680,
+      "gen": 6,
+      "shortDesc": "If held by a Heracross, this item allows it to Mega Evolve in battle."
+    }
+  ]
+}

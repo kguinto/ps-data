@@ -1,0 +1,19 @@
+{
+  "id": "emboarite",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Emboarite",
+      "spritenum": 552,
+      "megaStone": {
+        "Emboar": "Emboar-Mega"
+      },
+      "itemUser": [
+        "Emboar"
+      ],
+      "num": 2569,
+      "gen": 9,
+      "shortDesc": "If held by an Emboar, this item allows it to Mega Evolve in battle."
+    }
+  ]
+}

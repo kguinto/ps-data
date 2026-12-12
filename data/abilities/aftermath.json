@@ -1,0 +1,15 @@
+{
+  "id": "aftermath",
+  "versions": [
+    {
+      "patches": "*",
+      "onDamagingHitOrder": 1,
+      "flags": {},
+      "name": "Aftermath",
+      "rating": 2,
+      "num": 106,
+      "desc": "If this Pokemon is knocked out with a contact move, that move's user loses 1/4 of its maximum HP, rounded down. This effect is prevented if the move's user has the Magic Guard Ability or if any active Pokemon has the Damp Ability.",
+      "shortDesc": "If this Pokemon is KOed with a contact move, that move's user loses 1/4 its max HP."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "lycanrocdusk",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 745,
+      "name": "Lycanroc-Dusk",
+      "baseSpecies": "Lycanroc",
+      "forme": "Dusk",
+      "types": [
+        "Rock"
+      ],
+      "baseStats": {
+        "hp": 75,
+        "atk": 117,
+        "def": 65,
+        "spa": 55,
+        "spd": 65,
+        "spe": 110
+      },
+      "abilities": {
+        "0": "Tough Claws"
+      },
+      "heightm": 0.8,
+      "weightkg": 25,
+      "color": "Brown",
+      "prevo": "Rockruff-Dusk",
+      "evoLevel": 25,
+      "evoCondition": "from a special Rockruff during the evening",
+      "eggGroups": [
+        "Field"
+      ],
+      "formeName": "Dusk Form"
+    }
+  ]
+}

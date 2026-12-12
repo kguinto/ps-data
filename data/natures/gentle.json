@@ -1,0 +1,11 @@
+{
+  "id": "gentle",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Gentle",
+      "plus": "spd",
+      "minus": "def"
+    }
+  ]
+}

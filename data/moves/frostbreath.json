@@ -1,0 +1,47 @@
+{
+  "id": "frostbreath",
+  "versions": [
+    {
+      "patches": "<2026.12.2",
+      "num": 524,
+      "accuracy": 90,
+      "basePower": 60,
+      "category": "Special",
+      "name": "Frost Breath",
+      "pp": 10,
+      "priority": 0,
+      "flags": {
+        "protect": 1,
+        "mirror": 1,
+        "metronome": 1
+      },
+      "willCrit": true,
+      "target": "normal",
+      "type": "Ice",
+      "contestType": "Beautiful",
+      "desc": "This move is always a critical hit unless the target is under the effect of Lucky Chant or has the Battle Armor or Shell Armor Abilities.",
+      "shortDesc": "Always results in a critical hit."
+    },
+    {
+      "patches": ">=2026.12.2",
+      "num": 524,
+      "accuracy": 100,
+      "basePower": 60,
+      "category": "Special",
+      "name": "Frost Breath",
+      "pp": 10,
+      "priority": 0,
+      "flags": {
+        "protect": 1,
+        "mirror": 1,
+        "metronome": 1
+      },
+      "willCrit": true,
+      "target": "normal",
+      "type": "Ice",
+      "contestType": "Beautiful",
+      "desc": "This move is always a critical hit unless the target is under the effect of Lucky Chant or has the Battle Armor or Shell Armor Abilities.",
+      "shortDesc": "Always results in a critical hit."
+    }
+  ]
+}

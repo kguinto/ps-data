@@ -1,0 +1,53 @@
+{
+  "id": "rockslide",
+  "versions": [
+    {
+      "patches": "<2026.12.2",
+      "num": 157,
+      "accuracy": 90,
+      "basePower": 75,
+      "category": "Physical",
+      "name": "Rock Slide",
+      "pp": 10,
+      "priority": 0,
+      "flags": {
+        "protect": 1,
+        "mirror": 1,
+        "metronome": 1
+      },
+      "secondary": {
+        "chance": 30,
+        "volatileStatus": "flinch"
+      },
+      "target": "allAdjacentFoes",
+      "type": "Rock",
+      "contestType": "Tough",
+      "desc": "Has a 20% chance to make the target flinch.",
+      "shortDesc": "20% chance to make the foe(s) flinch."
+    },
+    {
+      "patches": ">=2026.12.2",
+      "num": 157,
+      "accuracy": 95,
+      "basePower": 75,
+      "category": "Physical",
+      "name": "Rock Slide",
+      "pp": 10,
+      "priority": 0,
+      "flags": {
+        "protect": 1,
+        "mirror": 1,
+        "metronome": 1
+      },
+      "secondary": {
+        "chance": 20,
+        "volatileStatus": "flinch"
+      },
+      "target": "allAdjacentFoes",
+      "type": "Rock",
+      "contestType": "Tough",
+      "desc": "Has a 20% chance to make the target flinch.",
+      "shortDesc": "20% chance to make the foe(s) flinch."
+    }
+  ]
+}

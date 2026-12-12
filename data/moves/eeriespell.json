@@ -1,0 +1,29 @@
+{
+  "id": "eeriespell",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 826,
+      "accuracy": 100,
+      "basePower": 80,
+      "category": "Special",
+      "name": "Eerie Spell",
+      "pp": 5,
+      "priority": 0,
+      "flags": {
+        "protect": 1,
+        "mirror": 1,
+        "sound": 1,
+        "bypasssub": 1,
+        "metronome": 1
+      },
+      "secondary": {
+        "chance": 100
+      },
+      "target": "normal",
+      "type": "Psychic",
+      "desc": "If this move is successful and the user has not fainted, the target loses 3 PP from its last move.",
+      "shortDesc": "Removes 3 PP from the target's last move."
+    }
+  ]
+}

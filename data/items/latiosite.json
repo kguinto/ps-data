@@ -1,0 +1,19 @@
+{
+  "id": "latiosite",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Latiosite",
+      "spritenum": 630,
+      "megaStone": {
+        "Latios": "Latios-Mega"
+      },
+      "itemUser": [
+        "Latios"
+      ],
+      "num": 685,
+      "gen": 6,
+      "shortDesc": "If held by a Latios, this item allows it to Mega Evolve in battle."
+    }
+  ]
+}

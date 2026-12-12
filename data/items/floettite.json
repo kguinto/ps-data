@@ -1,0 +1,19 @@
+{
+  "id": "floettite",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Floettite",
+      "spritenum": 562,
+      "megaStone": {
+        "Floette-Eternal": "Floette-Mega"
+      },
+      "itemUser": [
+        "Floette-Eternal"
+      ],
+      "num": 2579,
+      "gen": 9,
+      "shortDesc": "If held by an Eternal Flower Floette, this item allows it to Mega Evolve in battle."
+    }
+  ]
+}

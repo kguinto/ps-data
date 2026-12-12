@@ -1,0 +1,16 @@
+{
+  "id": "slowstart",
+  "versions": [
+    {
+      "patches": "*",
+      "onResidualOrder": 28,
+      "onResidualSubOrder": 2,
+      "onModifyAtkPriority": 5,
+      "flags": {},
+      "name": "Slow Start",
+      "rating": -1,
+      "num": 112,
+      "shortDesc": "On switch-in, this Pokemon's Attack and Speed are halved for 5 turns."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "skarmorite",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Skarmorite",
+      "spritenum": 550,
+      "megaStone": {
+        "Skarmory": "Skarmory-Mega"
+      },
+      "itemUser": [
+        "Skarmory"
+      ],
+      "num": 2565,
+      "gen": 9,
+      "shortDesc": "If held by a Skarmory, this item allows it to Mega Evolve in battle."
+    }
+  ]
+}

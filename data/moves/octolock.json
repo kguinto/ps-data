@@ -1,0 +1,28 @@
+{
+  "id": "octolock",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 753,
+      "accuracy": 100,
+      "basePower": 0,
+      "category": "Status",
+      "name": "Octolock",
+      "pp": 15,
+      "priority": 0,
+      "flags": {
+        "protect": 1,
+        "mirror": 1,
+        "metronome": 1
+      },
+      "volatileStatus": "octolock",
+      "condition": {
+        "onResidualOrder": 14
+      },
+      "target": "normal",
+      "type": "Fighting",
+      "desc": "Prevents the target from switching out. At the end of each turn during effect, the target's Defense and Special Defense are lowered by 1 stage. The target can still switch out if it is holding Shed Shell or uses Baton Pass, Flip Turn, Parting Shot, Teleport, U-turn, or Volt Switch. The effect ends if either the user or the target leaves the field.",
+      "shortDesc": "Traps target, lowers Def and SpD by 1 each turn."
+    }
+  ]
+}

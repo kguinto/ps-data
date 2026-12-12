@@ -1,0 +1,19 @@
+{
+  "id": "flameorb",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Flame Orb",
+      "spritenum": 145,
+      "fling": {
+        "basePower": 30,
+        "status": "brn"
+      },
+      "onResidualOrder": 28,
+      "onResidualSubOrder": 3,
+      "num": 273,
+      "gen": 4,
+      "shortDesc": "At the end of every turn, this item attempts to burn the holder."
+    }
+  ]
+}

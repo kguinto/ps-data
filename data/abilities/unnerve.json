@@ -1,0 +1,15 @@
+{
+  "id": "unnerve",
+  "versions": [
+    {
+      "patches": "*",
+      "onSwitchInPriority": 1,
+      "flags": {},
+      "name": "Unnerve",
+      "rating": 1,
+      "num": 127,
+      "desc": "While this Pokemon is active, it prevents opposing Pokemon from using their Berries. This Ability activates before hazards and other Abilities take effect.",
+      "shortDesc": "While this Pokemon is active, it prevents opposing Pokemon from using their Berries."
+    }
+  ]
+}

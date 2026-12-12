@@ -1,0 +1,38 @@
+{
+  "id": "espeon",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 196,
+      "name": "Espeon",
+      "types": [
+        "Psychic"
+      ],
+      "genderRatio": {
+        "M": 0.875,
+        "F": 0.125
+      },
+      "baseStats": {
+        "hp": 65,
+        "atk": 65,
+        "def": 60,
+        "spa": 130,
+        "spd": 95,
+        "spe": 110
+      },
+      "abilities": {
+        "0": "Synchronize",
+        "H": "Magic Bounce"
+      },
+      "heightm": 0.9,
+      "weightkg": 26.5,
+      "color": "Purple",
+      "prevo": "Eevee",
+      "evoType": "levelFriendship",
+      "evoCondition": "during the day",
+      "eggGroups": [
+        "Field"
+      ]
+    }
+  ]
+}

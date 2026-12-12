@@ -1,0 +1,31 @@
+{
+  "id": "flashcannon",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 430,
+      "accuracy": 100,
+      "basePower": 80,
+      "category": "Special",
+      "name": "Flash Cannon",
+      "pp": 10,
+      "priority": 0,
+      "flags": {
+        "protect": 1,
+        "mirror": 1,
+        "metronome": 1
+      },
+      "secondary": {
+        "chance": 10,
+        "boosts": {
+          "spd": -1
+        }
+      },
+      "target": "normal",
+      "type": "Steel",
+      "contestType": "Beautiful",
+      "desc": "Has a 10% chance to lower the target's Special Defense by 1 stage.",
+      "shortDesc": "10% chance to lower the target's Sp. Def by 1."
+    }
+  ]
+}

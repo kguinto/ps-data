@@ -1,0 +1,46 @@
+{
+  "id": "sinistcha",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 1013,
+      "name": "Sinistcha",
+      "baseForme": "Unremarkable",
+      "types": [
+        "Grass",
+        "Ghost"
+      ],
+      "gender": "N",
+      "baseStats": {
+        "hp": 71,
+        "atk": 60,
+        "def": 106,
+        "spa": 121,
+        "spd": 80,
+        "spe": 70
+      },
+      "abilities": {
+        "0": "Hospitality",
+        "H": "Heatproof"
+      },
+      "heightm": 0.2,
+      "weightkg": 2.2,
+      "color": "Green",
+      "prevo": "Poltchageist",
+      "evoType": "useItem",
+      "evoItem": "Unremarkable Teacup",
+      "eggGroups": [
+        "Mineral",
+        "Amorphous"
+      ],
+      "otherFormes": [
+        "Sinistcha-Masterpiece"
+      ],
+      "formeOrder": [
+        "Sinistcha",
+        "Sinistcha-Masterpiece"
+      ],
+      "formeName": "Unremarkable Form"
+    }
+  ]
+}

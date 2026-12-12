@@ -1,0 +1,40 @@
+{
+  "id": "charizardmegax",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 6,
+      "name": "Charizard-Mega-X",
+      "baseSpecies": "Charizard",
+      "forme": "Mega-X",
+      "types": [
+        "Fire",
+        "Dragon"
+      ],
+      "genderRatio": {
+        "M": 0.875,
+        "F": 0.125
+      },
+      "baseStats": {
+        "hp": 78,
+        "atk": 130,
+        "def": 111,
+        "spa": 130,
+        "spd": 85,
+        "spe": 100
+      },
+      "abilities": {
+        "0": "Tough Claws"
+      },
+      "heightm": 1.7,
+      "weightkg": 110.5,
+      "color": "Black",
+      "eggGroups": [
+        "Monster",
+        "Dragon"
+      ],
+      "requiredItem": "Charizardite X",
+      "formeName": "Mega Charizard X"
+    }
+  ]
+}

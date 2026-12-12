@@ -1,0 +1,18 @@
+{
+  "id": "kasibberry",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Kasib Berry",
+      "spritenum": 233,
+      "isBerry": true,
+      "naturalGift": {
+        "basePower": 80,
+        "type": "Ghost"
+      },
+      "num": 196,
+      "gen": 4,
+      "shortDesc": "Halves damage taken from a supereffective Ghost-type attack. Single use."
+    }
+  ]
+}

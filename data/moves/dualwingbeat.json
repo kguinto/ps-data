@@ -1,0 +1,29 @@
+{
+  "id": "dualwingbeat",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 814,
+      "accuracy": 90,
+      "basePower": 40,
+      "category": "Physical",
+      "name": "Dual Wingbeat",
+      "pp": 10,
+      "priority": 0,
+      "flags": {
+        "contact": 1,
+        "protect": 1,
+        "mirror": 1,
+        "metronome": 1
+      },
+      "multihit": 2,
+      "target": "normal",
+      "type": "Flying",
+      "maxMove": {
+        "basePower": 130
+      },
+      "desc": "Hits twice. If the first hit breaks the target's substitute, it will take damage for the second hit.",
+      "shortDesc": "Hits 2 times in one turn."
+    }
+  ]
+}

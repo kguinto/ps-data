@@ -1,0 +1,24 @@
+{
+  "id": "disguise",
+  "versions": [
+    {
+      "patches": "*",
+      "onDamagePriority": 1,
+      "flags": {
+        "failroleplay": 1,
+        "noreceiver": 1,
+        "noentrain": 1,
+        "notrace": 1,
+        "failskillswap": 1,
+        "cantsuppress": 1,
+        "breakable": 1,
+        "notransform": 1
+      },
+      "name": "Disguise",
+      "rating": 3.5,
+      "num": 209,
+      "desc": "If this Pokemon is a Mimikyu, the first hit it takes in battle deals 0 neutral damage. Its disguise is then broken, it changes to Busted Form, and it loses 1/8 of its max HP. Confusion damage also breaks the disguise.",
+      "shortDesc": "(Mimikyu only) The first hit it takes is blocked, and it takes 1/8 HP damage instead."
+    }
+  ]
+}

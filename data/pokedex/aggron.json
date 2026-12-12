@@ -1,0 +1,42 @@
+{
+  "id": "aggron",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 306,
+      "name": "Aggron",
+      "types": [
+        "Steel",
+        "Rock"
+      ],
+      "baseStats": {
+        "hp": 70,
+        "atk": 110,
+        "def": 180,
+        "spa": 60,
+        "spd": 60,
+        "spe": 50
+      },
+      "abilities": {
+        "0": "Sturdy",
+        "1": "Rock Head",
+        "H": "Heavy Metal"
+      },
+      "heightm": 2.1,
+      "weightkg": 360,
+      "color": "Gray",
+      "prevo": "Lairon",
+      "evoLevel": 42,
+      "eggGroups": [
+        "Monster"
+      ],
+      "otherFormes": [
+        "Aggron-Mega"
+      ],
+      "formeOrder": [
+        "Aggron",
+        "Aggron-Mega"
+      ]
+    }
+  ]
+}

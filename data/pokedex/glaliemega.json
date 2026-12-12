@@ -1,0 +1,35 @@
+{
+  "id": "glaliemega",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 362,
+      "name": "Glalie-Mega",
+      "baseSpecies": "Glalie",
+      "forme": "Mega",
+      "types": [
+        "Ice"
+      ],
+      "baseStats": {
+        "hp": 80,
+        "atk": 120,
+        "def": 80,
+        "spa": 120,
+        "spd": 80,
+        "spe": 100
+      },
+      "abilities": {
+        "0": "Refrigerate"
+      },
+      "heightm": 2.1,
+      "weightkg": 350.2,
+      "color": "Gray",
+      "eggGroups": [
+        "Fairy",
+        "Mineral"
+      ],
+      "requiredItem": "Glalitite",
+      "formeName": "Mega Glalie"
+    }
+  ]
+}

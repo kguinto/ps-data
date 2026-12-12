@@ -1,0 +1,19 @@
+{
+  "id": "toxicorb",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Toxic Orb",
+      "spritenum": 515,
+      "fling": {
+        "basePower": 30,
+        "status": "tox"
+      },
+      "onResidualOrder": 28,
+      "onResidualSubOrder": 3,
+      "num": 272,
+      "gen": 4,
+      "shortDesc": "At the end of every turn, this item attempts to badly poison the holder."
+    }
+  ]
+}

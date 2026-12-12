@@ -1,0 +1,35 @@
+{
+  "id": "garbodor",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 569,
+      "name": "Garbodor",
+      "types": [
+        "Poison"
+      ],
+      "baseStats": {
+        "hp": 80,
+        "atk": 95,
+        "def": 82,
+        "spa": 60,
+        "spd": 82,
+        "spe": 75
+      },
+      "abilities": {
+        "0": "Stench",
+        "1": "Weak Armor",
+        "H": "Aftermath"
+      },
+      "heightm": 1.9,
+      "weightkg": 107.3,
+      "color": "Green",
+      "prevo": "Trubbish",
+      "evoLevel": 36,
+      "eggGroups": [
+        "Mineral"
+      ],
+      "canGigantamax": "G-Max Malodor"
+    }
+  ]
+}

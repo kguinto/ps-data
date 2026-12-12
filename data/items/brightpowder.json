@@ -1,0 +1,17 @@
+{
+  "id": "brightpowder",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Bright Powder",
+      "spritenum": 51,
+      "fling": {
+        "basePower": 10
+      },
+      "onModifyAccuracyPriority": -2,
+      "num": 213,
+      "gen": 2,
+      "shortDesc": "The accuracy of attacks against the holder is 0.9×."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "overqwil",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 904,
+      "name": "Overqwil",
+      "types": [
+        "Dark",
+        "Poison"
+      ],
+      "baseStats": {
+        "hp": 85,
+        "atk": 115,
+        "def": 95,
+        "spa": 65,
+        "spd": 65,
+        "spe": 85
+      },
+      "abilities": {
+        "0": "Poison Point",
+        "1": "Swift Swim",
+        "H": "Intimidate"
+      },
+      "heightm": 2.5,
+      "weightkg": 60.5,
+      "color": "Black",
+      "prevo": "Qwilfish-Hisui",
+      "evoType": "other",
+      "evoCondition": "Use Strong style Barb Barrage 20 times",
+      "eggGroups": [
+        "Water 2"
+      ]
+    }
+  ]
+}

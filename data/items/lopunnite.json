@@ -1,0 +1,19 @@
+{
+  "id": "lopunnite",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Lopunnite",
+      "spritenum": 626,
+      "megaStone": {
+        "Lopunny": "Lopunny-Mega"
+      },
+      "itemUser": [
+        "Lopunny"
+      ],
+      "num": 768,
+      "gen": 6,
+      "shortDesc": "If held by a Lopunny, this item allows it to Mega Evolve in battle."
+    }
+  ]
+}

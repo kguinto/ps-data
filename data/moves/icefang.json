@@ -1,0 +1,37 @@
+{
+  "id": "icefang",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 423,
+      "accuracy": 95,
+      "basePower": 65,
+      "category": "Physical",
+      "name": "Ice Fang",
+      "pp": 15,
+      "priority": 0,
+      "flags": {
+        "contact": 1,
+        "protect": 1,
+        "mirror": 1,
+        "metronome": 1,
+        "bite": 1
+      },
+      "secondaries": [
+        {
+          "chance": 10,
+          "status": "frz"
+        },
+        {
+          "chance": 10,
+          "volatileStatus": "flinch"
+        }
+      ],
+      "target": "normal",
+      "type": "Ice",
+      "contestType": "Cool",
+      "desc": "Has a 10% chance to freeze the target and a 10% chance to make it flinch.",
+      "shortDesc": "10% chance to freeze. 10% chance to flinch."
+    }
+  ]
+}

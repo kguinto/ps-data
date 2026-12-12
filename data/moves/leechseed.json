@@ -1,0 +1,33 @@
+{
+  "id": "leechseed",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 73,
+      "accuracy": 90,
+      "basePower": 0,
+      "category": "Status",
+      "name": "Leech Seed",
+      "pp": 10,
+      "priority": 0,
+      "flags": {
+        "protect": 1,
+        "reflectable": 1,
+        "mirror": 1,
+        "metronome": 1
+      },
+      "volatileStatus": "leechseed",
+      "condition": {
+        "onResidualOrder": 8
+      },
+      "target": "normal",
+      "type": "Grass",
+      "zMove": {
+        "effect": "clearnegativeboost"
+      },
+      "contestType": "Clever",
+      "desc": "The Pokemon at the user's position steals 1/8 of the target's maximum HP, rounded down, at the end of each turn. If Big Root is held by the recipient, the HP recovered is 1.3× normal, rounded half down. If the target uses Baton Pass, the replacement will continue being leeched. If the target switches out or uses Mortal Spin or Rapid Spin successfully, the effect ends. Grass-type Pokemon are immune to this move on use, but not its effect.",
+      "shortDesc": "1/8 of target's HP is restored to user every turn."
+    }
+  ]
+}

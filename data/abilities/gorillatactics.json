@@ -1,0 +1,15 @@
+{
+  "id": "gorillatactics",
+  "versions": [
+    {
+      "patches": "*",
+      "onModifyAtkPriority": 1,
+      "flags": {},
+      "name": "Gorilla Tactics",
+      "rating": 4.5,
+      "num": 255,
+      "desc": "This Pokemon's Attack is multiplied by 1.5, but it can only select the first move it executes. These effects are prevented while this Pokemon is Dynamaxed.",
+      "shortDesc": "This Pokemon's Attack is 1.5×, but it can only select the first move it executes."
+    }
+  ]
+}

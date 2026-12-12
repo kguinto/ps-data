@@ -1,0 +1,13 @@
+{
+  "id": "drizzle",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {},
+      "name": "Drizzle",
+      "rating": 4,
+      "num": 2,
+      "shortDesc": "On switch-in, this Pokemon summons Rain."
+    }
+  ]
+}

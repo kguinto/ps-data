@@ -1,0 +1,32 @@
+{
+  "id": "topsyturvy",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 576,
+      "accuracy": true,
+      "basePower": 0,
+      "category": "Status",
+      "name": "Topsy-Turvy",
+      "pp": 20,
+      "priority": 0,
+      "flags": {
+        "protect": 1,
+        "reflectable": 1,
+        "mirror": 1,
+        "allyanim": 1,
+        "metronome": 1
+      },
+      "target": "normal",
+      "type": "Dark",
+      "zMove": {
+        "boost": {
+          "atk": 1
+        }
+      },
+      "contestType": "Clever",
+      "desc": "The target's positive stat stages become negative and vice versa. Fails if all of the target's stat stages are 0.",
+      "shortDesc": "Inverts the target's stat stages."
+    }
+  ]
+}

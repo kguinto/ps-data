@@ -1,0 +1,36 @@
+{
+  "id": "imprison",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 286,
+      "accuracy": true,
+      "basePower": 0,
+      "category": "Status",
+      "name": "Imprison",
+      "pp": 10,
+      "priority": 0,
+      "flags": {
+        "snatch": 1,
+        "bypasssub": 1,
+        "metronome": 1,
+        "mustpressure": 1
+      },
+      "volatileStatus": "imprison",
+      "condition": {
+        "noCopy": true,
+        "onFoeBeforeMovePriority": 4
+      },
+      "target": "self",
+      "type": "Psychic",
+      "zMove": {
+        "boost": {
+          "spd": 2
+        }
+      },
+      "contestType": "Clever",
+      "desc": "The user prevents all opposing Pokemon from using any moves that the user also knows as long as the user remains active.",
+      "shortDesc": "No foe can use any move known by the user."
+    }
+  ]
+}

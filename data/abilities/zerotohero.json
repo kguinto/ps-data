@@ -1,0 +1,21 @@
+{
+  "id": "zerotohero",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {
+        "failroleplay": 1,
+        "noreceiver": 1,
+        "noentrain": 1,
+        "notrace": 1,
+        "failskillswap": 1,
+        "cantsuppress": 1,
+        "notransform": 1
+      },
+      "name": "Zero to Hero",
+      "rating": 5,
+      "num": 278,
+      "shortDesc": "If this Pokemon is a Palafin in Zero Form, switching out has it change to Hero Form."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "meganium",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 154,
+      "name": "Meganium",
+      "types": [
+        "Grass"
+      ],
+      "genderRatio": {
+        "M": 0.875,
+        "F": 0.125
+      },
+      "baseStats": {
+        "hp": 80,
+        "atk": 82,
+        "def": 100,
+        "spa": 83,
+        "spd": 100,
+        "spe": 80
+      },
+      "abilities": {
+        "0": "Overgrow",
+        "H": "Leaf Guard"
+      },
+      "heightm": 1.8,
+      "weightkg": 100.5,
+      "color": "Green",
+      "prevo": "Bayleef",
+      "evoLevel": 32,
+      "eggGroups": [
+        "Monster",
+        "Grass"
+      ],
+      "otherFormes": [
+        "Meganium-Mega"
+      ],
+      "formeOrder": [
+        "Meganium",
+        "Meganium-Mega"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "bulletproof",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {
+        "breakable": 1
+      },
+      "name": "Bulletproof",
+      "rating": 3,
+      "num": 171,
+      "shortDesc": "This Pokemon is immune to bullet moves."
+    }
+  ]
+}

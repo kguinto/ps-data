@@ -1,0 +1,20 @@
+{
+  "id": "poisonpuppeteer",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {
+        "failroleplay": 1,
+        "noreceiver": 1,
+        "noentrain": 1,
+        "notrace": 1,
+        "failskillswap": 1
+      },
+      "name": "Poison Puppeteer",
+      "rating": 3,
+      "num": 310,
+      "desc": "If this Pokemon is a Pecharunt and poisons or badly poisons a target, the target also becomes confused.",
+      "shortDesc": "Pecharunt: If this Pokemon poisons a target, the target also becomes confused."
+    }
+  ]
+}

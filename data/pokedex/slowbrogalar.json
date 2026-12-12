@@ -1,0 +1,40 @@
+{
+  "id": "slowbrogalar",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 80,
+      "name": "Slowbro-Galar",
+      "baseSpecies": "Slowbro",
+      "forme": "Galar",
+      "types": [
+        "Poison",
+        "Psychic"
+      ],
+      "baseStats": {
+        "hp": 95,
+        "atk": 100,
+        "def": 95,
+        "spa": 100,
+        "spd": 70,
+        "spe": 30
+      },
+      "abilities": {
+        "0": "Quick Draw",
+        "1": "Own Tempo",
+        "H": "Regenerator"
+      },
+      "heightm": 1.6,
+      "weightkg": 70.5,
+      "color": "Pink",
+      "prevo": "Slowpoke-Galar",
+      "evoType": "useItem",
+      "evoItem": "Galarica Cuff",
+      "eggGroups": [
+        "Monster",
+        "Water 1"
+      ],
+      "formeName": "Galarian Form"
+    }
+  ]
+}
