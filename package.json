@@ -1,0 +1,19 @@
+{
+  "name": "ps-data",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.4.2",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "sync": "node src/sync.ts",
+    "test": "node --test 'test/**/*.test.ts'",
+    "typecheck": "tsc"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.2",
+    "esbuild": "0.28.2",
+    "typescript": "6.0.3"
+  }
+}
