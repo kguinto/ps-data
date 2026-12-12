@@ -1,0 +1,3 @@
+# pnpm 12 blocks dependency lifecycle scripts unless explicitly allowed.
+allowBuilds:
+  esbuild: true
