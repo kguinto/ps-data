@@ -1,0 +1,40 @@
+{
+  "id": "falinks",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 870,
+      "name": "Falinks",
+      "types": [
+        "Fighting"
+      ],
+      "gender": "N",
+      "baseStats": {
+        "hp": 65,
+        "atk": 100,
+        "def": 100,
+        "spa": 70,
+        "spd": 60,
+        "spe": 75
+      },
+      "abilities": {
+        "0": "Battle Armor",
+        "H": "Defiant"
+      },
+      "heightm": 3,
+      "weightkg": 62,
+      "color": "Yellow",
+      "eggGroups": [
+        "Fairy",
+        "Mineral"
+      ],
+      "otherFormes": [
+        "Falinks-Mega"
+      ],
+      "formeOrder": [
+        "Falinks",
+        "Falinks-Mega"
+      ]
+    }
+  ]
+}

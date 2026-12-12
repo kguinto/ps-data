@@ -1,0 +1,46 @@
+{
+  "id": "squawkabilly",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 931,
+      "name": "Squawkabilly",
+      "baseForme": "Green",
+      "types": [
+        "Normal",
+        "Flying"
+      ],
+      "baseStats": {
+        "hp": 82,
+        "atk": 96,
+        "def": 51,
+        "spa": 45,
+        "spd": 51,
+        "spe": 92
+      },
+      "abilities": {
+        "0": "Intimidate",
+        "1": "Hustle",
+        "H": "Guts"
+      },
+      "heightm": 0.6,
+      "weightkg": 2.4,
+      "color": "Green",
+      "otherFormes": [
+        "Squawkabilly-Blue",
+        "Squawkabilly-Yellow",
+        "Squawkabilly-White"
+      ],
+      "formeOrder": [
+        "Squawkabilly",
+        "Squawkabilly-Blue",
+        "Squawkabilly-Yellow",
+        "Squawkabilly-White"
+      ],
+      "eggGroups": [
+        "Flying"
+      ],
+      "formeName": "Green Plumage"
+    }
+  ]
+}

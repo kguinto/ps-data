@@ -1,0 +1,33 @@
+{
+  "id": "thunderwave",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 86,
+      "accuracy": 90,
+      "basePower": 0,
+      "category": "Status",
+      "name": "Thunder Wave",
+      "pp": 20,
+      "priority": 0,
+      "flags": {
+        "protect": 1,
+        "reflectable": 1,
+        "mirror": 1,
+        "metronome": 1
+      },
+      "status": "par",
+      "ignoreImmunity": false,
+      "target": "normal",
+      "type": "Electric",
+      "zMove": {
+        "boost": {
+          "spd": 1
+        }
+      },
+      "contestType": "Cool",
+      "desc": "Paralyzes the target. This move does not ignore type immunity.",
+      "shortDesc": "Paralyzes the target."
+    }
+  ]
+}

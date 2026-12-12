@@ -1,0 +1,36 @@
+{
+  "id": "crabominablemega",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 740,
+      "name": "Crabominable-Mega",
+      "baseSpecies": "Crabominable",
+      "forme": "Mega",
+      "types": [
+        "Fighting",
+        "Ice"
+      ],
+      "baseStats": {
+        "hp": 97,
+        "atk": 157,
+        "def": 122,
+        "spa": 62,
+        "spd": 107,
+        "spe": 33
+      },
+      "abilities": {
+        "0": "Iron Fist"
+      },
+      "heightm": 2.6,
+      "weightkg": 252.8,
+      "color": "White",
+      "eggGroups": [
+        "Water 3"
+      ],
+      "requiredItem": "Crabominite",
+      "gen": 9,
+      "formeName": "Mega Crabominable"
+    }
+  ]
+}

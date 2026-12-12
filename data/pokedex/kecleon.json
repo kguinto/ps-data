@@ -1,0 +1,31 @@
+{
+  "id": "kecleon",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 352,
+      "name": "Kecleon",
+      "types": [
+        "Normal"
+      ],
+      "baseStats": {
+        "hp": 60,
+        "atk": 90,
+        "def": 70,
+        "spa": 60,
+        "spd": 120,
+        "spe": 40
+      },
+      "abilities": {
+        "0": "Color Change",
+        "H": "Protean"
+      },
+      "heightm": 1,
+      "weightkg": 22,
+      "color": "Green",
+      "eggGroups": [
+        "Field"
+      ]
+    }
+  ]
+}

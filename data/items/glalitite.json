@@ -1,0 +1,19 @@
+{
+  "id": "glalitite",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Glalitite",
+      "spritenum": 623,
+      "megaStone": {
+        "Glalie": "Glalie-Mega"
+      },
+      "itemUser": [
+        "Glalie"
+      ],
+      "num": 763,
+      "gen": 6,
+      "shortDesc": "If held by a Glalie, this item allows it to Mega Evolve in battle."
+    }
+  ]
+}

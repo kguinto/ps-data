@@ -1,0 +1,13 @@
+{
+  "id": "corrosion",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {},
+      "name": "Corrosion",
+      "rating": 2.5,
+      "num": 212,
+      "shortDesc": "This Pokemon can poison or badly poison a Pokemon regardless of its typing."
+    }
+  ]
+}

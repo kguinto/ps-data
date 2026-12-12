@@ -1,0 +1,30 @@
+{
+  "id": "nastyplot",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 417,
+      "accuracy": true,
+      "basePower": 0,
+      "category": "Status",
+      "name": "Nasty Plot",
+      "pp": 20,
+      "priority": 0,
+      "flags": {
+        "snatch": 1,
+        "metronome": 1
+      },
+      "boosts": {
+        "spa": 2
+      },
+      "target": "self",
+      "type": "Dark",
+      "zMove": {
+        "effect": "clearnegativeboost"
+      },
+      "contestType": "Clever",
+      "desc": "Raises the user's Special Attack by 2 stages.",
+      "shortDesc": "Raises the user's Sp. Atk by 2."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "floettemega",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 670,
+      "name": "Floette-Mega",
+      "baseSpecies": "Floette",
+      "forme": "Mega",
+      "types": [
+        "Fairy"
+      ],
+      "gender": "F",
+      "baseStats": {
+        "hp": 74,
+        "atk": 85,
+        "def": 87,
+        "spa": 155,
+        "spd": 148,
+        "spe": 102
+      },
+      "abilities": {
+        "0": "Fairy Aura"
+      },
+      "heightm": 0.2,
+      "weightkg": 100.8,
+      "color": "White",
+      "eggGroups": [
+        "Undiscovered"
+      ],
+      "requiredItem": "Floettite",
+      "battleOnly": "Floette-Eternal",
+      "gen": 9,
+      "formeName": "Mega Floette"
+    }
+  ]
+}

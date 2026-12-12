@@ -1,0 +1,38 @@
+{
+  "id": "flapple",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 841,
+      "name": "Flapple",
+      "types": [
+        "Grass",
+        "Dragon"
+      ],
+      "baseStats": {
+        "hp": 70,
+        "atk": 110,
+        "def": 80,
+        "spa": 95,
+        "spd": 60,
+        "spe": 70
+      },
+      "abilities": {
+        "0": "Ripen",
+        "1": "Gluttony",
+        "H": "Hustle"
+      },
+      "heightm": 0.3,
+      "weightkg": 1,
+      "color": "Green",
+      "prevo": "Applin",
+      "evoType": "useItem",
+      "evoItem": "Tart Apple",
+      "eggGroups": [
+        "Grass",
+        "Dragon"
+      ],
+      "canGigantamax": "G-Max Tartness"
+    }
+  ]
+}

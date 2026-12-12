@@ -1,0 +1,31 @@
+{
+  "id": "painsplit",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 220,
+      "accuracy": true,
+      "basePower": 0,
+      "category": "Status",
+      "name": "Pain Split",
+      "pp": 20,
+      "priority": 0,
+      "flags": {
+        "protect": 1,
+        "mirror": 1,
+        "allyanim": 1,
+        "metronome": 1
+      },
+      "target": "normal",
+      "type": "Normal",
+      "zMove": {
+        "boost": {
+          "def": 1
+        }
+      },
+      "contestType": "Clever",
+      "desc": "The user and the target's HP become the average of their current HP, rounded down, but not more than the maximum HP of either one.",
+      "shortDesc": "Shares HP of user and target equally."
+    }
+  ]
+}

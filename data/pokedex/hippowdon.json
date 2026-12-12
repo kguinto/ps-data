@@ -1,0 +1,33 @@
+{
+  "id": "hippowdon",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 450,
+      "name": "Hippowdon",
+      "types": [
+        "Ground"
+      ],
+      "baseStats": {
+        "hp": 108,
+        "atk": 112,
+        "def": 118,
+        "spa": 68,
+        "spd": 72,
+        "spe": 47
+      },
+      "abilities": {
+        "0": "Sand Stream",
+        "H": "Sand Force"
+      },
+      "heightm": 2,
+      "weightkg": 300,
+      "color": "Brown",
+      "prevo": "Hippopotas",
+      "evoLevel": 34,
+      "eggGroups": [
+        "Field"
+      ]
+    }
+  ]
+}

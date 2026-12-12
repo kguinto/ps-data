@@ -1,0 +1,16 @@
+{
+  "id": "innerfocus",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {
+        "breakable": 1
+      },
+      "name": "Inner Focus",
+      "rating": 1,
+      "num": 39,
+      "desc": "This Pokemon cannot be made to flinch. This Pokemon is immune to the effect of the Intimidate Ability.",
+      "shortDesc": "This Pokemon cannot be made to flinch. Immune to Intimidate."
+    }
+  ]
+}

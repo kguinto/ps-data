@@ -1,0 +1,13 @@
+{
+  "id": "justified",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {},
+      "name": "Justified",
+      "rating": 2.5,
+      "num": 154,
+      "shortDesc": "This Pokemon's Attack is raised by 1 stage after it is damaged by a Dark-type move."
+    }
+  ]
+}

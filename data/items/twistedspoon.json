@@ -1,0 +1,17 @@
+{
+  "id": "twistedspoon",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Twisted Spoon",
+      "spritenum": 520,
+      "fling": {
+        "basePower": 30
+      },
+      "onBasePowerPriority": 15,
+      "num": 248,
+      "gen": 2,
+      "shortDesc": "Holder's Psychic-type attacks have 1.2× power."
+    }
+  ]
+}

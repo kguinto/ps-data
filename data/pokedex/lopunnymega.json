@@ -1,0 +1,36 @@
+{
+  "id": "lopunnymega",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 428,
+      "name": "Lopunny-Mega",
+      "baseSpecies": "Lopunny",
+      "forme": "Mega",
+      "types": [
+        "Normal",
+        "Fighting"
+      ],
+      "baseStats": {
+        "hp": 65,
+        "atk": 136,
+        "def": 94,
+        "spa": 54,
+        "spd": 96,
+        "spe": 135
+      },
+      "abilities": {
+        "0": "Scrappy"
+      },
+      "heightm": 1.3,
+      "weightkg": 28.3,
+      "color": "Brown",
+      "eggGroups": [
+        "Field",
+        "Human-Like"
+      ],
+      "requiredItem": "Lopunnite",
+      "formeName": "Mega Lopunny"
+    }
+  ]
+}

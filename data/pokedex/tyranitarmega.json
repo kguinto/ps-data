@@ -1,0 +1,35 @@
+{
+  "id": "tyranitarmega",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 248,
+      "name": "Tyranitar-Mega",
+      "baseSpecies": "Tyranitar",
+      "forme": "Mega",
+      "types": [
+        "Rock",
+        "Dark"
+      ],
+      "baseStats": {
+        "hp": 100,
+        "atk": 164,
+        "def": 150,
+        "spa": 95,
+        "spd": 120,
+        "spe": 71
+      },
+      "abilities": {
+        "0": "Sand Stream"
+      },
+      "heightm": 2.5,
+      "weightkg": 255,
+      "color": "Green",
+      "eggGroups": [
+        "Monster"
+      ],
+      "requiredItem": "Tyranitarite",
+      "formeName": "Mega Tyranitar"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "extremespeed",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 245,
+      "accuracy": 100,
+      "basePower": 80,
+      "category": "Physical",
+      "name": "Extreme Speed",
+      "pp": 5,
+      "priority": 2,
+      "flags": {
+        "contact": 1,
+        "protect": 1,
+        "mirror": 1,
+        "metronome": 1
+      },
+      "target": "normal",
+      "type": "Normal",
+      "contestType": "Cool",
+      "desc": "No additional effect.",
+      "shortDesc": "Nearly always goes first."
+    }
+  ]
+}

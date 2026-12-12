@@ -1,0 +1,13 @@
+{
+  "id": "piercingdrill",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {},
+      "name": "Piercing Drill",
+      "rating": 1,
+      "num": 311,
+      "shortDesc": "This Pokemon's contact moves ignore a target's protection and deal 1/4 the usual damage."
+    }
+  ]
+}

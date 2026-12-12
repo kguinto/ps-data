@@ -1,0 +1,16 @@
+{
+  "id": "redcard",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Red Card",
+      "spritenum": 387,
+      "fling": {
+        "basePower": 10
+      },
+      "num": 542,
+      "gen": 5,
+      "shortDesc": "If holder survives a hit, attacker is forced to switch to a random ally. Single use."
+    }
+  ]
+}

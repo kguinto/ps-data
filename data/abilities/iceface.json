@@ -1,0 +1,25 @@
+{
+  "id": "iceface",
+  "versions": [
+    {
+      "patches": "*",
+      "onSwitchInPriority": -2,
+      "onDamagePriority": 1,
+      "flags": {
+        "failroleplay": 1,
+        "noreceiver": 1,
+        "noentrain": 1,
+        "notrace": 1,
+        "failskillswap": 1,
+        "cantsuppress": 1,
+        "breakable": 1,
+        "notransform": 1
+      },
+      "name": "Ice Face",
+      "rating": 3,
+      "num": 248,
+      "desc": "If this Pokemon is an Eiscue, the first physical hit it takes in battle deals 0 neutral damage. Its ice face is then broken and it changes forme to Noice Face. Eiscue regains its Ice Face forme when Snow begins or when Eiscue switches in while Snow is active. Confusion damage also breaks the ice face.",
+      "shortDesc": "If Eiscue, the first physical hit it takes deals 0 damage. Effect is restored in Snow."
+    }
+  ]
+}

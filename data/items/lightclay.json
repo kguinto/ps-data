@@ -1,0 +1,16 @@
+{
+  "id": "lightclay",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Light Clay",
+      "spritenum": 252,
+      "fling": {
+        "basePower": 30
+      },
+      "num": 269,
+      "gen": 4,
+      "shortDesc": "Holder's use of Aurora Veil, Light Screen, or Reflect lasts 8 turns instead of 5."
+    }
+  ]
+}

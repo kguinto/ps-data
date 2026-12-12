@@ -1,0 +1,42 @@
+{
+  "id": "avalugg",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 713,
+      "name": "Avalugg",
+      "types": [
+        "Ice"
+      ],
+      "baseStats": {
+        "hp": 95,
+        "atk": 117,
+        "def": 184,
+        "spa": 44,
+        "spd": 46,
+        "spe": 28
+      },
+      "abilities": {
+        "0": "Own Tempo",
+        "1": "Ice Body",
+        "H": "Sturdy"
+      },
+      "heightm": 2,
+      "weightkg": 505,
+      "color": "Blue",
+      "prevo": "Bergmite",
+      "evoLevel": 37,
+      "eggGroups": [
+        "Monster",
+        "Mineral"
+      ],
+      "otherFormes": [
+        "Avalugg-Hisui"
+      ],
+      "formeOrder": [
+        "Avalugg",
+        "Avalugg-Hisui"
+      ]
+    }
+  ]
+}

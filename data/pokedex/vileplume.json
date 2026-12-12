@@ -1,0 +1,35 @@
+{
+  "id": "vileplume",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 45,
+      "name": "Vileplume",
+      "types": [
+        "Grass",
+        "Poison"
+      ],
+      "baseStats": {
+        "hp": 75,
+        "atk": 80,
+        "def": 85,
+        "spa": 110,
+        "spd": 90,
+        "spe": 50
+      },
+      "abilities": {
+        "0": "Chlorophyll",
+        "H": "Effect Spore"
+      },
+      "heightm": 1.2,
+      "weightkg": 18.6,
+      "color": "Red",
+      "prevo": "Gloom",
+      "evoType": "useItem",
+      "evoItem": "Leaf Stone",
+      "eggGroups": [
+        "Grass"
+      ]
+    }
+  ]
+}

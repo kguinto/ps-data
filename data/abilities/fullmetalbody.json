@@ -1,0 +1,13 @@
+{
+  "id": "fullmetalbody",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {},
+      "name": "Full Metal Body",
+      "rating": 2,
+      "num": 230,
+      "shortDesc": "Prevents other Pokemon from lowering this Pokemon's stat stages."
+    }
+  ]
+}

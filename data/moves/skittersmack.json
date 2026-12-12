@@ -1,0 +1,31 @@
+{
+  "id": "skittersmack",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 806,
+      "accuracy": 90,
+      "basePower": 70,
+      "category": "Physical",
+      "name": "Skitter Smack",
+      "pp": 10,
+      "priority": 0,
+      "flags": {
+        "contact": 1,
+        "protect": 1,
+        "mirror": 1,
+        "metronome": 1
+      },
+      "secondary": {
+        "chance": 100,
+        "boosts": {
+          "spa": -1
+        }
+      },
+      "target": "normal",
+      "type": "Bug",
+      "desc": "Has a 100% chance to lower the target's Special Attack by 1 stage.",
+      "shortDesc": "100% chance to lower target's Sp. Atk by 1."
+    }
+  ]
+}

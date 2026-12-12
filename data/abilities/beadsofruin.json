@@ -1,0 +1,13 @@
+{
+  "id": "beadsofruin",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {},
+      "name": "Beads of Ruin",
+      "rating": 4.5,
+      "num": 284,
+      "shortDesc": "Active Pokemon without this Ability have their Special Defense multiplied by 0.75."
+    }
+  ]
+}

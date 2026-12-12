@@ -1,0 +1,33 @@
+{
+  "id": "sing",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 47,
+      "accuracy": 55,
+      "basePower": 0,
+      "category": "Status",
+      "name": "Sing",
+      "pp": 15,
+      "priority": 0,
+      "flags": {
+        "protect": 1,
+        "reflectable": 1,
+        "mirror": 1,
+        "sound": 1,
+        "bypasssub": 1,
+        "metronome": 1
+      },
+      "status": "slp",
+      "target": "normal",
+      "type": "Normal",
+      "zMove": {
+        "boost": {
+          "spe": 1
+        }
+      },
+      "contestType": "Cute",
+      "shortDesc": "Causes the target to fall asleep."
+    }
+  ]
+}

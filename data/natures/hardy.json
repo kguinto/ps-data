@@ -1,0 +1,9 @@
+{
+  "id": "hardy",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Hardy"
+    }
+  ]
+}

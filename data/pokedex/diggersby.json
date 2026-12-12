@@ -1,0 +1,35 @@
+{
+  "id": "diggersby",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 660,
+      "name": "Diggersby",
+      "types": [
+        "Normal",
+        "Ground"
+      ],
+      "baseStats": {
+        "hp": 85,
+        "atk": 56,
+        "def": 77,
+        "spa": 50,
+        "spd": 77,
+        "spe": 78
+      },
+      "abilities": {
+        "0": "Pickup",
+        "1": "Cheek Pouch",
+        "H": "Huge Power"
+      },
+      "heightm": 1,
+      "weightkg": 42.4,
+      "color": "Brown",
+      "prevo": "Bunnelby",
+      "evoLevel": 20,
+      "eggGroups": [
+        "Field"
+      ]
+    }
+  ]
+}

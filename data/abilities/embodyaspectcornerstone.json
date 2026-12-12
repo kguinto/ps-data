@@ -1,0 +1,20 @@
+{
+  "id": "embodyaspectcornerstone",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {
+        "failroleplay": 1,
+        "noreceiver": 1,
+        "noentrain": 1,
+        "notrace": 1,
+        "failskillswap": 1,
+        "notransform": 1
+      },
+      "name": "Embody Aspect (Cornerstone)",
+      "rating": 3.5,
+      "num": 304,
+      "shortDesc": "Terastallized Cornerstone Mask Ogerpon: On switch-in, Defense is raised by 1 stage."
+    }
+  ]
+}

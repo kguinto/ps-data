@@ -1,0 +1,68 @@
+{
+  "id": "staraptormega",
+  "versions": [
+    {
+      "patches": "<2026.6.17",
+      "num": 398,
+      "name": "Staraptor-Mega",
+      "baseSpecies": "Staraptor",
+      "forme": "Mega",
+      "types": [
+        "Fighting",
+        "Flying"
+      ],
+      "baseStats": {
+        "hp": 85,
+        "atk": 140,
+        "def": 100,
+        "spa": 60,
+        "spd": 90,
+        "spe": 110
+      },
+      "abilities": {
+        "0": "Intimidate",
+        "H": "Reckless"
+      },
+      "heightm": 1.9,
+      "weightkg": 50,
+      "color": "Gray",
+      "eggGroups": [
+        "Flying"
+      ],
+      "requiredItem": "Staraptite",
+      "gen": 9,
+      "formeName": "Mega Staraptor"
+    },
+    {
+      "patches": ">=2026.6.17",
+      "num": 398,
+      "name": "Staraptor-Mega",
+      "baseSpecies": "Staraptor",
+      "forme": "Mega",
+      "types": [
+        "Fighting",
+        "Flying"
+      ],
+      "baseStats": {
+        "hp": 85,
+        "atk": 140,
+        "def": 100,
+        "spa": 60,
+        "spd": 90,
+        "spe": 110
+      },
+      "abilities": {
+        "0": "Contrary"
+      },
+      "heightm": 1.9,
+      "weightkg": 50,
+      "color": "Gray",
+      "eggGroups": [
+        "Flying"
+      ],
+      "requiredItem": "Staraptite",
+      "gen": 9,
+      "formeName": "Mega Staraptor"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "krookodile",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 553,
+      "name": "Krookodile",
+      "types": [
+        "Ground",
+        "Dark"
+      ],
+      "baseStats": {
+        "hp": 95,
+        "atk": 117,
+        "def": 80,
+        "spa": 65,
+        "spd": 70,
+        "spe": 92
+      },
+      "abilities": {
+        "0": "Intimidate",
+        "1": "Moxie",
+        "H": "Anger Point"
+      },
+      "heightm": 1.5,
+      "weightkg": 96.3,
+      "color": "Red",
+      "prevo": "Krokorok",
+      "evoLevel": 40,
+      "eggGroups": [
+        "Field"
+      ]
+    }
+  ]
+}

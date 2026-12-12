@@ -1,0 +1,16 @@
+{
+  "id": "expertbelt",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Expert Belt",
+      "spritenum": 132,
+      "fling": {
+        "basePower": 10
+      },
+      "num": 268,
+      "gen": 4,
+      "shortDesc": "Holder's attacks that are super effective against the target do 1.2× damage."
+    }
+  ]
+}

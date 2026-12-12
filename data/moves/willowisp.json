@@ -1,0 +1,32 @@
+{
+  "id": "willowisp",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 261,
+      "accuracy": 85,
+      "basePower": 0,
+      "category": "Status",
+      "name": "Will-O-Wisp",
+      "pp": 15,
+      "priority": 0,
+      "flags": {
+        "protect": 1,
+        "reflectable": 1,
+        "mirror": 1,
+        "metronome": 1
+      },
+      "status": "brn",
+      "target": "normal",
+      "type": "Fire",
+      "zMove": {
+        "boost": {
+          "atk": 1
+        }
+      },
+      "contestType": "Beautiful",
+      "desc": "Burns the target.",
+      "shortDesc": "Burns the target."
+    }
+  ]
+}

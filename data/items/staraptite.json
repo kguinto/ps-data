@@ -1,0 +1,19 @@
+{
+  "id": "staraptite",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Staraptite",
+      "spritenum": 500,
+      "megaStone": {
+        "Staraptor": "Staraptor-Mega"
+      },
+      "itemUser": [
+        "Staraptor"
+      ],
+      "num": 2639,
+      "gen": 9,
+      "shortDesc": "If held by a Staraptor, this item allows it to Mega Evolve in battle."
+    }
+  ]
+}

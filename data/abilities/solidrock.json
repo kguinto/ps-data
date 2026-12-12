@@ -1,0 +1,15 @@
+{
+  "id": "solidrock",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {
+        "breakable": 1
+      },
+      "name": "Solid Rock",
+      "rating": 3,
+      "num": 116,
+      "shortDesc": "This Pokemon receives 3/4 damage from supereffective attacks."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "unseenfist",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {},
+      "name": "Unseen Fist",
+      "rating": 2,
+      "num": 260,
+      "shortDesc": "This Pokemon's contact moves ignore a target's protection and deal 1/4 the usual damage."
+    }
+  ]
+}

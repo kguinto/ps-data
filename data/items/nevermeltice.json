@@ -1,0 +1,17 @@
+{
+  "id": "nevermeltice",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Never-Melt Ice",
+      "spritenum": 305,
+      "fling": {
+        "basePower": 30
+      },
+      "onBasePowerPriority": 15,
+      "num": 246,
+      "gen": 2,
+      "shortDesc": "Holder's Ice-type attacks have 1.2× power."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "batonpass",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 226,
+      "accuracy": true,
+      "basePower": 0,
+      "category": "Status",
+      "name": "Baton Pass",
+      "pp": 20,
+      "priority": 0,
+      "flags": {
+        "metronome": 1
+      },
+      "self": {},
+      "selfSwitch": "copyvolatile",
+      "target": "self",
+      "type": "Normal",
+      "zMove": {
+        "effect": "clearnegativeboost"
+      },
+      "contestType": "Cute",
+      "desc": "The user is replaced with another Pokemon in its party. The selected Pokemon has the user's stat stage changes transferred to it, as well as the effects of confusion, Aqua Ring, Curse, Dragon Cheer, Embargo, Focus Energy, Gastro Acid, Heal Block, Ingrain, Leech Seed, Lock-On (Mind Reader), Magnet Rise, Perish Song, Power Trick, Telekinesis, and a substitute with its remaining HP. The effect of Gastro Acid is not transferred if the recipient has an Ability that cannot be affected.",
+      "shortDesc": "User switches, passing stat changes and more."
+    }
+  ]
+}

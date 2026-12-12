@@ -1,0 +1,38 @@
+{
+  "id": "vivillonfancy",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 666,
+      "name": "Vivillon-Fancy",
+      "baseSpecies": "Vivillon",
+      "forme": "Fancy",
+      "types": [
+        "Bug",
+        "Flying"
+      ],
+      "baseStats": {
+        "hp": 80,
+        "atk": 52,
+        "def": 50,
+        "spa": 90,
+        "spd": 50,
+        "spe": 89
+      },
+      "abilities": {
+        "0": "Shield Dust",
+        "1": "Compound Eyes",
+        "H": "Friend Guard"
+      },
+      "heightm": 1.2,
+      "weightkg": 17,
+      "color": "Pink",
+      "prevo": "Spewpa",
+      "evoLevel": 12,
+      "eggGroups": [
+        "Bug"
+      ],
+      "formeName": "Fancy Pattern"
+    }
+  ]
+}

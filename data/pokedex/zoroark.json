@@ -1,0 +1,43 @@
+{
+  "id": "zoroark",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 571,
+      "name": "Zoroark",
+      "types": [
+        "Dark"
+      ],
+      "genderRatio": {
+        "M": 0.875,
+        "F": 0.125
+      },
+      "baseStats": {
+        "hp": 60,
+        "atk": 105,
+        "def": 60,
+        "spa": 120,
+        "spd": 60,
+        "spe": 105
+      },
+      "abilities": {
+        "0": "Illusion"
+      },
+      "heightm": 1.6,
+      "weightkg": 81.1,
+      "color": "Gray",
+      "prevo": "Zorua",
+      "evoLevel": 30,
+      "eggGroups": [
+        "Field"
+      ],
+      "otherFormes": [
+        "Zoroark-Hisui"
+      ],
+      "formeOrder": [
+        "Zoroark",
+        "Zoroark-Hisui"
+      ]
+    }
+  ]
+}

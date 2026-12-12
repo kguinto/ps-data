@@ -1,0 +1,35 @@
+{
+  "id": "scovillainmega",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 952,
+      "name": "Scovillain-Mega",
+      "baseSpecies": "Scovillain",
+      "forme": "Mega",
+      "types": [
+        "Grass",
+        "Fire"
+      ],
+      "baseStats": {
+        "hp": 65,
+        "atk": 138,
+        "def": 85,
+        "spa": 138,
+        "spd": 85,
+        "spe": 75
+      },
+      "abilities": {
+        "0": "Spicy Spray"
+      },
+      "heightm": 1.2,
+      "weightkg": 22,
+      "color": "Green",
+      "eggGroups": [
+        "Grass"
+      ],
+      "requiredItem": "Scovillainite",
+      "formeName": "Mega Scovillain"
+    }
+  ]
+}

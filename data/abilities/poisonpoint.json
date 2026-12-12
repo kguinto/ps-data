@@ -1,0 +1,13 @@
+{
+  "id": "poisonpoint",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {},
+      "name": "Poison Point",
+      "rating": 1.5,
+      "num": 38,
+      "shortDesc": "30% chance a Pokemon making contact with this Pokemon will be poisoned."
+    }
+  ]
+}

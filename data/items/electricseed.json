@@ -1,0 +1,20 @@
+{
+  "id": "electricseed",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Electric Seed",
+      "spritenum": 664,
+      "fling": {
+        "basePower": 10
+      },
+      "onSwitchInPriority": -1,
+      "boosts": {
+        "def": 1
+      },
+      "num": 881,
+      "gen": 7,
+      "shortDesc": "If the terrain is Electric Terrain, raises holder's Defense by 1 stage. Single use."
+    }
+  ]
+}

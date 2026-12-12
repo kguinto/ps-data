@@ -1,0 +1,26 @@
+{
+  "id": "facade",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 263,
+      "accuracy": 100,
+      "basePower": 70,
+      "category": "Physical",
+      "name": "Facade",
+      "pp": 20,
+      "priority": 0,
+      "flags": {
+        "contact": 1,
+        "protect": 1,
+        "mirror": 1,
+        "metronome": 1
+      },
+      "target": "normal",
+      "type": "Normal",
+      "contestType": "Cute",
+      "desc": "Power doubles if the user is burned, paralyzed, or poisoned. The physical damage halving effect from the user's burn is ignored.",
+      "shortDesc": "Power doubles if user is burn/poison/paralyzed."
+    }
+  ]
+}

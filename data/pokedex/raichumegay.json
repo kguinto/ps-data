@@ -1,0 +1,36 @@
+{
+  "id": "raichumegay",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 26,
+      "name": "Raichu-Mega-Y",
+      "baseSpecies": "Raichu",
+      "forme": "Mega-Y",
+      "types": [
+        "Electric"
+      ],
+      "baseStats": {
+        "hp": 60,
+        "atk": 100,
+        "def": 55,
+        "spa": 160,
+        "spd": 80,
+        "spe": 130
+      },
+      "abilities": {
+        "0": "No Guard"
+      },
+      "heightm": 1,
+      "weightkg": 26,
+      "color": "Yellow",
+      "eggGroups": [
+        "Field",
+        "Fairy"
+      ],
+      "requiredItem": "Raichunite Y",
+      "gen": 9,
+      "formeName": "Mega Raichu Y"
+    }
+  ]
+}

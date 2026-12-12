@@ -1,0 +1,16 @@
+{
+  "id": "queenlymajesty",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {
+        "breakable": 1
+      },
+      "name": "Queenly Majesty",
+      "rating": 2.5,
+      "num": 214,
+      "desc": "Priority moves used by opposing Pokemon targeting this Pokemon or its allies are prevented from having an effect.",
+      "shortDesc": "This Pokemon and its allies are protected from opposing priority moves."
+    }
+  ]
+}

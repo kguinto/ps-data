@@ -1,0 +1,41 @@
+{
+  "id": "beedrill",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 15,
+      "name": "Beedrill",
+      "types": [
+        "Bug",
+        "Poison"
+      ],
+      "baseStats": {
+        "hp": 65,
+        "atk": 90,
+        "def": 40,
+        "spa": 45,
+        "spd": 80,
+        "spe": 75
+      },
+      "abilities": {
+        "0": "Swarm",
+        "H": "Sniper"
+      },
+      "heightm": 1,
+      "weightkg": 29.5,
+      "color": "Yellow",
+      "prevo": "Kakuna",
+      "evoLevel": 10,
+      "eggGroups": [
+        "Bug"
+      ],
+      "otherFormes": [
+        "Beedrill-Mega"
+      ],
+      "formeOrder": [
+        "Beedrill",
+        "Beedrill-Mega"
+      ]
+    }
+  ]
+}

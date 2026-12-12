@@ -1,0 +1,19 @@
+{
+  "id": "aggronite",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Aggronite",
+      "spritenum": 578,
+      "megaStone": {
+        "Aggron": "Aggron-Mega"
+      },
+      "itemUser": [
+        "Aggron"
+      ],
+      "num": 667,
+      "gen": 6,
+      "shortDesc": "If held by an Aggron, this item allows it to Mega Evolve in battle."
+    }
+  ]
+}

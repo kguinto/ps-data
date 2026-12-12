@@ -1,0 +1,29 @@
+{
+  "id": "revivalblessing",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 863,
+      "accuracy": true,
+      "basePower": 0,
+      "category": "Status",
+      "name": "Revival Blessing",
+      "pp": 1,
+      "noPPBoosts": true,
+      "priority": 0,
+      "flags": {
+        "heal": 1,
+        "nosketch": 1
+      },
+      "slotCondition": "revivalblessing",
+      "selfSwitch": true,
+      "condition": {
+        "duration": 1
+      },
+      "target": "self",
+      "type": "Normal",
+      "desc": "A fainted party member is selected and revived with 1/2 its max HP, rounded down. Fails if there are no fainted party members.",
+      "shortDesc": "Revives a fainted Pokemon to 50% HP."
+    }
+  ]
+}

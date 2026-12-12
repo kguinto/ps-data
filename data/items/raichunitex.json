@@ -1,0 +1,19 @@
+{
+  "id": "raichunitex",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Raichunite X",
+      "spritenum": 496,
+      "megaStone": {
+        "Raichu": "Raichu-Mega-X"
+      },
+      "itemUser": [
+        "Raichu"
+      ],
+      "num": 2635,
+      "gen": 9,
+      "shortDesc": "If held by a Raichu, this item allows it to Mega Evolve into Mega Raichu X in battle."
+    }
+  ]
+}

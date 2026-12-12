@@ -1,0 +1,33 @@
+{
+  "id": "stunspore",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 78,
+      "accuracy": 75,
+      "basePower": 0,
+      "category": "Status",
+      "name": "Stun Spore",
+      "pp": 20,
+      "priority": 0,
+      "flags": {
+        "protect": 1,
+        "reflectable": 1,
+        "mirror": 1,
+        "metronome": 1,
+        "powder": 1
+      },
+      "status": "par",
+      "target": "normal",
+      "type": "Grass",
+      "zMove": {
+        "boost": {
+          "spd": 1
+        }
+      },
+      "contestType": "Clever",
+      "desc": "Paralyzes the target.",
+      "shortDesc": "Paralyzes the target."
+    }
+  ]
+}

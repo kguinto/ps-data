@@ -1,0 +1,49 @@
+{
+  "id": "tatsugiri",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 978,
+      "name": "Tatsugiri",
+      "baseForme": "Curly",
+      "types": [
+        "Dragon",
+        "Water"
+      ],
+      "baseStats": {
+        "hp": 68,
+        "atk": 50,
+        "def": 60,
+        "spa": 120,
+        "spd": 95,
+        "spe": 82
+      },
+      "abilities": {
+        "0": "Commander",
+        "H": "Storm Drain"
+      },
+      "heightm": 0.3,
+      "weightkg": 8,
+      "color": "Red",
+      "eggGroups": [
+        "Water 2"
+      ],
+      "otherFormes": [
+        "Tatsugiri-Droopy",
+        "Tatsugiri-Stretchy",
+        "Tatsugiri-Curly-Mega",
+        "Tatsugiri-Droopy-Mega",
+        "Tatsugiri-Stretchy-Mega"
+      ],
+      "formeOrder": [
+        "Tatsugiri",
+        "Tatsugiri-Droopy",
+        "Tatsugiri-Stretchy",
+        "Tatsugiri-Curly-Mega",
+        "Tatsugiri-Droopy-Mega",
+        "Tatsugiri-Stretchy-Mega"
+      ],
+      "formeName": "Curly Form"
+    }
+  ]
+}

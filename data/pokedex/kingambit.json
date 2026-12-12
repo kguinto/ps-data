@@ -1,0 +1,36 @@
+{
+  "id": "kingambit",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 983,
+      "name": "Kingambit",
+      "types": [
+        "Dark",
+        "Steel"
+      ],
+      "baseStats": {
+        "hp": 100,
+        "atk": 135,
+        "def": 120,
+        "spa": 60,
+        "spd": 85,
+        "spe": 50
+      },
+      "abilities": {
+        "0": "Defiant",
+        "1": "Supreme Overlord",
+        "H": "Pressure"
+      },
+      "heightm": 2,
+      "weightkg": 120,
+      "color": "Black",
+      "prevo": "Bisharp",
+      "evoType": "other",
+      "evoCondition": "Defeat 3 Bisharp leading Pawniard and level-up",
+      "eggGroups": [
+        "Human-Like"
+      ]
+    }
+  ]
+}

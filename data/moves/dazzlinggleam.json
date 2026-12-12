@@ -1,0 +1,25 @@
+{
+  "id": "dazzlinggleam",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 605,
+      "accuracy": 100,
+      "basePower": 80,
+      "category": "Special",
+      "name": "Dazzling Gleam",
+      "pp": 10,
+      "priority": 0,
+      "flags": {
+        "protect": 1,
+        "mirror": 1,
+        "metronome": 1
+      },
+      "target": "allAdjacentFoes",
+      "type": "Fairy",
+      "contestType": "Beautiful",
+      "desc": "No additional effect.",
+      "shortDesc": "No additional effect. Hits adjacent foes."
+    }
+  ]
+}

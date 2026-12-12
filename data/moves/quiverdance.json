@@ -1,0 +1,33 @@
+{
+  "id": "quiverdance",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 483,
+      "accuracy": true,
+      "basePower": 0,
+      "category": "Status",
+      "name": "Quiver Dance",
+      "pp": 20,
+      "priority": 0,
+      "flags": {
+        "snatch": 1,
+        "dance": 1,
+        "metronome": 1
+      },
+      "boosts": {
+        "spa": 1,
+        "spd": 1,
+        "spe": 1
+      },
+      "target": "self",
+      "type": "Bug",
+      "zMove": {
+        "effect": "clearnegativeboost"
+      },
+      "contestType": "Beautiful",
+      "desc": "Raises the user's Special Attack, Special Defense, and Speed by 1 stage.",
+      "shortDesc": "Raises the user's Sp. Atk, Sp. Def, Speed by 1."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "drought",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {},
+      "name": "Drought",
+      "rating": 4,
+      "num": 70,
+      "shortDesc": "On switch-in, this Pokemon summons Sun."
+    }
+  ]
+}

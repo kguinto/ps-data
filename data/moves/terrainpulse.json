@@ -1,0 +1,31 @@
+{
+  "id": "terrainpulse",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 805,
+      "accuracy": 100,
+      "basePower": 50,
+      "category": "Special",
+      "name": "Terrain Pulse",
+      "pp": 10,
+      "priority": 0,
+      "flags": {
+        "protect": 1,
+        "mirror": 1,
+        "metronome": 1,
+        "pulse": 1
+      },
+      "target": "normal",
+      "type": "Normal",
+      "zMove": {
+        "basePower": 160
+      },
+      "maxMove": {
+        "basePower": 130
+      },
+      "desc": "Power doubles if the user is grounded and a terrain is active, and this move's type changes to match. Electric type during Electric Terrain, Grass type during Grassy Terrain, Fairy type during Misty Terrain, and Psychic type during Psychic Terrain.",
+      "shortDesc": "User on terrain: power doubles, type varies."
+    }
+  ]
+}

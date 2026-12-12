@@ -1,0 +1,9 @@
+{
+  "id": "bashful",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Bashful"
+    }
+  ]
+}

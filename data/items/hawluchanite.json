@@ -1,0 +1,19 @@
+{
+  "id": "hawluchanite",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Hawluchanite",
+      "spritenum": 566,
+      "megaStone": {
+        "Hawlucha": "Hawlucha-Mega"
+      },
+      "itemUser": [
+        "Hawlucha"
+      ],
+      "num": 2583,
+      "gen": 9,
+      "shortDesc": "If held by a Hawlucha, this item allows it to Mega Evolve in battle."
+    }
+  ]
+}

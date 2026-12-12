@@ -1,0 +1,16 @@
+{
+  "id": "moody",
+  "versions": [
+    {
+      "patches": "*",
+      "onResidualOrder": 28,
+      "onResidualSubOrder": 2,
+      "flags": {},
+      "name": "Moody",
+      "rating": 5,
+      "num": 141,
+      "desc": "This Pokemon has a random stat, other than accuracy or evasiveness, raised by 2 stages and another stat lowered by 1 stage at the end of each turn.",
+      "shortDesc": "Boosts a random stat (except accuracy/evasion) +2 and another stat -1 every turn."
+    }
+  ]
+}

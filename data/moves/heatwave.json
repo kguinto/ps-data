@@ -1,0 +1,30 @@
+{
+  "id": "heatwave",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 257,
+      "accuracy": 90,
+      "basePower": 95,
+      "category": "Special",
+      "name": "Heat Wave",
+      "pp": 10,
+      "priority": 0,
+      "flags": {
+        "protect": 1,
+        "mirror": 1,
+        "metronome": 1,
+        "wind": 1
+      },
+      "secondary": {
+        "chance": 10,
+        "status": "brn"
+      },
+      "target": "allAdjacentFoes",
+      "type": "Fire",
+      "contestType": "Beautiful",
+      "desc": "Has a 10% chance to burn the target.",
+      "shortDesc": "10% chance to burn the foe(s)."
+    }
+  ]
+}

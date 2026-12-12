@@ -1,0 +1,26 @@
+{
+  "id": "aquajet",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 453,
+      "accuracy": 100,
+      "basePower": 40,
+      "category": "Physical",
+      "name": "Aqua Jet",
+      "pp": 20,
+      "priority": 1,
+      "flags": {
+        "contact": 1,
+        "protect": 1,
+        "mirror": 1,
+        "metronome": 1
+      },
+      "target": "normal",
+      "type": "Water",
+      "contestType": "Cool",
+      "desc": "No additional effect.",
+      "shortDesc": "Usually goes first."
+    }
+  ]
+}

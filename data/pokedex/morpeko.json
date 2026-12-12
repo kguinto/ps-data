@@ -1,0 +1,41 @@
+{
+  "id": "morpeko",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 877,
+      "name": "Morpeko",
+      "baseForme": "Full-Belly",
+      "types": [
+        "Electric",
+        "Dark"
+      ],
+      "baseStats": {
+        "hp": 58,
+        "atk": 95,
+        "def": 58,
+        "spa": 70,
+        "spd": 58,
+        "spe": 97
+      },
+      "abilities": {
+        "0": "Hunger Switch"
+      },
+      "heightm": 0.3,
+      "weightkg": 3,
+      "color": "Yellow",
+      "eggGroups": [
+        "Field",
+        "Fairy"
+      ],
+      "otherFormes": [
+        "Morpeko-Hangry"
+      ],
+      "formeOrder": [
+        "Morpeko",
+        "Morpeko-Hangry"
+      ],
+      "formeName": "Full Belly Mode"
+    }
+  ]
+}

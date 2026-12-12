@@ -1,0 +1,29 @@
+{
+  "id": "alluringvoice",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 914,
+      "accuracy": 100,
+      "basePower": 80,
+      "category": "Special",
+      "name": "Alluring Voice",
+      "pp": 10,
+      "priority": 0,
+      "flags": {
+        "protect": 1,
+        "mirror": 1,
+        "sound": 1,
+        "bypasssub": 1,
+        "metronome": 1
+      },
+      "secondary": {
+        "chance": 100
+      },
+      "target": "normal",
+      "type": "Fairy",
+      "desc": "Has a 100% chance to confuse the target if it had a stat stage raised this turn.",
+      "shortDesc": "100% confuse target that had a stat rise this turn."
+    }
+  ]
+}

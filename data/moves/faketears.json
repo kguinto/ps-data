@@ -1,0 +1,35 @@
+{
+  "id": "faketears",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 313,
+      "accuracy": 100,
+      "basePower": 0,
+      "category": "Status",
+      "name": "Fake Tears",
+      "pp": 20,
+      "priority": 0,
+      "flags": {
+        "protect": 1,
+        "reflectable": 1,
+        "mirror": 1,
+        "allyanim": 1,
+        "metronome": 1
+      },
+      "boosts": {
+        "spd": -2
+      },
+      "target": "normal",
+      "type": "Dark",
+      "zMove": {
+        "boost": {
+          "spa": 1
+        }
+      },
+      "contestType": "Cute",
+      "desc": "Lowers the target's Special Defense by 2 stages.",
+      "shortDesc": "Lowers the target's Sp. Def by 2."
+    }
+  ]
+}

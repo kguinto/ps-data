@@ -1,0 +1,43 @@
+{
+  "id": "scrafty",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 560,
+      "name": "Scrafty",
+      "types": [
+        "Dark",
+        "Fighting"
+      ],
+      "baseStats": {
+        "hp": 65,
+        "atk": 90,
+        "def": 115,
+        "spa": 45,
+        "spd": 115,
+        "spe": 58
+      },
+      "abilities": {
+        "0": "Shed Skin",
+        "1": "Moxie",
+        "H": "Intimidate"
+      },
+      "heightm": 1.1,
+      "weightkg": 30,
+      "color": "Red",
+      "prevo": "Scraggy",
+      "evoLevel": 39,
+      "eggGroups": [
+        "Field",
+        "Dragon"
+      ],
+      "otherFormes": [
+        "Scrafty-Mega"
+      ],
+      "formeOrder": [
+        "Scrafty",
+        "Scrafty-Mega"
+      ]
+    }
+  ]
+}

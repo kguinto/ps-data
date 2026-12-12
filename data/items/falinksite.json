@@ -1,0 +1,19 @@
+{
+  "id": "falinksite",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Falinksite",
+      "spritenum": 570,
+      "megaStone": {
+        "Falinks": "Falinks-Mega"
+      },
+      "itemUser": [
+        "Falinks"
+      ],
+      "num": 2587,
+      "gen": 9,
+      "shortDesc": "If held by a Falinks, this item allows it to Mega Evolve in battle."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "round",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 496,
+      "accuracy": 100,
+      "basePower": 60,
+      "category": "Special",
+      "name": "Round",
+      "pp": 15,
+      "priority": 0,
+      "flags": {
+        "protect": 1,
+        "mirror": 1,
+        "sound": 1,
+        "bypasssub": 1,
+        "metronome": 1
+      },
+      "target": "normal",
+      "type": "Normal",
+      "contestType": "Beautiful",
+      "desc": "If there are other active Pokemon that chose this move for use this turn, those Pokemon take their turn immediately after the user, in Speed order, and this move's power is 120 for each other user.",
+      "shortDesc": "Power doubles if others used Round this turn."
+    }
+  ]
+}

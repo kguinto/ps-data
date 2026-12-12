@@ -1,0 +1,17 @@
+{
+  "id": "bigroot",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Big Root",
+      "spritenum": 29,
+      "fling": {
+        "basePower": 10
+      },
+      "onTryHealPriority": 1,
+      "num": 296,
+      "gen": 4,
+      "shortDesc": "Holder gains 1.3× HP from draining/Aqua Ring/Ingrain/Leech Seed/Strength Sap."
+    }
+  ]
+}

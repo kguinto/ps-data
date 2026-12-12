@@ -1,0 +1,42 @@
+{
+  "id": "scolipede",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 545,
+      "name": "Scolipede",
+      "types": [
+        "Bug",
+        "Poison"
+      ],
+      "baseStats": {
+        "hp": 60,
+        "atk": 100,
+        "def": 89,
+        "spa": 55,
+        "spd": 69,
+        "spe": 112
+      },
+      "abilities": {
+        "0": "Poison Point",
+        "1": "Swarm",
+        "H": "Speed Boost"
+      },
+      "heightm": 2.5,
+      "weightkg": 200.5,
+      "color": "Red",
+      "prevo": "Whirlipede",
+      "evoLevel": 30,
+      "eggGroups": [
+        "Bug"
+      ],
+      "otherFormes": [
+        "Scolipede-Mega"
+      ],
+      "formeOrder": [
+        "Scolipede",
+        "Scolipede-Mega"
+      ]
+    }
+  ]
+}

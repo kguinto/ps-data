@@ -1,0 +1,45 @@
+{
+  "id": "alakazam",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 65,
+      "name": "Alakazam",
+      "types": [
+        "Psychic"
+      ],
+      "genderRatio": {
+        "M": 0.75,
+        "F": 0.25
+      },
+      "baseStats": {
+        "hp": 55,
+        "atk": 50,
+        "def": 45,
+        "spa": 135,
+        "spd": 95,
+        "spe": 120
+      },
+      "abilities": {
+        "0": "Synchronize",
+        "1": "Inner Focus",
+        "H": "Magic Guard"
+      },
+      "heightm": 1.5,
+      "weightkg": 48,
+      "color": "Brown",
+      "prevo": "Kadabra",
+      "evoType": "trade",
+      "eggGroups": [
+        "Human-Like"
+      ],
+      "otherFormes": [
+        "Alakazam-Mega"
+      ],
+      "formeOrder": [
+        "Alakazam",
+        "Alakazam-Mega"
+      ]
+    }
+  ]
+}

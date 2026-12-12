@@ -1,0 +1,41 @@
+{
+  "id": "salamence",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 373,
+      "name": "Salamence",
+      "types": [
+        "Dragon",
+        "Flying"
+      ],
+      "baseStats": {
+        "hp": 95,
+        "atk": 135,
+        "def": 80,
+        "spa": 110,
+        "spd": 80,
+        "spe": 100
+      },
+      "abilities": {
+        "0": "Intimidate",
+        "H": "Moxie"
+      },
+      "heightm": 1.5,
+      "weightkg": 102.6,
+      "color": "Blue",
+      "prevo": "Shelgon",
+      "evoLevel": 50,
+      "eggGroups": [
+        "Dragon"
+      ],
+      "otherFormes": [
+        "Salamence-Mega"
+      ],
+      "formeOrder": [
+        "Salamence",
+        "Salamence-Mega"
+      ]
+    }
+  ]
+}

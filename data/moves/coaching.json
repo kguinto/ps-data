@@ -1,0 +1,28 @@
+{
+  "id": "coaching",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 811,
+      "accuracy": true,
+      "basePower": 0,
+      "category": "Status",
+      "name": "Coaching",
+      "pp": 10,
+      "priority": 0,
+      "flags": {
+        "bypasssub": 1,
+        "allyanim": 1,
+        "metronome": 1
+      },
+      "boosts": {
+        "atk": 1,
+        "def": 1
+      },
+      "target": "adjacentAlly",
+      "type": "Fighting",
+      "desc": "Raises the target's Attack and Defense by 1 stage. Fails if there is no ally adjacent to the user.",
+      "shortDesc": "Raises an ally's Attack and Defense by 1."
+    }
+  ]
+}

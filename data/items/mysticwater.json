@@ -1,0 +1,17 @@
+{
+  "id": "mysticwater",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Mystic Water",
+      "spritenum": 300,
+      "fling": {
+        "basePower": 30
+      },
+      "onBasePowerPriority": 15,
+      "num": 243,
+      "gen": 2,
+      "shortDesc": "Holder's Water-type attacks have 1.2× power."
+    }
+  ]
+}

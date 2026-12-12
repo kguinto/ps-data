@@ -1,0 +1,28 @@
+{
+  "id": "barbbarrage",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 839,
+      "accuracy": 100,
+      "basePower": 60,
+      "category": "Physical",
+      "name": "Barb Barrage",
+      "pp": 10,
+      "priority": 0,
+      "flags": {
+        "protect": 1,
+        "mirror": 1,
+        "metronome": 1
+      },
+      "secondary": {
+        "chance": 50,
+        "status": "psn"
+      },
+      "target": "normal",
+      "type": "Poison",
+      "desc": "Has a 50% chance to poison the target. Power doubles if the target is already poisoned.",
+      "shortDesc": "50% psn. 2× power if target already poisoned."
+    }
+  ]
+}

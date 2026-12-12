@@ -1,0 +1,47 @@
+{
+  "id": "regidrago",
+  "versions": [
+    {
+      "patches": ">=2026.12.2",
+      "moves": [
+        "ancientpower",
+        "bite",
+        "bodyslam",
+        "breakingswipe",
+        "crunch",
+        "dracometeor",
+        "dragoncheer",
+        "dragonclaw",
+        "dragondance",
+        "dragonenergy",
+        "dragonpulse",
+        "earthpower",
+        "earthquake",
+        "endure",
+        "explosion",
+        "facade",
+        "firefang",
+        "focusenergy",
+        "gigaimpact",
+        "hammerarm",
+        "hyperbeam",
+        "icefang",
+        "lightscreen",
+        "outrage",
+        "protect",
+        "reflect",
+        "rest",
+        "reversal",
+        "round",
+        "safeguard",
+        "scaleshot",
+        "selfdestruct",
+        "sleeptalk",
+        "snore",
+        "substitute",
+        "thrash",
+        "thunderfang"
+      ]
+    }
+  ]
+}

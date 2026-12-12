@@ -1,0 +1,51 @@
+{
+  "id": "floetteeternal",
+  "versions": [
+    {
+      "patches": "*",
+      "moves": [
+        "alluringvoice",
+        "batonpass",
+        "calmmind",
+        "charm",
+        "chillingwater",
+        "copycat",
+        "dazzlinggleam",
+        "drainingkiss",
+        "endeavor",
+        "endure",
+        "energyball",
+        "facade",
+        "gigadrain",
+        "grassknot",
+        "grassyterrain",
+        "helpinghand",
+        "hyperbeam",
+        "lightofruin",
+        "lightscreen",
+        "mistyterrain",
+        "moonblast",
+        "petalblizzard",
+        "petaldance",
+        "pollenpuff",
+        "protect",
+        "psychic",
+        "raindance",
+        "rest",
+        "safeguard",
+        "seedbomb",
+        "skillswap",
+        "sleeptalk",
+        "solarbeam",
+        "storedpower",
+        "substitute",
+        "sunnyday",
+        "synthesis",
+        "tearfullook",
+        "trailblaze",
+        "trick",
+        "wish"
+      ]
+    }
+  ]
+}

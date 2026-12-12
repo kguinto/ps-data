@@ -1,0 +1,27 @@
+{
+  "id": "hypervoice",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 304,
+      "accuracy": 100,
+      "basePower": 90,
+      "category": "Special",
+      "name": "Hyper Voice",
+      "pp": 10,
+      "priority": 0,
+      "flags": {
+        "protect": 1,
+        "mirror": 1,
+        "sound": 1,
+        "bypasssub": 1,
+        "metronome": 1
+      },
+      "target": "allAdjacentFoes",
+      "type": "Normal",
+      "contestType": "Cool",
+      "desc": "No additional effect.",
+      "shortDesc": "No additional effect. Hits adjacent foes."
+    }
+  ]
+}

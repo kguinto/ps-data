@@ -1,0 +1,19 @@
+{
+  "id": "gyaradosite",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Gyaradosite",
+      "spritenum": 589,
+      "megaStone": {
+        "Gyarados": "Gyarados-Mega"
+      },
+      "itemUser": [
+        "Gyarados"
+      ],
+      "num": 676,
+      "gen": 6,
+      "shortDesc": "If held by a Gyarados, this item allows it to Mega Evolve in battle."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "runerigus",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 867,
+      "name": "Runerigus",
+      "types": [
+        "Ground",
+        "Ghost"
+      ],
+      "baseStats": {
+        "hp": 58,
+        "atk": 95,
+        "def": 145,
+        "spa": 50,
+        "spd": 105,
+        "spe": 30
+      },
+      "abilities": {
+        "0": "Wandering Spirit"
+      },
+      "heightm": 1.6,
+      "weightkg": 66.6,
+      "color": "Gray",
+      "prevo": "Yamask-Galar",
+      "evoType": "other",
+      "evoCondition": "Have 49+ HP lost and walk under stone sculpture in Dusty Bowl",
+      "eggGroups": [
+        "Mineral",
+        "Amorphous"
+      ]
+    }
+  ]
+}

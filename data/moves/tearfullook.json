@@ -1,0 +1,34 @@
+{
+  "id": "tearfullook",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 715,
+      "accuracy": true,
+      "basePower": 0,
+      "category": "Status",
+      "name": "Tearful Look",
+      "pp": 20,
+      "priority": 0,
+      "flags": {
+        "reflectable": 1,
+        "mirror": 1,
+        "metronome": 1
+      },
+      "boosts": {
+        "atk": -1,
+        "spa": -1
+      },
+      "target": "normal",
+      "type": "Normal",
+      "zMove": {
+        "boost": {
+          "def": 1
+        }
+      },
+      "contestType": "Cute",
+      "desc": "Lowers the target's Attack and Special Attack by 1 stage.",
+      "shortDesc": "Lowers the target's Attack and Sp. Atk by 1."
+    }
+  ]
+}

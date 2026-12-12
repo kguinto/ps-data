@@ -1,0 +1,37 @@
+{
+  "id": "persianalola",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 53,
+      "name": "Persian-Alola",
+      "baseSpecies": "Persian",
+      "forme": "Alola",
+      "types": [
+        "Dark"
+      ],
+      "baseStats": {
+        "hp": 65,
+        "atk": 60,
+        "def": 60,
+        "spa": 75,
+        "spd": 65,
+        "spe": 115
+      },
+      "abilities": {
+        "0": "Fur Coat",
+        "1": "Technician",
+        "H": "Rattled"
+      },
+      "heightm": 1.1,
+      "weightkg": 33,
+      "color": "Blue",
+      "prevo": "Meowth-Alola",
+      "evoType": "levelFriendship",
+      "eggGroups": [
+        "Field"
+      ],
+      "formeName": "Alolan Form"
+    }
+  ]
+}

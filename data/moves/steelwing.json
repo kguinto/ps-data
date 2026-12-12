@@ -1,0 +1,63 @@
+{
+  "id": "steelwing",
+  "versions": [
+    {
+      "patches": "<2026.12.2",
+      "num": 211,
+      "accuracy": 90,
+      "basePower": 70,
+      "category": "Physical",
+      "name": "Steel Wing",
+      "pp": 20,
+      "priority": 0,
+      "flags": {
+        "contact": 1,
+        "protect": 1,
+        "mirror": 1,
+        "metronome": 1
+      },
+      "secondary": {
+        "chance": 10,
+        "self": {
+          "boosts": {
+            "def": 1
+          }
+        }
+      },
+      "target": "normal",
+      "type": "Steel",
+      "contestType": "Cool",
+      "desc": "Has a 10% chance to raise the user's Defense by 1 stage.",
+      "shortDesc": "10% chance to raise the user's Defense by 1."
+    },
+    {
+      "patches": ">=2026.12.2",
+      "num": 211,
+      "accuracy": 100,
+      "basePower": 70,
+      "category": "Physical",
+      "name": "Steel Wing",
+      "pp": 20,
+      "priority": 0,
+      "flags": {
+        "contact": 1,
+        "protect": 1,
+        "mirror": 1,
+        "metronome": 1
+      },
+      "secondary": {
+        "chance": 10,
+        "self": {
+          "boosts": {
+            "def": 1
+          }
+        }
+      },
+      "target": "normal",
+      "type": "Steel",
+      "contestType": "Cool",
+      "desc": "Has a 10% chance to raise the user's Defense by 1 stage.",
+      "shortDesc": "10% chance to raise the user's Defense by 1."
+    }
+  ]
+}

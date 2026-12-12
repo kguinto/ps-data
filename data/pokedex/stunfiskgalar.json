@@ -1,0 +1,35 @@
+{
+  "id": "stunfiskgalar",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 618,
+      "name": "Stunfisk-Galar",
+      "baseSpecies": "Stunfisk",
+      "forme": "Galar",
+      "types": [
+        "Ground",
+        "Steel"
+      ],
+      "baseStats": {
+        "hp": 109,
+        "atk": 81,
+        "def": 99,
+        "spa": 66,
+        "spd": 84,
+        "spe": 32
+      },
+      "abilities": {
+        "0": "Mimicry"
+      },
+      "heightm": 0.7,
+      "weightkg": 20.5,
+      "color": "Green",
+      "eggGroups": [
+        "Water 1",
+        "Amorphous"
+      ],
+      "formeName": "Galarian Form"
+    }
+  ]
+}

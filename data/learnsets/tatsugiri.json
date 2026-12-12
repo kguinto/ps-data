@@ -1,0 +1,42 @@
+{
+  "id": "tatsugiri",
+  "versions": [
+    {
+      "patches": ">=2026.12.2",
+      "moves": [
+        "batonpass",
+        "chillingwater",
+        "counter",
+        "dracometeor",
+        "dragoncheer",
+        "dragondance",
+        "dragonpulse",
+        "endure",
+        "facade",
+        "gigaimpact",
+        "helpinghand",
+        "hydropump",
+        "hyperbeam",
+        "icywind",
+        "lunge",
+        "memento",
+        "mirrorcoat",
+        "muddywater",
+        "nastyplot",
+        "outrage",
+        "protect",
+        "raindance",
+        "rapidspin",
+        "rest",
+        "sleeptalk",
+        "soak",
+        "substitute",
+        "surf",
+        "taunt",
+        "tripleaxel",
+        "waterpulse",
+        "whirlpool"
+      ]
+    }
+  ]
+}

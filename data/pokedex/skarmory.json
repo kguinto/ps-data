@@ -1,0 +1,40 @@
+{
+  "id": "skarmory",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 227,
+      "name": "Skarmory",
+      "types": [
+        "Steel",
+        "Flying"
+      ],
+      "baseStats": {
+        "hp": 65,
+        "atk": 80,
+        "def": 140,
+        "spa": 40,
+        "spd": 70,
+        "spe": 70
+      },
+      "abilities": {
+        "0": "Keen Eye",
+        "1": "Sturdy",
+        "H": "Weak Armor"
+      },
+      "heightm": 1.7,
+      "weightkg": 50.5,
+      "color": "Gray",
+      "eggGroups": [
+        "Flying"
+      ],
+      "otherFormes": [
+        "Skarmory-Mega"
+      ],
+      "formeOrder": [
+        "Skarmory",
+        "Skarmory-Mega"
+      ]
+    }
+  ]
+}

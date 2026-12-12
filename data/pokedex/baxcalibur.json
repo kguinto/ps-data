@@ -1,0 +1,42 @@
+{
+  "id": "baxcalibur",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 998,
+      "name": "Baxcalibur",
+      "types": [
+        "Dragon",
+        "Ice"
+      ],
+      "baseStats": {
+        "hp": 115,
+        "atk": 145,
+        "def": 92,
+        "spa": 75,
+        "spd": 86,
+        "spe": 87
+      },
+      "abilities": {
+        "0": "Thermal Exchange",
+        "H": "Ice Body"
+      },
+      "heightm": 2.1,
+      "weightkg": 210,
+      "color": "Blue",
+      "prevo": "Arctibax",
+      "evoLevel": 54,
+      "eggGroups": [
+        "Dragon",
+        "Mineral"
+      ],
+      "otherFormes": [
+        "Baxcalibur-Mega"
+      ],
+      "formeOrder": [
+        "Baxcalibur",
+        "Baxcalibur-Mega"
+      ]
+    }
+  ]
+}

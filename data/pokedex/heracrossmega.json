@@ -1,0 +1,35 @@
+{
+  "id": "heracrossmega",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 214,
+      "name": "Heracross-Mega",
+      "baseSpecies": "Heracross",
+      "forme": "Mega",
+      "types": [
+        "Bug",
+        "Fighting"
+      ],
+      "baseStats": {
+        "hp": 80,
+        "atk": 185,
+        "def": 115,
+        "spa": 40,
+        "spd": 105,
+        "spe": 75
+      },
+      "abilities": {
+        "0": "Skill Link"
+      },
+      "heightm": 1.7,
+      "weightkg": 62.5,
+      "color": "Blue",
+      "eggGroups": [
+        "Bug"
+      ],
+      "requiredItem": "Heracronite",
+      "formeName": "Mega Heracross"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "heracross",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 214,
+      "name": "Heracross",
+      "types": [
+        "Bug",
+        "Fighting"
+      ],
+      "baseStats": {
+        "hp": 80,
+        "atk": 125,
+        "def": 75,
+        "spa": 40,
+        "spd": 95,
+        "spe": 85
+      },
+      "abilities": {
+        "0": "Swarm",
+        "1": "Guts",
+        "H": "Moxie"
+      },
+      "heightm": 1.5,
+      "weightkg": 54,
+      "color": "Blue",
+      "eggGroups": [
+        "Bug"
+      ],
+      "otherFormes": [
+        "Heracross-Mega"
+      ],
+      "formeOrder": [
+        "Heracross",
+        "Heracross-Mega"
+      ]
+    }
+  ]
+}

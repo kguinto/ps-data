@@ -1,0 +1,32 @@
+{
+  "id": "clangingscales",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 691,
+      "accuracy": 100,
+      "basePower": 110,
+      "category": "Special",
+      "name": "Clanging Scales",
+      "pp": 5,
+      "priority": 0,
+      "flags": {
+        "protect": 1,
+        "mirror": 1,
+        "sound": 1,
+        "bypasssub": 1,
+        "metronome": 1
+      },
+      "selfBoost": {
+        "boosts": {
+          "def": -1
+        }
+      },
+      "target": "allAdjacentFoes",
+      "type": "Dragon",
+      "contestType": "Tough",
+      "desc": "Lowers the user's Defense by 1 stage.",
+      "shortDesc": "Lowers the user's Defense by 1."
+    }
+  ]
+}

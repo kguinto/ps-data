@@ -1,0 +1,45 @@
+{
+  "id": "maushold",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 925,
+      "name": "Maushold",
+      "baseForme": "Three",
+      "types": [
+        "Normal"
+      ],
+      "gender": "N",
+      "baseStats": {
+        "hp": 74,
+        "atk": 75,
+        "def": 70,
+        "spa": 65,
+        "spd": 75,
+        "spe": 111
+      },
+      "abilities": {
+        "0": "Friend Guard",
+        "1": "Cheek Pouch",
+        "H": "Technician"
+      },
+      "heightm": 0.3,
+      "weightkg": 2.3,
+      "color": "White",
+      "prevo": "Tandemaus",
+      "evoLevel": 25,
+      "otherFormes": [
+        "Maushold-Four"
+      ],
+      "formeOrder": [
+        "Maushold",
+        "Maushold-Four"
+      ],
+      "eggGroups": [
+        "Field",
+        "Fairy"
+      ],
+      "formeName": "Family of Three"
+    }
+  ]
+}

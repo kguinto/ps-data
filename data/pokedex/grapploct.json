@@ -1,0 +1,35 @@
+{
+  "id": "grapploct",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 853,
+      "name": "Grapploct",
+      "types": [
+        "Fighting"
+      ],
+      "baseStats": {
+        "hp": 80,
+        "atk": 118,
+        "def": 90,
+        "spa": 70,
+        "spd": 80,
+        "spe": 42
+      },
+      "abilities": {
+        "0": "Limber",
+        "H": "Technician"
+      },
+      "heightm": 1.6,
+      "weightkg": 39,
+      "color": "Blue",
+      "prevo": "Clobbopus",
+      "evoType": "levelMove",
+      "evoMove": "Taunt",
+      "eggGroups": [
+        "Water 1",
+        "Human-Like"
+      ]
+    }
+  ]
+}

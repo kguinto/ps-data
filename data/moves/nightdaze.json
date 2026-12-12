@@ -1,0 +1,31 @@
+{
+  "id": "nightdaze",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 539,
+      "accuracy": 95,
+      "basePower": 90,
+      "category": "Special",
+      "name": "Night Daze",
+      "pp": 10,
+      "priority": 0,
+      "flags": {
+        "protect": 1,
+        "mirror": 1,
+        "metronome": 1
+      },
+      "secondary": {
+        "chance": 40,
+        "boosts": {
+          "accuracy": -1
+        }
+      },
+      "target": "normal",
+      "type": "Dark",
+      "contestType": "Cool",
+      "desc": "Has a 40% chance to lower the target's accuracy by 1 stage.",
+      "shortDesc": "40% chance to lower the target's accuracy by 1."
+    }
+  ]
+}

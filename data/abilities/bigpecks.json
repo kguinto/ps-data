@@ -1,0 +1,15 @@
+{
+  "id": "bigpecks",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {
+        "breakable": 1
+      },
+      "name": "Big Pecks",
+      "rating": 0.5,
+      "num": 145,
+      "shortDesc": "Prevents other Pokemon from lowering this Pokemon's Defense stat stage."
+    }
+  ]
+}

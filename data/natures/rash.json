@@ -1,0 +1,11 @@
+{
+  "id": "rash",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Rash",
+      "plus": "spa",
+      "minus": "spd"
+    }
+  ]
+}

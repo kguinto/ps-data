@@ -1,0 +1,38 @@
+{
+  "id": "polteageistantique",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 855,
+      "name": "Polteageist-Antique",
+      "baseSpecies": "Polteageist",
+      "forme": "Antique",
+      "types": [
+        "Ghost"
+      ],
+      "gender": "N",
+      "baseStats": {
+        "hp": 60,
+        "atk": 65,
+        "def": 65,
+        "spa": 134,
+        "spd": 114,
+        "spe": 70
+      },
+      "abilities": {
+        "0": "Weak Armor",
+        "H": "Cursed Body"
+      },
+      "heightm": 0.2,
+      "weightkg": 0.4,
+      "color": "Purple",
+      "prevo": "Sinistea-Antique",
+      "evoType": "useItem",
+      "evoItem": "Chipped Pot",
+      "eggGroups": [
+        "Undiscovered"
+      ],
+      "formeName": "Antique Form"
+    }
+  ]
+}

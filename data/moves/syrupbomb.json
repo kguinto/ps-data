@@ -1,0 +1,34 @@
+{
+  "id": "syrupbomb",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 903,
+      "accuracy": 90,
+      "basePower": 60,
+      "category": "Special",
+      "name": "Syrup Bomb",
+      "pp": 10,
+      "priority": 0,
+      "flags": {
+        "protect": 1,
+        "mirror": 1,
+        "metronome": 1,
+        "bullet": 1
+      },
+      "condition": {
+        "noCopy": true,
+        "duration": 4,
+        "onResidualOrder": 14
+      },
+      "secondary": {
+        "chance": 100,
+        "volatileStatus": "syrupbomb"
+      },
+      "target": "normal",
+      "type": "Grass",
+      "desc": "If this move is successful, it causes the target's Speed to be lowered by 1 stage at the end of each turn for 3 turns.",
+      "shortDesc": "Target's Speed is lowered by 1 stage for 3 turns."
+    }
+  ]
+}

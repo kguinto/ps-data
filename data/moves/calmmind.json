@@ -1,0 +1,31 @@
+{
+  "id": "calmmind",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 347,
+      "accuracy": true,
+      "basePower": 0,
+      "category": "Status",
+      "name": "Calm Mind",
+      "pp": 20,
+      "priority": 0,
+      "flags": {
+        "snatch": 1,
+        "metronome": 1
+      },
+      "boosts": {
+        "spa": 1,
+        "spd": 1
+      },
+      "target": "self",
+      "type": "Psychic",
+      "zMove": {
+        "effect": "clearnegativeboost"
+      },
+      "contestType": "Clever",
+      "desc": "Raises the user's Special Attack and Special Defense by 1 stage.",
+      "shortDesc": "Raises the user's Sp. Atk and Sp. Def by 1."
+    }
+  ]
+}

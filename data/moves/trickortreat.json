@@ -1,0 +1,36 @@
+{
+  "id": "trickortreat",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 567,
+      "accuracy": 100,
+      "basePower": 0,
+      "category": "Status",
+      "name": "Trick-or-Treat",
+      "pp": 20,
+      "priority": 0,
+      "flags": {
+        "protect": 1,
+        "reflectable": 1,
+        "mirror": 1,
+        "allyanim": 1,
+        "metronome": 1
+      },
+      "target": "normal",
+      "type": "Ghost",
+      "zMove": {
+        "boost": {
+          "atk": 1,
+          "def": 1,
+          "spa": 1,
+          "spd": 1,
+          "spe": 1
+        }
+      },
+      "contestType": "Cute",
+      "desc": "Causes the Ghost type to be added to the target, effectively making it have two or three types. Fails if the target is already a Ghost type. If Forest's Curse adds a type to the target, it replaces the type added by this move and vice versa.",
+      "shortDesc": "Adds Ghost to the target's type(s)."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "registeel",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 379,
+      "name": "Registeel",
+      "types": [
+        "Steel"
+      ],
+      "gender": "N",
+      "baseStats": {
+        "hp": 80,
+        "atk": 75,
+        "def": 150,
+        "spa": 75,
+        "spd": 150,
+        "spe": 50
+      },
+      "abilities": {
+        "0": "Clear Body",
+        "H": "Light Metal"
+      },
+      "heightm": 1.9,
+      "weightkg": 205,
+      "color": "Gray",
+      "tags": [
+        "Sub-Legendary"
+      ],
+      "eggGroups": [
+        "Undiscovered"
+      ]
+    }
+  ]
+}

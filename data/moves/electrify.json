@@ -1,0 +1,36 @@
+{
+  "id": "electrify",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 582,
+      "accuracy": true,
+      "basePower": 0,
+      "category": "Status",
+      "name": "Electrify",
+      "pp": 20,
+      "priority": 0,
+      "flags": {
+        "protect": 1,
+        "mirror": 1,
+        "allyanim": 1,
+        "metronome": 1
+      },
+      "volatileStatus": "electrify",
+      "condition": {
+        "duration": 1,
+        "onModifyTypePriority": -2
+      },
+      "target": "normal",
+      "type": "Electric",
+      "zMove": {
+        "boost": {
+          "spa": 1
+        }
+      },
+      "contestType": "Clever",
+      "desc": "Causes the target's move to become Electric type this turn. Among effects that can change a move's type, this effect happens last. Fails if the target already moved this turn.",
+      "shortDesc": "Changes the target's move to Electric this turn."
+    }
+  ]
+}

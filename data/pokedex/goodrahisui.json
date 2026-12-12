@@ -1,0 +1,39 @@
+{
+  "id": "goodrahisui",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 706,
+      "name": "Goodra-Hisui",
+      "baseSpecies": "Goodra",
+      "forme": "Hisui",
+      "types": [
+        "Steel",
+        "Dragon"
+      ],
+      "baseStats": {
+        "hp": 80,
+        "atk": 100,
+        "def": 100,
+        "spa": 110,
+        "spd": 150,
+        "spe": 60
+      },
+      "abilities": {
+        "0": "Sap Sipper",
+        "1": "Shell Armor",
+        "H": "Gooey"
+      },
+      "heightm": 1.7,
+      "weightkg": 334.1,
+      "color": "Purple",
+      "prevo": "Sliggoo-Hisui",
+      "evoLevel": 50,
+      "evoCondition": "during rain",
+      "eggGroups": [
+        "Dragon"
+      ],
+      "formeName": "Hisuian Form"
+    }
+  ]
+}

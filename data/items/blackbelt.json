@@ -1,0 +1,17 @@
+{
+  "id": "blackbelt",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Black Belt",
+      "spritenum": 32,
+      "fling": {
+        "basePower": 30
+      },
+      "onBasePowerPriority": 15,
+      "num": 241,
+      "gen": 2,
+      "shortDesc": "Holder's Fighting-type attacks have 1.2× power."
+    }
+  ]
+}

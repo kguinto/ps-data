@@ -1,0 +1,14 @@
+{
+  "id": "magicguard",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {},
+      "name": "Magic Guard",
+      "rating": 4,
+      "num": 98,
+      "desc": "This Pokemon can only be damaged by direct attacks. Curse and Substitute on use, Belly Drum, Pain Split, Struggle recoil, and confusion damage are considered direct damage.",
+      "shortDesc": "This Pokemon can only be damaged by direct attacks."
+    }
+  ]
+}

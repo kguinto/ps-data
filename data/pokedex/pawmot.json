@@ -1,0 +1,36 @@
+{
+  "id": "pawmot",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 923,
+      "name": "Pawmot",
+      "types": [
+        "Electric",
+        "Fighting"
+      ],
+      "baseStats": {
+        "hp": 70,
+        "atk": 115,
+        "def": 70,
+        "spa": 70,
+        "spd": 60,
+        "spe": 105
+      },
+      "abilities": {
+        "0": "Volt Absorb",
+        "1": "Natural Cure",
+        "H": "Iron Fist"
+      },
+      "heightm": 0.9,
+      "weightkg": 41,
+      "color": "Yellow",
+      "prevo": "Pawmo",
+      "evoType": "other",
+      "evoCondition": "walk 1000 steps in Let's Go",
+      "eggGroups": [
+        "Field"
+      ]
+    }
+  ]
+}

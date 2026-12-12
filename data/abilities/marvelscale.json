@@ -1,0 +1,16 @@
+{
+  "id": "marvelscale",
+  "versions": [
+    {
+      "patches": "*",
+      "onModifyDefPriority": 6,
+      "flags": {
+        "breakable": 1
+      },
+      "name": "Marvel Scale",
+      "rating": 2.5,
+      "num": 63,
+      "shortDesc": "If this Pokemon has a non-volatile status condition, its Defense is multiplied by 1.5."
+    }
+  ]
+}

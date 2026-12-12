@@ -1,0 +1,13 @@
+{
+  "id": "earlybird",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {},
+      "name": "Early Bird",
+      "rating": 1.5,
+      "num": 48,
+      "shortDesc": "This Pokemon's sleep counter drops by 2 instead of 1."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "lucarionitez",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Lucarionite Z",
+      "spritenum": 502,
+      "megaStone": {
+        "Lucario": "Lucario-Mega-Z"
+      },
+      "itemUser": [
+        "Lucario"
+      ],
+      "num": 2641,
+      "gen": 9,
+      "shortDesc": "If held by a Lucario, this item allows it to Mega Evolve into Mega Lucario Z in battle."
+    }
+  ]
+}

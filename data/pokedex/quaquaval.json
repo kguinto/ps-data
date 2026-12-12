@@ -1,0 +1,39 @@
+{
+  "id": "quaquaval",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 914,
+      "name": "Quaquaval",
+      "types": [
+        "Water",
+        "Fighting"
+      ],
+      "genderRatio": {
+        "M": 0.875,
+        "F": 0.125
+      },
+      "baseStats": {
+        "hp": 85,
+        "atk": 120,
+        "def": 80,
+        "spa": 85,
+        "spd": 75,
+        "spe": 85
+      },
+      "abilities": {
+        "0": "Torrent",
+        "H": "Moxie"
+      },
+      "heightm": 1.8,
+      "weightkg": 61.9,
+      "color": "Blue",
+      "prevo": "Quaxwell",
+      "evoLevel": 36,
+      "eggGroups": [
+        "Flying",
+        "Water 1"
+      ]
+    }
+  ]
+}

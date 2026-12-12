@@ -1,0 +1,25 @@
+{
+  "id": "aquatail",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 401,
+      "accuracy": 90,
+      "basePower": 90,
+      "category": "Physical",
+      "name": "Aqua Tail",
+      "pp": 10,
+      "priority": 0,
+      "flags": {
+        "contact": 1,
+        "protect": 1,
+        "mirror": 1,
+        "metronome": 1
+      },
+      "target": "normal",
+      "type": "Water",
+      "contestType": "Beautiful",
+      "shortDesc": "No additional effect."
+    }
+  ]
+}

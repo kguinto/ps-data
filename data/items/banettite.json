@@ -1,0 +1,19 @@
+{
+  "id": "banettite",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Banettite",
+      "spritenum": 582,
+      "megaStone": {
+        "Banette": "Banette-Mega"
+      },
+      "itemUser": [
+        "Banette"
+      ],
+      "num": 668,
+      "gen": 6,
+      "shortDesc": "If held by a Banette, this item allows it to Mega Evolve in battle."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "sweetkiss",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 186,
+      "accuracy": 75,
+      "basePower": 0,
+      "category": "Status",
+      "name": "Sweet Kiss",
+      "pp": 10,
+      "priority": 0,
+      "flags": {
+        "protect": 1,
+        "reflectable": 1,
+        "mirror": 1,
+        "metronome": 1
+      },
+      "volatileStatus": "confusion",
+      "target": "normal",
+      "type": "Fairy",
+      "zMove": {
+        "boost": {
+          "spa": 1
+        }
+      },
+      "contestType": "Cute",
+      "shortDesc": "Causes the target to become confused."
+    }
+  ]
+}

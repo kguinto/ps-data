@@ -1,0 +1,19 @@
+{
+  "id": "metronome",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Metronome",
+      "spritenum": 289,
+      "fling": {
+        "basePower": 30
+      },
+      "condition": {
+        "onTryMovePriority": -2
+      },
+      "num": 277,
+      "gen": 4,
+      "shortDesc": "Damage of moves used on consecutive turns is increased. Max 2× after 5 turns."
+    }
+  ]
+}

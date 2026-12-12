@@ -1,0 +1,19 @@
+{
+  "id": "absolitez",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Absolite Z",
+      "spritenum": 499,
+      "megaStone": {
+        "Absol": "Absol-Mega-Z"
+      },
+      "itemUser": [
+        "Absol"
+      ],
+      "num": 2638,
+      "gen": 9,
+      "shortDesc": "If held by an Absol, this item allows it to Mega Evolve into Mega Absol Z in battle."
+    }
+  ]
+}

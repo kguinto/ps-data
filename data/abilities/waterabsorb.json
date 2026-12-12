@@ -1,0 +1,16 @@
+{
+  "id": "waterabsorb",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {
+        "breakable": 1
+      },
+      "name": "Water Absorb",
+      "rating": 3.5,
+      "num": 11,
+      "desc": "This Pokemon is immune to Water-type moves and restores 1/4 of its maximum HP, rounded down, when hit by a Water-type move.",
+      "shortDesc": "This Pokemon heals 1/4 of its max HP when hit by Water moves; Water immunity."
+    }
+  ]
+}

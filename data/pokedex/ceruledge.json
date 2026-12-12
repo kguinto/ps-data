@@ -1,0 +1,35 @@
+{
+  "id": "ceruledge",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 937,
+      "name": "Ceruledge",
+      "types": [
+        "Fire",
+        "Ghost"
+      ],
+      "baseStats": {
+        "hp": 75,
+        "atk": 125,
+        "def": 80,
+        "spa": 60,
+        "spd": 100,
+        "spe": 85
+      },
+      "abilities": {
+        "0": "Flash Fire",
+        "H": "Weak Armor"
+      },
+      "heightm": 1.6,
+      "weightkg": 62,
+      "color": "Purple",
+      "prevo": "Charcadet",
+      "evoType": "useItem",
+      "evoItem": "Malicious Armor",
+      "eggGroups": [
+        "Human-Like"
+      ]
+    }
+  ]
+}

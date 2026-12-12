@@ -1,0 +1,30 @@
+{
+  "id": "amnesia",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 133,
+      "accuracy": true,
+      "basePower": 0,
+      "category": "Status",
+      "name": "Amnesia",
+      "pp": 20,
+      "priority": 0,
+      "flags": {
+        "snatch": 1,
+        "metronome": 1
+      },
+      "boosts": {
+        "spd": 2
+      },
+      "target": "self",
+      "type": "Psychic",
+      "zMove": {
+        "effect": "clearnegativeboost"
+      },
+      "contestType": "Cute",
+      "desc": "Raises the user's Special Defense by 2 stages.",
+      "shortDesc": "Raises the user's Sp. Def by 2."
+    }
+  ]
+}

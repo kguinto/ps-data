@@ -1,0 +1,13 @@
+{
+  "id": "static",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {},
+      "name": "Static",
+      "rating": 2,
+      "num": 9,
+      "shortDesc": "30% chance a Pokemon making contact with this Pokemon will be paralyzed."
+    }
+  ]
+}

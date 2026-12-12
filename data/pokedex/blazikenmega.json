@@ -1,0 +1,39 @@
+{
+  "id": "blazikenmega",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 257,
+      "name": "Blaziken-Mega",
+      "baseSpecies": "Blaziken",
+      "forme": "Mega",
+      "types": [
+        "Fire",
+        "Fighting"
+      ],
+      "genderRatio": {
+        "M": 0.875,
+        "F": 0.125
+      },
+      "baseStats": {
+        "hp": 80,
+        "atk": 160,
+        "def": 80,
+        "spa": 130,
+        "spd": 80,
+        "spe": 100
+      },
+      "abilities": {
+        "0": "Speed Boost"
+      },
+      "heightm": 1.9,
+      "weightkg": 52,
+      "color": "Red",
+      "eggGroups": [
+        "Field"
+      ],
+      "requiredItem": "Blazikenite",
+      "formeName": "Mega Blaziken"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "manectric",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 310,
+      "name": "Manectric",
+      "types": [
+        "Electric"
+      ],
+      "baseStats": {
+        "hp": 70,
+        "atk": 75,
+        "def": 60,
+        "spa": 105,
+        "spd": 60,
+        "spe": 105
+      },
+      "abilities": {
+        "0": "Static",
+        "1": "Lightning Rod",
+        "H": "Minus"
+      },
+      "heightm": 1.5,
+      "weightkg": 40.2,
+      "color": "Yellow",
+      "prevo": "Electrike",
+      "evoLevel": 26,
+      "eggGroups": [
+        "Field"
+      ],
+      "otherFormes": [
+        "Manectric-Mega"
+      ],
+      "formeOrder": [
+        "Manectric",
+        "Manectric-Mega"
+      ]
+    }
+  ]
+}

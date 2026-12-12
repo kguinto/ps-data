@@ -1,0 +1,30 @@
+{
+  "id": "irondefense",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 334,
+      "accuracy": true,
+      "basePower": 0,
+      "category": "Status",
+      "name": "Iron Defense",
+      "pp": 15,
+      "priority": 0,
+      "flags": {
+        "snatch": 1,
+        "metronome": 1
+      },
+      "boosts": {
+        "def": 2
+      },
+      "target": "self",
+      "type": "Steel",
+      "zMove": {
+        "effect": "clearnegativeboost"
+      },
+      "contestType": "Tough",
+      "desc": "Raises the user's Defense by 2 stages.",
+      "shortDesc": "Raises the user's Defense by 2."
+    }
+  ]
+}

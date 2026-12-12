@@ -1,0 +1,31 @@
+{
+  "id": "mudslap",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 189,
+      "accuracy": 100,
+      "basePower": 20,
+      "category": "Special",
+      "name": "Mud-Slap",
+      "pp": 10,
+      "priority": 0,
+      "flags": {
+        "protect": 1,
+        "mirror": 1,
+        "metronome": 1
+      },
+      "secondary": {
+        "chance": 100,
+        "boosts": {
+          "accuracy": -1
+        }
+      },
+      "target": "normal",
+      "type": "Ground",
+      "contestType": "Cute",
+      "desc": "Has a 100% chance to lower the target's accuracy by 1 stage.",
+      "shortDesc": "100% chance to lower the target's accuracy by 1."
+    }
+  ]
+}

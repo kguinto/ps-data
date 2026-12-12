@@ -1,0 +1,19 @@
+{
+  "id": "barbaracite",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Barbaracite",
+      "spritenum": 564,
+      "megaStone": {
+        "Barbaracle": "Barbaracle-Mega"
+      },
+      "itemUser": [
+        "Barbaracle"
+      ],
+      "num": 2581,
+      "gen": 9,
+      "shortDesc": "If held by a Barbaracle, this item allows it to Mega Evolve in battle."
+    }
+  ]
+}

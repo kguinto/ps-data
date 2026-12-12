@@ -1,0 +1,13 @@
+{
+  "id": "grassysurge",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {},
+      "name": "Grassy Surge",
+      "rating": 4,
+      "num": 229,
+      "shortDesc": "On switch-in, this Pokemon summons Grassy Terrain."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "aerodactylite",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Aerodactylite",
+      "spritenum": 577,
+      "megaStone": {
+        "Aerodactyl": "Aerodactyl-Mega"
+      },
+      "itemUser": [
+        "Aerodactyl"
+      ],
+      "num": 672,
+      "gen": 6,
+      "shortDesc": "If held by an Aerodactyl, this item allows it to Mega Evolve in battle."
+    }
+  ]
+}

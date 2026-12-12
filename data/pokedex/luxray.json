@@ -1,0 +1,34 @@
+{
+  "id": "luxray",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 405,
+      "name": "Luxray",
+      "types": [
+        "Electric"
+      ],
+      "baseStats": {
+        "hp": 80,
+        "atk": 120,
+        "def": 79,
+        "spa": 95,
+        "spd": 79,
+        "spe": 70
+      },
+      "abilities": {
+        "0": "Rivalry",
+        "1": "Intimidate",
+        "H": "Guts"
+      },
+      "heightm": 1.4,
+      "weightkg": 42,
+      "color": "Blue",
+      "prevo": "Luxio",
+      "evoLevel": 30,
+      "eggGroups": [
+        "Field"
+      ]
+    }
+  ]
+}

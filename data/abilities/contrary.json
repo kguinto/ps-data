@@ -1,0 +1,15 @@
+{
+  "id": "contrary",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {
+        "breakable": 1
+      },
+      "name": "Contrary",
+      "rating": 4.5,
+      "num": 126,
+      "shortDesc": "If this Pokemon has a stat stage raised it is lowered instead, and vice versa."
+    }
+  ]
+}

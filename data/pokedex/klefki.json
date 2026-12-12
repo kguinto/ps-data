@@ -1,0 +1,32 @@
+{
+  "id": "klefki",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 707,
+      "name": "Klefki",
+      "types": [
+        "Steel",
+        "Fairy"
+      ],
+      "baseStats": {
+        "hp": 57,
+        "atk": 80,
+        "def": 91,
+        "spa": 80,
+        "spd": 87,
+        "spe": 75
+      },
+      "abilities": {
+        "0": "Prankster",
+        "H": "Magician"
+      },
+      "heightm": 0.2,
+      "weightkg": 3,
+      "color": "Gray",
+      "eggGroups": [
+        "Mineral"
+      ]
+    }
+  ]
+}

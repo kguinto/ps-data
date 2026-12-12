@@ -1,0 +1,38 @@
+{
+  "id": "jolteon",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 135,
+      "name": "Jolteon",
+      "types": [
+        "Electric"
+      ],
+      "genderRatio": {
+        "M": 0.875,
+        "F": 0.125
+      },
+      "baseStats": {
+        "hp": 65,
+        "atk": 65,
+        "def": 60,
+        "spa": 110,
+        "spd": 95,
+        "spe": 130
+      },
+      "abilities": {
+        "0": "Volt Absorb",
+        "H": "Quick Feet"
+      },
+      "heightm": 0.8,
+      "weightkg": 24.5,
+      "color": "Yellow",
+      "prevo": "Eevee",
+      "evoType": "useItem",
+      "evoItem": "Thunder Stone",
+      "eggGroups": [
+        "Field"
+      ]
+    }
+  ]
+}

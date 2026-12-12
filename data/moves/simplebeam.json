@@ -1,0 +1,32 @@
+{
+  "id": "simplebeam",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 493,
+      "accuracy": 100,
+      "basePower": 0,
+      "category": "Status",
+      "name": "Simple Beam",
+      "pp": 15,
+      "priority": 0,
+      "flags": {
+        "protect": 1,
+        "reflectable": 1,
+        "mirror": 1,
+        "allyanim": 1,
+        "metronome": 1
+      },
+      "target": "normal",
+      "type": "Normal",
+      "zMove": {
+        "boost": {
+          "spa": 1
+        }
+      },
+      "contestType": "Cute",
+      "desc": "Causes the target's Ability to become Simple. Fails if the target's Ability is As One, Battle Bond, Comatose, Disguise, Gulp Missile, Ice Face, Multitype, Power Construct, RKS System, Schooling, Shields Down, Simple, Stance Change, Tera Shift, Truant, Zen Mode, or Zero to Hero.",
+      "shortDesc": "The target's Ability becomes Simple."
+    }
+  ]
+}

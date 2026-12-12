@@ -1,0 +1,40 @@
+{
+  "id": "kangaskhan",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 115,
+      "name": "Kangaskhan",
+      "types": [
+        "Normal"
+      ],
+      "gender": "F",
+      "baseStats": {
+        "hp": 105,
+        "atk": 95,
+        "def": 80,
+        "spa": 40,
+        "spd": 80,
+        "spe": 90
+      },
+      "abilities": {
+        "0": "Early Bird",
+        "1": "Scrappy",
+        "H": "Inner Focus"
+      },
+      "heightm": 2.2,
+      "weightkg": 80,
+      "color": "Brown",
+      "eggGroups": [
+        "Monster"
+      ],
+      "otherFormes": [
+        "Kangaskhan-Mega"
+      ],
+      "formeOrder": [
+        "Kangaskhan",
+        "Kangaskhan-Mega"
+      ]
+    }
+  ]
+}

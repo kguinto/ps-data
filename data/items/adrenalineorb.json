@@ -1,0 +1,19 @@
+{
+  "id": "adrenalineorb",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Adrenaline Orb",
+      "spritenum": 660,
+      "fling": {
+        "basePower": 30
+      },
+      "boosts": {
+        "spe": 1
+      },
+      "num": 846,
+      "gen": 7,
+      "shortDesc": "Raises holder's Speed by 1 stage if it gets affected by Intimidate. Single use."
+    }
+  ]
+}

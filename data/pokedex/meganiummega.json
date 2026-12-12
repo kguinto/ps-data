@@ -1,0 +1,41 @@
+{
+  "id": "meganiummega",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 154,
+      "name": "Meganium-Mega",
+      "baseSpecies": "Meganium",
+      "forme": "Mega",
+      "types": [
+        "Grass",
+        "Fairy"
+      ],
+      "genderRatio": {
+        "M": 0.875,
+        "F": 0.125
+      },
+      "baseStats": {
+        "hp": 80,
+        "atk": 92,
+        "def": 115,
+        "spa": 143,
+        "spd": 115,
+        "spe": 80
+      },
+      "abilities": {
+        "0": "Mega Sol"
+      },
+      "heightm": 2.4,
+      "weightkg": 201,
+      "color": "Green",
+      "eggGroups": [
+        "Monster",
+        "Grass"
+      ],
+      "requiredItem": "Meganiumite",
+      "gen": 9,
+      "formeName": "Mega Meganium"
+    }
+  ]
+}

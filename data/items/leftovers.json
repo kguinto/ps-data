@@ -1,0 +1,18 @@
+{
+  "id": "leftovers",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Leftovers",
+      "spritenum": 242,
+      "fling": {
+        "basePower": 10
+      },
+      "onResidualOrder": 5,
+      "onResidualSubOrder": 4,
+      "num": 234,
+      "gen": 2,
+      "shortDesc": "At the end of every turn, holder restores 1/16 of its max HP."
+    }
+  ]
+}

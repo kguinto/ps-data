@@ -1,0 +1,32 @@
+{
+  "id": "guardswap",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 385,
+      "accuracy": true,
+      "basePower": 0,
+      "category": "Status",
+      "name": "Guard Swap",
+      "pp": 10,
+      "priority": 0,
+      "flags": {
+        "protect": 1,
+        "mirror": 1,
+        "bypasssub": 1,
+        "allyanim": 1,
+        "metronome": 1
+      },
+      "target": "normal",
+      "type": "Psychic",
+      "zMove": {
+        "boost": {
+          "spe": 1
+        }
+      },
+      "contestType": "Clever",
+      "desc": "The user swaps its Defense and Special Defense stat stage changes with the target.",
+      "shortDesc": "Swaps Defense and Sp. Def changes with target."
+    }
+  ]
+}

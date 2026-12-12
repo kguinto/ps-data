@@ -1,0 +1,33 @@
+{
+  "id": "cottonspore",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 178,
+      "accuracy": 100,
+      "basePower": 0,
+      "category": "Status",
+      "name": "Cotton Spore",
+      "pp": 20,
+      "priority": 0,
+      "flags": {
+        "protect": 1,
+        "reflectable": 1,
+        "mirror": 1,
+        "metronome": 1,
+        "powder": 1
+      },
+      "boosts": {
+        "spe": -2
+      },
+      "target": "allAdjacentFoes",
+      "type": "Grass",
+      "zMove": {
+        "effect": "clearnegativeboost"
+      },
+      "contestType": "Beautiful",
+      "desc": "Lowers the target's Speed by 2 stages.",
+      "shortDesc": "Lowers the target's Speed by 2."
+    }
+  ]
+}

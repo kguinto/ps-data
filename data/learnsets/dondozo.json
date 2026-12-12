@@ -1,0 +1,50 @@
+{
+  "id": "dondozo",
+  "versions": [
+    {
+      "patches": ">=2026.12.2",
+      "moves": [
+        "aquatail",
+        "avalanche",
+        "bodypress",
+        "bodyslam",
+        "bulldoze",
+        "chillingwater",
+        "crunch",
+        "curse",
+        "dive",
+        "doubleedge",
+        "earthquake",
+        "endure",
+        "facade",
+        "flail",
+        "gigaimpact",
+        "heavyslam",
+        "hydropump",
+        "hyperbeam",
+        "icefang",
+        "irontail",
+        "liquidation",
+        "nobleroar",
+        "orderup",
+        "outrage",
+        "protect",
+        "raindance",
+        "rest",
+        "rockslide",
+        "scaryface",
+        "sleeptalk",
+        "soak",
+        "stompingtantrum",
+        "substitute",
+        "surf",
+        "thrash",
+        "tickle",
+        "waterfall",
+        "waterpulse",
+        "wavecrash",
+        "zenheadbutt"
+      ]
+    }
+  ]
+}

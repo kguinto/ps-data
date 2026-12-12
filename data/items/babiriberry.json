@@ -1,0 +1,18 @@
+{
+  "id": "babiriberry",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Babiri Berry",
+      "spritenum": 17,
+      "isBerry": true,
+      "naturalGift": {
+        "basePower": 80,
+        "type": "Steel"
+      },
+      "num": 199,
+      "gen": 4,
+      "shortDesc": "Halves damage taken from a supereffective Steel-type attack. Single use."
+    }
+  ]
+}

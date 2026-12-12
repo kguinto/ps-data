@@ -1,0 +1,51 @@
+{
+  "id": "slash",
+  "versions": [
+    {
+      "patches": "<2026.9.9",
+      "num": 163,
+      "accuracy": 100,
+      "basePower": 70,
+      "category": "Physical",
+      "name": "Slash",
+      "pp": 20,
+      "priority": 0,
+      "flags": {
+        "contact": 1,
+        "protect": 1,
+        "mirror": 1,
+        "metronome": 1,
+        "slicing": 1
+      },
+      "critRatio": 2,
+      "target": "normal",
+      "type": "Normal",
+      "contestType": "Cool",
+      "desc": "Has a higher chance for a critical hit.",
+      "shortDesc": "High critical hit ratio."
+    },
+    {
+      "patches": ">=2026.9.9",
+      "num": 163,
+      "accuracy": 100,
+      "basePower": 80,
+      "category": "Physical",
+      "name": "Slash",
+      "pp": 20,
+      "priority": 0,
+      "flags": {
+        "contact": 1,
+        "protect": 1,
+        "mirror": 1,
+        "metronome": 1,
+        "slicing": 1
+      },
+      "critRatio": 2,
+      "target": "normal",
+      "type": "Normal",
+      "contestType": "Cool",
+      "desc": "Has a higher chance for a critical hit.",
+      "shortDesc": "High critical hit ratio."
+    }
+  ]
+}

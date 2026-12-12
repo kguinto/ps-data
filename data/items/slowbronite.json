@@ -1,0 +1,19 @@
+{
+  "id": "slowbronite",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Slowbronite",
+      "spritenum": 620,
+      "megaStone": {
+        "Slowbro": "Slowbro-Mega"
+      },
+      "itemUser": [
+        "Slowbro"
+      ],
+      "num": 760,
+      "gen": 6,
+      "shortDesc": "If held by a Slowbro (not Galarian Slowbro), this item allows it to Mega Evolve."
+    }
+  ]
+}

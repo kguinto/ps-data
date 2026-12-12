@@ -1,0 +1,44 @@
+{
+  "id": "indeedee",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 876,
+      "name": "Indeedee",
+      "baseForme": "M",
+      "types": [
+        "Psychic",
+        "Normal"
+      ],
+      "gender": "M",
+      "baseStats": {
+        "hp": 60,
+        "atk": 65,
+        "def": 55,
+        "spa": 105,
+        "spd": 95,
+        "spe": 95
+      },
+      "abilities": {
+        "0": "Inner Focus",
+        "1": "Synchronize",
+        "H": "Psychic Surge"
+      },
+      "heightm": 0.9,
+      "weightkg": 28,
+      "color": "Purple",
+      "eggGroups": [
+        "Fairy"
+      ],
+      "otherFormes": [
+        "Indeedee-F"
+      ],
+      "formeOrder": [
+        "Indeedee",
+        "Indeedee-F"
+      ],
+      "mother": "indeedeef",
+      "formeName": "Male"
+    }
+  ]
+}

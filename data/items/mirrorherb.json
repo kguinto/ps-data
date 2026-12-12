@@ -1,0 +1,18 @@
+{
+  "id": "mirrorherb",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Mirror Herb",
+      "spritenum": 748,
+      "fling": {
+        "basePower": 30
+      },
+      "onAnySwitchInPriority": -3,
+      "onResidualOrder": 29,
+      "num": 1883,
+      "gen": 9,
+      "shortDesc": "When an opposing Pokemon raises a stat stage, the holder copies it. Single use."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "drampamega",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 780,
+      "name": "Drampa-Mega",
+      "baseSpecies": "Drampa",
+      "forme": "Mega",
+      "types": [
+        "Normal",
+        "Dragon"
+      ],
+      "baseStats": {
+        "hp": 78,
+        "atk": 85,
+        "def": 110,
+        "spa": 160,
+        "spd": 116,
+        "spe": 36
+      },
+      "abilities": {
+        "0": "Berserk"
+      },
+      "heightm": 3,
+      "weightkg": 240.5,
+      "color": "White",
+      "eggGroups": [
+        "Monster",
+        "Dragon"
+      ],
+      "requiredItem": "Drampanite",
+      "gen": 9,
+      "formeName": "Mega Drampa"
+    }
+  ]
+}

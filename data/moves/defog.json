@@ -1,0 +1,32 @@
+{
+  "id": "defog",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 432,
+      "accuracy": true,
+      "basePower": 0,
+      "category": "Status",
+      "name": "Defog",
+      "pp": 15,
+      "priority": 0,
+      "flags": {
+        "protect": 1,
+        "reflectable": 1,
+        "mirror": 1,
+        "bypasssub": 1,
+        "metronome": 1
+      },
+      "target": "normal",
+      "type": "Flying",
+      "zMove": {
+        "boost": {
+          "accuracy": 1
+        }
+      },
+      "contestType": "Cool",
+      "desc": "Lowers the target's evasiveness by 1 stage. If this move is successful and whether or not the target's evasiveness was affected, the effects of Reflect, Light Screen, Aurora Veil, Safeguard, Mist, Spikes, Toxic Spikes, Stealth Rock, and Sticky Web end for the target's side, and the effects of Spikes, Toxic Spikes, Stealth Rock, and Sticky Web end for the user's side. Ignores a target's substitute, although a substitute will still block the lowering of evasiveness. If there is a terrain active and this move is successful, the terrain will be cleared.",
+      "shortDesc": "-1 evasion; ends user and target hazards/terrain."
+    }
+  ]
+}

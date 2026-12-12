@@ -1,0 +1,34 @@
+{
+  "id": "slurpuff",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 685,
+      "name": "Slurpuff",
+      "types": [
+        "Fairy"
+      ],
+      "baseStats": {
+        "hp": 82,
+        "atk": 80,
+        "def": 86,
+        "spa": 85,
+        "spd": 75,
+        "spe": 72
+      },
+      "abilities": {
+        "0": "Sweet Veil",
+        "H": "Unburden"
+      },
+      "heightm": 0.8,
+      "weightkg": 5,
+      "color": "White",
+      "prevo": "Swirlix",
+      "evoType": "trade",
+      "evoItem": "Whipped Dream",
+      "eggGroups": [
+        "Fairy"
+      ]
+    }
+  ]
+}

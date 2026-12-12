@@ -1,0 +1,37 @@
+{
+  "id": "golurkmega",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 623,
+      "name": "Golurk-Mega",
+      "baseSpecies": "Golurk",
+      "forme": "Mega",
+      "types": [
+        "Ground",
+        "Ghost"
+      ],
+      "gender": "N",
+      "baseStats": {
+        "hp": 89,
+        "atk": 159,
+        "def": 105,
+        "spa": 70,
+        "spd": 105,
+        "spe": 55
+      },
+      "abilities": {
+        "0": "Unseen Fist"
+      },
+      "heightm": 4,
+      "weightkg": 330,
+      "color": "Green",
+      "eggGroups": [
+        "Mineral"
+      ],
+      "requiredItem": "Golurkite",
+      "gen": 9,
+      "formeName": "Mega Golurk"
+    }
+  ]
+}

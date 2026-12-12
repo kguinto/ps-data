@@ -1,0 +1,13 @@
+{
+  "id": "curiousmedicine",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {},
+      "name": "Curious Medicine",
+      "rating": 0,
+      "num": 261,
+      "shortDesc": "On switch-in, this Pokemon's allies have their stat stages reset to 0."
+    }
+  ]
+}

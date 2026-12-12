@@ -1,0 +1,14 @@
+{
+  "id": "orichalcumpulse",
+  "versions": [
+    {
+      "patches": "*",
+      "onModifyAtkPriority": 5,
+      "flags": {},
+      "name": "Orichalcum Pulse",
+      "rating": 4.5,
+      "num": 288,
+      "shortDesc": "On switch-in, summons Sun. During Sun, Attack is 1.3333×."
+    }
+  ]
+}

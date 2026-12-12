@@ -1,0 +1,29 @@
+{
+  "id": "belch",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 562,
+      "accuracy": 90,
+      "basePower": 120,
+      "category": "Special",
+      "name": "Belch",
+      "pp": 10,
+      "priority": 0,
+      "flags": {
+        "protect": 1,
+        "failmefirst": 1,
+        "nosleeptalk": 1,
+        "noassist": 1,
+        "failcopycat": 1,
+        "failmimic": 1,
+        "failinstruct": 1
+      },
+      "target": "normal",
+      "type": "Poison",
+      "contestType": "Tough",
+      "desc": "Fails unless the user has eaten a Berry, either by eating one that was held, stealing and eating one off another Pokemon with Bug Bite or Pluck, or eating one that was thrown at it with Fling. Consuming a Berry with Natural Gift does not count for the purposes of eating one.",
+      "shortDesc": "Fails unless the user has eaten a Berry."
+    }
+  ]
+}

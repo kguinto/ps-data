@@ -1,0 +1,35 @@
+{
+  "id": "steelixmega",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 208,
+      "name": "Steelix-Mega",
+      "baseSpecies": "Steelix",
+      "forme": "Mega",
+      "types": [
+        "Steel",
+        "Ground"
+      ],
+      "baseStats": {
+        "hp": 75,
+        "atk": 125,
+        "def": 230,
+        "spa": 55,
+        "spd": 95,
+        "spe": 30
+      },
+      "abilities": {
+        "0": "Sand Force"
+      },
+      "heightm": 10.5,
+      "weightkg": 740,
+      "color": "Gray",
+      "eggGroups": [
+        "Mineral"
+      ],
+      "requiredItem": "Steelixite",
+      "formeName": "Mega Steelix"
+    }
+  ]
+}

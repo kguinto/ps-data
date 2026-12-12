@@ -1,0 +1,34 @@
+{
+  "id": "regieleki",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 894,
+      "name": "Regieleki",
+      "types": [
+        "Electric"
+      ],
+      "gender": "N",
+      "baseStats": {
+        "hp": 80,
+        "atk": 100,
+        "def": 50,
+        "spa": 100,
+        "spd": 50,
+        "spe": 200
+      },
+      "abilities": {
+        "0": "Transistor"
+      },
+      "heightm": 1.2,
+      "weightkg": 145,
+      "color": "Yellow",
+      "tags": [
+        "Sub-Legendary"
+      ],
+      "eggGroups": [
+        "Undiscovered"
+      ]
+    }
+  ]
+}

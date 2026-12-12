@@ -1,0 +1,35 @@
+{
+  "id": "tatsugiristretchy",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 978,
+      "name": "Tatsugiri-Stretchy",
+      "baseSpecies": "Tatsugiri",
+      "forme": "Stretchy",
+      "types": [
+        "Dragon",
+        "Water"
+      ],
+      "baseStats": {
+        "hp": 68,
+        "atk": 50,
+        "def": 60,
+        "spa": 120,
+        "spd": 95,
+        "spe": 82
+      },
+      "abilities": {
+        "0": "Commander",
+        "H": "Storm Drain"
+      },
+      "heightm": 0.3,
+      "weightkg": 8,
+      "color": "Yellow",
+      "eggGroups": [
+        "Water 2"
+      ],
+      "formeName": "Stretchy Form"
+    }
+  ]
+}

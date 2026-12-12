@@ -1,0 +1,13 @@
+{
+  "id": "watercompaction",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {},
+      "name": "Water Compaction",
+      "rating": 1.5,
+      "num": 195,
+      "shortDesc": "This Pokemon's Defense is raised 2 stages after it is damaged by a Water-type move."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "sableyemega",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 302,
+      "name": "Sableye-Mega",
+      "baseSpecies": "Sableye",
+      "forme": "Mega",
+      "types": [
+        "Dark",
+        "Ghost"
+      ],
+      "baseStats": {
+        "hp": 50,
+        "atk": 85,
+        "def": 125,
+        "spa": 85,
+        "spd": 115,
+        "spe": 20
+      },
+      "abilities": {
+        "0": "Magic Bounce"
+      },
+      "heightm": 0.5,
+      "weightkg": 161,
+      "color": "Purple",
+      "eggGroups": [
+        "Human-Like"
+      ],
+      "requiredItem": "Sablenite",
+      "formeName": "Mega Sableye"
+    }
+  ]
+}

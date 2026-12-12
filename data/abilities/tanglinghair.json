@@ -1,0 +1,13 @@
+{
+  "id": "tanglinghair",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {},
+      "name": "Tangling Hair",
+      "rating": 2,
+      "num": 221,
+      "shortDesc": "Pokemon making contact with this Pokemon have their Speed lowered by 1 stage."
+    }
+  ]
+}

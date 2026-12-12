@@ -1,0 +1,32 @@
+{
+  "id": "trick",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 271,
+      "accuracy": 100,
+      "basePower": 0,
+      "category": "Status",
+      "name": "Trick",
+      "pp": 10,
+      "priority": 0,
+      "flags": {
+        "protect": 1,
+        "mirror": 1,
+        "allyanim": 1,
+        "noassist": 1,
+        "failcopycat": 1
+      },
+      "target": "normal",
+      "type": "Psychic",
+      "zMove": {
+        "boost": {
+          "spe": 2
+        }
+      },
+      "contestType": "Clever",
+      "desc": "The user swaps its held item with the target's held item. Fails if both the user and the target have no held item, or if the user is trying to give or take a Mega Stone to or from the species that can Mega Evolve with it. The target is immune to this move if it has the Sticky Hold Ability.",
+      "shortDesc": "User switches its held item with the target's."
+    }
+  ]
+}

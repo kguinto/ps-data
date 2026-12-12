@@ -1,0 +1,19 @@
+{
+  "id": "gengarite",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Gengarite",
+      "spritenum": 588,
+      "megaStone": {
+        "Gengar": "Gengar-Mega"
+      },
+      "itemUser": [
+        "Gengar"
+      ],
+      "num": 656,
+      "gen": 6,
+      "shortDesc": "If held by a Gengar, this item allows it to Mega Evolve in battle."
+    }
+  ]
+}

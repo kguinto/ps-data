@@ -1,0 +1,29 @@
+{
+  "id": "inferno",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 517,
+      "accuracy": 50,
+      "basePower": 100,
+      "category": "Special",
+      "name": "Inferno",
+      "pp": 5,
+      "priority": 0,
+      "flags": {
+        "protect": 1,
+        "mirror": 1,
+        "metronome": 1
+      },
+      "secondary": {
+        "chance": 100,
+        "status": "brn"
+      },
+      "target": "normal",
+      "type": "Fire",
+      "contestType": "Beautiful",
+      "desc": "Has a 100% chance to burn the target.",
+      "shortDesc": "100% chance to burn the target."
+    }
+  ]
+}

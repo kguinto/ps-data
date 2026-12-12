@@ -1,0 +1,16 @@
+{
+  "id": "hydration",
+  "versions": [
+    {
+      "patches": "*",
+      "onResidualOrder": 5,
+      "onResidualSubOrder": 3,
+      "flags": {},
+      "name": "Hydration",
+      "rating": 1.5,
+      "num": 93,
+      "desc": "This Pokemon has its non-volatile status condition cured at the end of each turn if Rain is active. This effect is prevented if this Pokemon is holding a Utility Umbrella.",
+      "shortDesc": "This Pokemon has its status cured at the end of each turn if Rain is active."
+    }
+  ]
+}

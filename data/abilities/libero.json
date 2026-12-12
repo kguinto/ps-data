@@ -1,0 +1,14 @@
+{
+  "id": "libero",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {},
+      "name": "Libero",
+      "rating": 4,
+      "num": 236,
+      "desc": "This Pokemon's type changes to match the type of the move it is about to use. This effect comes after all effects that change a move's type. This effect can only happen once per switch-in, and only if this Pokemon is not Terastallized.",
+      "shortDesc": "This Pokemon's type changes to the type of the move it is using. Once per switch-in."
+    }
+  ]
+}

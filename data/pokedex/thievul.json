@@ -1,0 +1,34 @@
+{
+  "id": "thievul",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 828,
+      "name": "Thievul",
+      "types": [
+        "Dark"
+      ],
+      "baseStats": {
+        "hp": 70,
+        "atk": 58,
+        "def": 58,
+        "spa": 87,
+        "spd": 92,
+        "spe": 90
+      },
+      "abilities": {
+        "0": "Run Away",
+        "1": "Unburden",
+        "H": "Stakeout"
+      },
+      "heightm": 1.2,
+      "weightkg": 19.9,
+      "color": "Brown",
+      "prevo": "Nickit",
+      "evoLevel": 18,
+      "eggGroups": [
+        "Field"
+      ]
+    }
+  ]
+}

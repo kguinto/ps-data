@@ -1,0 +1,11 @@
+{
+  "id": "adamant",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Adamant",
+      "plus": "atk",
+      "minus": "spa"
+    }
+  ]
+}

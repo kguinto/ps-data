@@ -1,0 +1,35 @@
+{
+  "id": "arbok",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 24,
+      "name": "Arbok",
+      "types": [
+        "Poison"
+      ],
+      "baseStats": {
+        "hp": 60,
+        "atk": 95,
+        "def": 69,
+        "spa": 65,
+        "spd": 79,
+        "spe": 80
+      },
+      "abilities": {
+        "0": "Intimidate",
+        "1": "Shed Skin",
+        "H": "Unnerve"
+      },
+      "heightm": 3.5,
+      "weightkg": 65,
+      "color": "Purple",
+      "prevo": "Ekans",
+      "evoLevel": 22,
+      "eggGroups": [
+        "Field",
+        "Dragon"
+      ]
+    }
+  ]
+}

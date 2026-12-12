@@ -1,0 +1,44 @@
+{
+  "id": "malamar",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 687,
+      "name": "Malamar",
+      "types": [
+        "Dark",
+        "Psychic"
+      ],
+      "baseStats": {
+        "hp": 86,
+        "atk": 92,
+        "def": 88,
+        "spa": 68,
+        "spd": 75,
+        "spe": 73
+      },
+      "abilities": {
+        "0": "Contrary",
+        "1": "Suction Cups",
+        "H": "Infiltrator"
+      },
+      "heightm": 1.5,
+      "weightkg": 47,
+      "color": "Blue",
+      "prevo": "Inkay",
+      "evoLevel": 30,
+      "evoCondition": "with the console turned upside-down",
+      "eggGroups": [
+        "Water 1",
+        "Water 2"
+      ],
+      "otherFormes": [
+        "Malamar-Mega"
+      ],
+      "formeOrder": [
+        "Malamar",
+        "Malamar-Mega"
+      ]
+    }
+  ]
+}

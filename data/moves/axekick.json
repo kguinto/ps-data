@@ -1,0 +1,30 @@
+{
+  "id": "axekick",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 853,
+      "accuracy": 90,
+      "basePower": 120,
+      "category": "Physical",
+      "name": "Axe Kick",
+      "pp": 10,
+      "priority": 0,
+      "flags": {
+        "contact": 1,
+        "protect": 1,
+        "mirror": 1,
+        "metronome": 1
+      },
+      "hasCrashDamage": true,
+      "secondary": {
+        "chance": 30,
+        "volatileStatus": "confusion"
+      },
+      "target": "normal",
+      "type": "Fighting",
+      "desc": "Has a 30% chance to confuse the target. If this attack is not successful, the user loses half of its maximum HP, rounded down, as crash damage. Pokemon with the Magic Guard Ability are unaffected by crash damage.",
+      "shortDesc": "30% confusion. User loses 50% max HP if miss."
+    }
+  ]
+}

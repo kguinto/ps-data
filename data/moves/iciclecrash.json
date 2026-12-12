@@ -1,0 +1,29 @@
+{
+  "id": "iciclecrash",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 556,
+      "accuracy": 90,
+      "basePower": 85,
+      "category": "Physical",
+      "name": "Icicle Crash",
+      "pp": 10,
+      "priority": 0,
+      "flags": {
+        "protect": 1,
+        "mirror": 1,
+        "metronome": 1
+      },
+      "secondary": {
+        "chance": 30,
+        "volatileStatus": "flinch"
+      },
+      "target": "normal",
+      "type": "Ice",
+      "contestType": "Beautiful",
+      "desc": "Has a 30% chance to make the target flinch.",
+      "shortDesc": "30% chance to make the target flinch."
+    }
+  ]
+}

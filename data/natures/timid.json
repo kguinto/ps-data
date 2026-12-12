@@ -1,0 +1,11 @@
+{
+  "id": "timid",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Timid",
+      "plus": "spe",
+      "minus": "atk"
+    }
+  ]
+}

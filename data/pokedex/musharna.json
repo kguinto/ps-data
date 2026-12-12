@@ -1,0 +1,35 @@
+{
+  "id": "musharna",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 518,
+      "name": "Musharna",
+      "types": [
+        "Psychic"
+      ],
+      "baseStats": {
+        "hp": 116,
+        "atk": 55,
+        "def": 85,
+        "spa": 107,
+        "spd": 95,
+        "spe": 29
+      },
+      "abilities": {
+        "0": "Forewarn",
+        "1": "Synchronize",
+        "H": "Telepathy"
+      },
+      "heightm": 1.1,
+      "weightkg": 60.5,
+      "color": "Pink",
+      "prevo": "Munna",
+      "evoType": "useItem",
+      "evoItem": "Moon Stone",
+      "eggGroups": [
+        "Field"
+      ]
+    }
+  ]
+}

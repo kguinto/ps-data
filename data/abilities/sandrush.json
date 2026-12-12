@@ -1,0 +1,14 @@
+{
+  "id": "sandrush",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {},
+      "name": "Sand Rush",
+      "rating": 3,
+      "num": 146,
+      "desc": "If Sandstorm is active, this Pokemon's Speed is doubled. This Pokemon takes no damage from Sandstorm.",
+      "shortDesc": "If Sandstorm is active, this Pokemon's Speed is doubled; immunity to Sandstorm."
+    }
+  ]
+}

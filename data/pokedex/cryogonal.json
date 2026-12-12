@@ -1,0 +1,31 @@
+{
+  "id": "cryogonal",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 615,
+      "name": "Cryogonal",
+      "types": [
+        "Ice"
+      ],
+      "gender": "N",
+      "baseStats": {
+        "hp": 80,
+        "atk": 50,
+        "def": 50,
+        "spa": 95,
+        "spd": 135,
+        "spe": 105
+      },
+      "abilities": {
+        "0": "Levitate"
+      },
+      "heightm": 1.1,
+      "weightkg": 148,
+      "color": "Blue",
+      "eggGroups": [
+        "Mineral"
+      ]
+    }
+  ]
+}

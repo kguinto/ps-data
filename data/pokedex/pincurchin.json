@@ -1,0 +1,32 @@
+{
+  "id": "pincurchin",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 871,
+      "name": "Pincurchin",
+      "types": [
+        "Electric"
+      ],
+      "baseStats": {
+        "hp": 48,
+        "atk": 101,
+        "def": 95,
+        "spa": 91,
+        "spd": 85,
+        "spe": 15
+      },
+      "abilities": {
+        "0": "Lightning Rod",
+        "H": "Electric Surge"
+      },
+      "heightm": 0.3,
+      "weightkg": 1,
+      "color": "Purple",
+      "eggGroups": [
+        "Water 1",
+        "Amorphous"
+      ]
+    }
+  ]
+}

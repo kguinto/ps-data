@@ -1,0 +1,28 @@
+{
+  "id": "swallow",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 256,
+      "accuracy": true,
+      "basePower": 0,
+      "category": "Status",
+      "name": "Swallow",
+      "pp": 10,
+      "priority": 0,
+      "flags": {
+        "snatch": 1,
+        "heal": 1,
+        "metronome": 1
+      },
+      "target": "self",
+      "type": "Normal",
+      "zMove": {
+        "effect": "clearnegativeboost"
+      },
+      "contestType": "Tough",
+      "desc": "The user restores its HP based on its Stockpile count. Restores 1/4 of its maximum HP if it's 1, 1/2 of its maximum HP if it's 2, both rounded half down, and all of its HP if it's 3. Fails if the user's Stockpile count is 0. The user's Defense and Special Defense decrease by as many stages as Stockpile had increased them, and the user's Stockpile count resets to 0.",
+      "shortDesc": "Heals the user based on uses of Stockpile."
+    }
+  ]
+}

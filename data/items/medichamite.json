@@ -1,0 +1,19 @@
+{
+  "id": "medichamite",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Medichamite",
+      "spritenum": 599,
+      "megaStone": {
+        "Medicham": "Medicham-Mega"
+      },
+      "itemUser": [
+        "Medicham"
+      ],
+      "num": 665,
+      "gen": 6,
+      "shortDesc": "If held by a Medicham, this item allows it to Mega Evolve in battle."
+    }
+  ]
+}

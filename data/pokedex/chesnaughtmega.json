@@ -1,0 +1,40 @@
+{
+  "id": "chesnaughtmega",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 652,
+      "name": "Chesnaught-Mega",
+      "baseSpecies": "Chesnaught",
+      "forme": "Mega",
+      "types": [
+        "Grass",
+        "Fighting"
+      ],
+      "genderRatio": {
+        "M": 0.875,
+        "F": 0.125
+      },
+      "baseStats": {
+        "hp": 88,
+        "atk": 137,
+        "def": 172,
+        "spa": 74,
+        "spd": 115,
+        "spe": 44
+      },
+      "abilities": {
+        "0": "Bulletproof"
+      },
+      "heightm": 1.6,
+      "weightkg": 90,
+      "color": "Green",
+      "eggGroups": [
+        "Field"
+      ],
+      "requiredItem": "Chesnaughtite",
+      "gen": 9,
+      "formeName": "Mega Chesnaught"
+    }
+  ]
+}

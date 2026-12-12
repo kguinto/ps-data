@@ -1,0 +1,32 @@
+{
+  "id": "glare",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 137,
+      "accuracy": 100,
+      "basePower": 0,
+      "category": "Status",
+      "name": "Glare",
+      "pp": 20,
+      "priority": 0,
+      "flags": {
+        "protect": 1,
+        "reflectable": 1,
+        "mirror": 1,
+        "metronome": 1
+      },
+      "status": "par",
+      "target": "normal",
+      "type": "Normal",
+      "zMove": {
+        "boost": {
+          "spd": 1
+        }
+      },
+      "contestType": "Tough",
+      "desc": "Paralyzes the target.",
+      "shortDesc": "Paralyzes the target."
+    }
+  ]
+}

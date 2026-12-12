@@ -1,0 +1,35 @@
+{
+  "id": "gholdengo",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 1000,
+      "name": "Gholdengo",
+      "types": [
+        "Steel",
+        "Ghost"
+      ],
+      "gender": "N",
+      "baseStats": {
+        "hp": 87,
+        "atk": 60,
+        "def": 95,
+        "spa": 133,
+        "spd": 91,
+        "spe": 84
+      },
+      "abilities": {
+        "0": "Good as Gold"
+      },
+      "heightm": 1.2,
+      "weightkg": 30,
+      "color": "Yellow",
+      "prevo": "Gimmighoul",
+      "evoType": "other",
+      "evoCondition": "Level up with 999 Coins in the bag",
+      "eggGroups": [
+        "Undiscovered"
+      ]
+    }
+  ]
+}

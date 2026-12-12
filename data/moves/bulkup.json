@@ -1,0 +1,33 @@
+{
+  "id": "bulkup",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 339,
+      "accuracy": true,
+      "basePower": 0,
+      "category": "Status",
+      "name": "Bulk Up",
+      "pp": 20,
+      "priority": 0,
+      "flags": {
+        "snatch": 1,
+        "metronome": 1
+      },
+      "boosts": {
+        "atk": 1,
+        "def": 1
+      },
+      "target": "self",
+      "type": "Fighting",
+      "zMove": {
+        "boost": {
+          "atk": 1
+        }
+      },
+      "contestType": "Cool",
+      "desc": "Raises the user's Attack and Defense by 1 stage.",
+      "shortDesc": "Raises the user's Attack and Defense by 1."
+    }
+  ]
+}

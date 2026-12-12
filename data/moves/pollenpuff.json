@@ -1,0 +1,27 @@
+{
+  "id": "pollenpuff",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 676,
+      "accuracy": 100,
+      "basePower": 90,
+      "category": "Special",
+      "name": "Pollen Puff",
+      "pp": 15,
+      "priority": 0,
+      "flags": {
+        "protect": 1,
+        "mirror": 1,
+        "allyanim": 1,
+        "metronome": 1,
+        "bullet": 1
+      },
+      "target": "normal",
+      "type": "Bug",
+      "contestType": "Cute",
+      "desc": "If the target is an ally, this move restores 1/2 of its maximum HP, rounded down, instead of dealing damage.",
+      "shortDesc": "If the target is an ally, heals 50% of its max HP."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "pangoro",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 675,
+      "name": "Pangoro",
+      "types": [
+        "Fighting",
+        "Dark"
+      ],
+      "baseStats": {
+        "hp": 95,
+        "atk": 124,
+        "def": 78,
+        "spa": 69,
+        "spd": 71,
+        "spe": 58
+      },
+      "abilities": {
+        "0": "Iron Fist",
+        "1": "Mold Breaker",
+        "H": "Scrappy"
+      },
+      "heightm": 2.1,
+      "weightkg": 136,
+      "color": "White",
+      "prevo": "Pancham",
+      "evoLevel": 32,
+      "evoCondition": "with a Dark-type in the party",
+      "eggGroups": [
+        "Field",
+        "Human-Like"
+      ]
+    }
+  ]
+}

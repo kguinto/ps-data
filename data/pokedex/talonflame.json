@@ -1,0 +1,34 @@
+{
+  "id": "talonflame",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 663,
+      "name": "Talonflame",
+      "types": [
+        "Fire",
+        "Flying"
+      ],
+      "baseStats": {
+        "hp": 78,
+        "atk": 81,
+        "def": 71,
+        "spa": 74,
+        "spd": 69,
+        "spe": 126
+      },
+      "abilities": {
+        "0": "Flame Body",
+        "H": "Gale Wings"
+      },
+      "heightm": 1.2,
+      "weightkg": 24.5,
+      "color": "Red",
+      "prevo": "Fletchinder",
+      "evoLevel": 35,
+      "eggGroups": [
+        "Flying"
+      ]
+    }
+  ]
+}

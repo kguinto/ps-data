@@ -1,0 +1,59 @@
+{
+  "id": "milkdrink",
+  "versions": [
+    {
+      "patches": "<2026.9.9",
+      "num": 208,
+      "accuracy": true,
+      "basePower": 0,
+      "category": "Status",
+      "name": "Milk Drink",
+      "pp": 5,
+      "priority": 0,
+      "flags": {
+        "snatch": 1,
+        "heal": 1,
+        "metronome": 1
+      },
+      "heal": [
+        1,
+        2
+      ],
+      "target": "self",
+      "type": "Normal",
+      "zMove": {
+        "effect": "clearnegativeboost"
+      },
+      "contestType": "Cute",
+      "desc": "The user restores 1/2 of its maximum HP, rounded half up.",
+      "shortDesc": "Heals the user by 50% of its max HP."
+    },
+    {
+      "patches": ">=2026.9.9",
+      "num": 208,
+      "accuracy": true,
+      "basePower": 0,
+      "category": "Status",
+      "name": "Milk Drink",
+      "pp": 5,
+      "priority": 0,
+      "flags": {
+        "snatch": 1,
+        "heal": 1,
+        "metronome": 1
+      },
+      "heal": [
+        1,
+        2
+      ],
+      "target": "adjacentAllyOrSelf",
+      "type": "Normal",
+      "zMove": {
+        "effect": "clearnegativeboost"
+      },
+      "contestType": "Cute",
+      "desc": "The user restores 1/2 of its maximum HP, rounded half up.",
+      "shortDesc": "Heals the user by 50% of its max HP."
+    }
+  ]
+}

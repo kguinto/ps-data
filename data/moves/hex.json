@@ -1,0 +1,28 @@
+{
+  "id": "hex",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 506,
+      "accuracy": 100,
+      "basePower": 65,
+      "category": "Special",
+      "name": "Hex",
+      "pp": 10,
+      "priority": 0,
+      "flags": {
+        "protect": 1,
+        "mirror": 1,
+        "metronome": 1
+      },
+      "target": "normal",
+      "type": "Ghost",
+      "zMove": {
+        "basePower": 160
+      },
+      "contestType": "Clever",
+      "desc": "Power doubles if the target has a non-volatile status condition.",
+      "shortDesc": "Power doubles if the target has a status ailment."
+    }
+  ]
+}

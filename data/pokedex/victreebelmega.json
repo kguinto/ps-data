@@ -1,0 +1,36 @@
+{
+  "id": "victreebelmega",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 71,
+      "name": "Victreebel-Mega",
+      "baseSpecies": "Victreebel",
+      "forme": "Mega",
+      "types": [
+        "Grass",
+        "Poison"
+      ],
+      "baseStats": {
+        "hp": 80,
+        "atk": 125,
+        "def": 85,
+        "spa": 135,
+        "spd": 95,
+        "spe": 70
+      },
+      "abilities": {
+        "0": "Innards Out"
+      },
+      "heightm": 4.5,
+      "weightkg": 125.5,
+      "color": "Green",
+      "eggGroups": [
+        "Grass"
+      ],
+      "requiredItem": "Victreebelite",
+      "gen": 9,
+      "formeName": "Mega Victreebel"
+    }
+  ]
+}

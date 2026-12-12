@@ -1,0 +1,33 @@
+{
+  "id": "poisonpowder",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 77,
+      "accuracy": 75,
+      "basePower": 0,
+      "category": "Status",
+      "name": "Poison Powder",
+      "pp": 20,
+      "priority": 0,
+      "flags": {
+        "protect": 1,
+        "reflectable": 1,
+        "mirror": 1,
+        "metronome": 1,
+        "powder": 1
+      },
+      "status": "psn",
+      "target": "normal",
+      "type": "Poison",
+      "zMove": {
+        "boost": {
+          "def": 1
+        }
+      },
+      "contestType": "Clever",
+      "desc": "Poisons the target.",
+      "shortDesc": "Poisons the target."
+    }
+  ]
+}

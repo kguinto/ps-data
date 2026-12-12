@@ -1,0 +1,21 @@
+{
+  "id": "leek",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Leek",
+      "fling": {
+        "basePower": 60
+      },
+      "spritenum": 475,
+      "itemUser": [
+        "Farfetch’d",
+        "Farfetch’d-Galar",
+        "Sirfetch’d"
+      ],
+      "num": 259,
+      "gen": 8,
+      "shortDesc": "If held by a Farfetch’d or Sirfetch’d, its critical hit ratio is raised by 2 stages."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "whiteherb",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "White Herb",
+      "spritenum": 535,
+      "fling": {
+        "basePower": 10
+      },
+      "onAnySwitchInPriority": -2,
+      "onResidualOrder": 29,
+      "num": 214,
+      "gen": 3,
+      "shortDesc": "Restores all lowered stat stages to 0 when one is less than 0. Single use."
+    }
+  ]
+}

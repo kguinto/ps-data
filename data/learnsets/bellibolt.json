@@ -1,0 +1,49 @@
+{
+  "id": "bellibolt",
+  "versions": [
+    {
+      "patches": "*",
+      "moves": [
+        "acidspray",
+        "charge",
+        "chargebeam",
+        "chillingwater",
+        "confuseray",
+        "discharge",
+        "eerieimpulse",
+        "electricterrain",
+        "electroball",
+        "electroweb",
+        "endure",
+        "flail",
+        "gigaimpact",
+        "hyperbeam",
+        "hypervoice",
+        "lightscreen",
+        "muddywater",
+        "mudshot",
+        "mudslap",
+        "paraboliccharge",
+        "protect",
+        "raindance",
+        "reflect",
+        "rest",
+        "slackoff",
+        "sleeptalk",
+        "soak",
+        "substitute",
+        "suckerpunch",
+        "supercellslam",
+        "thunder",
+        "thunderbolt",
+        "thunderwave",
+        "toxic",
+        "voltswitch",
+        "waterpulse",
+        "weatherball",
+        "wildcharge",
+        "zapcannon"
+      ]
+    }
+  ]
+}

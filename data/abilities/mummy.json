@@ -1,0 +1,14 @@
+{
+  "id": "mummy",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {},
+      "name": "Mummy",
+      "rating": 2,
+      "num": 152,
+      "desc": "Pokemon making contact with this Pokemon have their Ability changed to Mummy. Does not affect Pokemon with the As One, Battle Bond, Comatose, Disguise, Gulp Missile, Ice Face, Multitype, Mummy, Power Construct, RKS System, Schooling, Shields Down, Stance Change, Tera Shift, Zen Mode, or Zero to Hero Abilities.",
+      "shortDesc": "Pokemon making contact with this Pokemon have their Ability changed to Mummy."
+    }
+  ]
+}

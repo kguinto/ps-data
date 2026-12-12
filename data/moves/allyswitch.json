@@ -1,0 +1,32 @@
+{
+  "id": "allyswitch",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 502,
+      "accuracy": true,
+      "basePower": 0,
+      "category": "Status",
+      "name": "Ally Switch",
+      "pp": 15,
+      "priority": 2,
+      "flags": {
+        "metronome": 1
+      },
+      "condition": {
+        "duration": 2,
+        "counterMax": 729
+      },
+      "target": "self",
+      "type": "Psychic",
+      "zMove": {
+        "boost": {
+          "spe": 2
+        }
+      },
+      "contestType": "Clever",
+      "desc": "The user swaps positions with its ally. Fails if the user is the only Pokemon on its side. This move has a 1/X chance of being successful, where X starts at 1 and triples each time this move is successfully used. X resets to 1 if this move fails or if the user's last move used is not Ally Switch.",
+      "shortDesc": "User and ally swap positions; using again can fail."
+    }
+  ]
+}

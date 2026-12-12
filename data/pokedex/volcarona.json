@@ -1,0 +1,34 @@
+{
+  "id": "volcarona",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 637,
+      "name": "Volcarona",
+      "types": [
+        "Bug",
+        "Fire"
+      ],
+      "baseStats": {
+        "hp": 85,
+        "atk": 60,
+        "def": 65,
+        "spa": 135,
+        "spd": 105,
+        "spe": 100
+      },
+      "abilities": {
+        "0": "Flame Body",
+        "H": "Swarm"
+      },
+      "heightm": 1.6,
+      "weightkg": 46,
+      "color": "White",
+      "prevo": "Larvesta",
+      "evoLevel": 59,
+      "eggGroups": [
+        "Bug"
+      ]
+    }
+  ]
+}

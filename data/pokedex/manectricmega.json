@@ -1,0 +1,34 @@
+{
+  "id": "manectricmega",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 310,
+      "name": "Manectric-Mega",
+      "baseSpecies": "Manectric",
+      "forme": "Mega",
+      "types": [
+        "Electric"
+      ],
+      "baseStats": {
+        "hp": 70,
+        "atk": 75,
+        "def": 80,
+        "spa": 135,
+        "spd": 80,
+        "spe": 135
+      },
+      "abilities": {
+        "0": "Intimidate"
+      },
+      "heightm": 1.8,
+      "weightkg": 44,
+      "color": "Yellow",
+      "eggGroups": [
+        "Field"
+      ],
+      "requiredItem": "Manectite",
+      "formeName": "Mega Manectric"
+    }
+  ]
+}

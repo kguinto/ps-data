@@ -1,0 +1,32 @@
+{
+  "id": "softboiled",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 135,
+      "accuracy": true,
+      "basePower": 0,
+      "category": "Status",
+      "name": "Soft-Boiled",
+      "pp": 5,
+      "priority": 0,
+      "flags": {
+        "snatch": 1,
+        "heal": 1,
+        "metronome": 1
+      },
+      "heal": [
+        1,
+        2
+      ],
+      "target": "self",
+      "type": "Normal",
+      "zMove": {
+        "effect": "clearnegativeboost"
+      },
+      "contestType": "Cute",
+      "desc": "The user restores 1/2 of its maximum HP, rounded half up.",
+      "shortDesc": "Heals the user by 50% of its max HP."
+    }
+  ]
+}

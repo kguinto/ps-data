@@ -1,0 +1,19 @@
+{
+  "id": "mawilite",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Mawilite",
+      "spritenum": 598,
+      "megaStone": {
+        "Mawile": "Mawile-Mega"
+      },
+      "itemUser": [
+        "Mawile"
+      ],
+      "num": 681,
+      "gen": 6,
+      "shortDesc": "If held by a Mawile, this item allows it to Mega Evolve in battle."
+    }
+  ]
+}

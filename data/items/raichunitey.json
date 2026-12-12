@@ -1,0 +1,19 @@
+{
+  "id": "raichunitey",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Raichunite Y",
+      "spritenum": 497,
+      "megaStone": {
+        "Raichu": "Raichu-Mega-Y"
+      },
+      "itemUser": [
+        "Raichu"
+      ],
+      "num": 2636,
+      "gen": 9,
+      "shortDesc": "If held by a Raichu, this item allows it to Mega Evolve into Mega Raichu Y in battle."
+    }
+  ]
+}

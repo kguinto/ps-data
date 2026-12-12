@@ -1,0 +1,13 @@
+{
+  "id": "galewings",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {},
+      "name": "Gale Wings",
+      "rating": 1.5,
+      "num": 177,
+      "shortDesc": "If this Pokemon is at full HP, its Flying-type moves have their priority increased by 1."
+    }
+  ]
+}

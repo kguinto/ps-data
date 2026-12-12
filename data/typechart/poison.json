@@ -1,0 +1,29 @@
+{
+  "id": "poison",
+  "versions": [
+    {
+      "patches": "*",
+      "damageTaken": {
+        "Bug": 2,
+        "Dark": 0,
+        "Dragon": 0,
+        "Electric": 0,
+        "Fairy": 2,
+        "Fighting": 2,
+        "Fire": 0,
+        "Flying": 0,
+        "Ghost": 0,
+        "Grass": 2,
+        "Ground": 1,
+        "Ice": 0,
+        "Normal": 0,
+        "Poison": 2,
+        "Psychic": 1,
+        "Rock": 0,
+        "Steel": 0,
+        "Stellar": 0,
+        "Water": 0
+      }
+    }
+  ]
+}

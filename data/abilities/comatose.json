@@ -1,0 +1,21 @@
+{
+  "id": "comatose",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {
+        "failroleplay": 1,
+        "noreceiver": 1,
+        "noentrain": 1,
+        "notrace": 1,
+        "failskillswap": 1,
+        "cantsuppress": 1
+      },
+      "name": "Comatose",
+      "rating": 4,
+      "num": 213,
+      "desc": "This Pokemon is considered to be asleep and cannot become affected by a non-volatile status condition or Yawn.",
+      "shortDesc": "This Pokemon cannot be statused, and is considered to be asleep."
+    }
+  ]
+}

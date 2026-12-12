@@ -1,0 +1,19 @@
+{
+  "id": "excadrite",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Excadrite",
+      "spritenum": 553,
+      "megaStone": {
+        "Excadrill": "Excadrill-Mega"
+      },
+      "itemUser": [
+        "Excadrill"
+      ],
+      "num": 2570,
+      "gen": 9,
+      "shortDesc": "If held by an Excadrill, this item allows it to Mega Evolve in battle."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "victreebelite",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Victreebelite",
+      "spritenum": 545,
+      "megaStone": {
+        "Victreebel": "Victreebel-Mega"
+      },
+      "itemUser": [
+        "Victreebel"
+      ],
+      "num": 2560,
+      "gen": 9,
+      "shortDesc": "If held by a Victreebel, this item allows it to Mega Evolve in battle."
+    }
+  ]
+}

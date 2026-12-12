@@ -1,0 +1,32 @@
+{
+  "id": "aromaticmist",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 597,
+      "accuracy": true,
+      "basePower": 0,
+      "category": "Status",
+      "name": "Aromatic Mist",
+      "pp": 20,
+      "priority": 0,
+      "flags": {
+        "bypasssub": 1,
+        "metronome": 1
+      },
+      "boosts": {
+        "spd": 1
+      },
+      "target": "adjacentAlly",
+      "type": "Fairy",
+      "zMove": {
+        "boost": {
+          "spd": 2
+        }
+      },
+      "contestType": "Beautiful",
+      "desc": "Raises the target's Special Defense by 1 stage. Fails if there is no ally adjacent to the user.",
+      "shortDesc": "Raises an ally's Sp. Def by 1."
+    }
+  ]
+}

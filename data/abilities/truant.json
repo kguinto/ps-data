@@ -1,0 +1,15 @@
+{
+  "id": "truant",
+  "versions": [
+    {
+      "patches": "*",
+      "onBeforeMovePriority": 9,
+      "condition": {},
+      "flags": {},
+      "name": "Truant",
+      "rating": -1,
+      "num": 54,
+      "shortDesc": "This Pokemon skips every other turn instead of using a move."
+    }
+  ]
+}

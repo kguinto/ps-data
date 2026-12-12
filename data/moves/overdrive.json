@@ -1,0 +1,25 @@
+{
+  "id": "overdrive",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 786,
+      "accuracy": 100,
+      "basePower": 80,
+      "category": "Special",
+      "name": "Overdrive",
+      "pp": 10,
+      "priority": 0,
+      "flags": {
+        "protect": 1,
+        "mirror": 1,
+        "sound": 1,
+        "bypasssub": 1
+      },
+      "target": "allAdjacentFoes",
+      "type": "Electric",
+      "desc": "No additional effect.",
+      "shortDesc": "No additional effect. Hits foe(s)."
+    }
+  ]
+}

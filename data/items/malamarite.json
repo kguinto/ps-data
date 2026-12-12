@@ -1,0 +1,19 @@
+{
+  "id": "malamarite",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Malamarite",
+      "spritenum": 563,
+      "megaStone": {
+        "Malamar": "Malamar-Mega"
+      },
+      "itemUser": [
+        "Malamar"
+      ],
+      "num": 2580,
+      "gen": 9,
+      "shortDesc": "If held by a Malamar, this item allows it to Mega Evolve in battle."
+    }
+  ]
+}

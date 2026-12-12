@@ -1,0 +1,14 @@
+{
+  "id": "costar",
+  "versions": [
+    {
+      "patches": "*",
+      "onSwitchInPriority": -2,
+      "flags": {},
+      "name": "Costar",
+      "rating": 0,
+      "num": 294,
+      "shortDesc": "On switch-in, this Pokemon copies all of its ally's stat stage changes."
+    }
+  ]
+}

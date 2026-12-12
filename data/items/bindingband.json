@@ -1,0 +1,16 @@
+{
+  "id": "bindingband",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Binding Band",
+      "spritenum": 31,
+      "fling": {
+        "basePower": 30
+      },
+      "num": 544,
+      "gen": 5,
+      "shortDesc": "Holder's partial-trapping moves deal 1/6 max HP per turn instead of 1/8."
+    }
+  ]
+}

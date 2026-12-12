@@ -1,0 +1,19 @@
+{
+  "id": "golurkite",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Golurkite",
+      "spritenum": 505,
+      "megaStone": {
+        "Golurk": "Golurk-Mega"
+      },
+      "itemUser": [
+        "Golurk"
+      ],
+      "num": 2642,
+      "gen": 9,
+      "shortDesc": "If held by a Golurk, this item allows it to Mega Evolve in battle."
+    }
+  ]
+}

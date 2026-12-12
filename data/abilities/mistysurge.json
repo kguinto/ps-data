@@ -1,0 +1,13 @@
+{
+  "id": "mistysurge",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {},
+      "name": "Misty Surge",
+      "rating": 3.5,
+      "num": 228,
+      "shortDesc": "On switch-in, this Pokemon summons Misty Terrain."
+    }
+  ]
+}

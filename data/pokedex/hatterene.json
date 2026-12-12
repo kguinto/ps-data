@@ -1,0 +1,37 @@
+{
+  "id": "hatterene",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 858,
+      "name": "Hatterene",
+      "types": [
+        "Psychic",
+        "Fairy"
+      ],
+      "gender": "F",
+      "baseStats": {
+        "hp": 57,
+        "atk": 90,
+        "def": 95,
+        "spa": 136,
+        "spd": 103,
+        "spe": 29
+      },
+      "abilities": {
+        "0": "Healer",
+        "1": "Anticipation",
+        "H": "Magic Bounce"
+      },
+      "heightm": 2.1,
+      "weightkg": 5.1,
+      "color": "Pink",
+      "prevo": "Hattrem",
+      "evoLevel": 42,
+      "eggGroups": [
+        "Fairy"
+      ],
+      "canGigantamax": "G-Max Smite"
+    }
+  ]
+}

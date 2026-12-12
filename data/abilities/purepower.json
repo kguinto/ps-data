@@ -1,0 +1,14 @@
+{
+  "id": "purepower",
+  "versions": [
+    {
+      "patches": "*",
+      "onModifyAtkPriority": 5,
+      "flags": {},
+      "name": "Pure Power",
+      "rating": 5,
+      "num": 74,
+      "shortDesc": "This Pokemon's Attack is doubled."
+    }
+  ]
+}

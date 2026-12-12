@@ -1,0 +1,14 @@
+{
+  "id": "soulheart",
+  "versions": [
+    {
+      "patches": "*",
+      "onAnyFaintPriority": 1,
+      "flags": {},
+      "name": "Soul-Heart",
+      "rating": 3.5,
+      "num": 220,
+      "shortDesc": "This Pokemon's Special Attack is raised by 1 stage when another Pokemon faints."
+    }
+  ]
+}

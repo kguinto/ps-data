@@ -1,0 +1,26 @@
+{
+  "id": "stoneedge",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 444,
+      "accuracy": 80,
+      "basePower": 100,
+      "category": "Physical",
+      "name": "Stone Edge",
+      "pp": 5,
+      "priority": 0,
+      "flags": {
+        "protect": 1,
+        "mirror": 1,
+        "metronome": 1
+      },
+      "critRatio": 2,
+      "target": "normal",
+      "type": "Rock",
+      "contestType": "Tough",
+      "desc": "Has a higher chance for a critical hit.",
+      "shortDesc": "High critical hit ratio."
+    }
+  ]
+}

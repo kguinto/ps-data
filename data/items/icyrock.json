@@ -1,0 +1,16 @@
+{
+  "id": "icyrock",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Icy Rock",
+      "spritenum": 221,
+      "fling": {
+        "basePower": 40
+      },
+      "num": 282,
+      "gen": 4,
+      "shortDesc": "Holder's use of Snowscape lasts 8 turns instead of 5."
+    }
+  ]
+}

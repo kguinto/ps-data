@@ -1,0 +1,18 @@
+{
+  "id": "metalcoat",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Metal Coat",
+      "spritenum": 286,
+      "fling": {
+        "basePower": 30
+      },
+      "onBasePowerPriority": 15,
+      "num": 233,
+      "gen": 2,
+      "desc": "Holder's Steel-type attacks have 1.2× power. Evolves Onix into Steelix and Scyther into Scizor when traded.",
+      "shortDesc": "Holder's Steel-type attacks have 1.2× power."
+    }
+  ]
+}

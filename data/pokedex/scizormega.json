@@ -1,0 +1,35 @@
+{
+  "id": "scizormega",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 212,
+      "name": "Scizor-Mega",
+      "baseSpecies": "Scizor",
+      "forme": "Mega",
+      "types": [
+        "Bug",
+        "Steel"
+      ],
+      "baseStats": {
+        "hp": 70,
+        "atk": 150,
+        "def": 140,
+        "spa": 65,
+        "spd": 100,
+        "spe": 75
+      },
+      "abilities": {
+        "0": "Technician"
+      },
+      "heightm": 2,
+      "weightkg": 125,
+      "color": "Red",
+      "eggGroups": [
+        "Bug"
+      ],
+      "requiredItem": "Scizorite",
+      "formeName": "Mega Scizor"
+    }
+  ]
+}

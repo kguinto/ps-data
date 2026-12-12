@@ -1,0 +1,35 @@
+{
+  "id": "dive",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 291,
+      "accuracy": 100,
+      "basePower": 80,
+      "category": "Physical",
+      "name": "Dive",
+      "pp": 10,
+      "priority": 0,
+      "flags": {
+        "contact": 1,
+        "charge": 1,
+        "protect": 1,
+        "mirror": 1,
+        "nonsky": 1,
+        "allyanim": 1,
+        "metronome": 1,
+        "nosleeptalk": 1,
+        "noassist": 1,
+        "failinstruct": 1
+      },
+      "condition": {
+        "duration": 2
+      },
+      "target": "normal",
+      "type": "Water",
+      "contestType": "Beautiful",
+      "desc": "This attack charges on the first turn and executes on the second. On the first turn, the user avoids all attacks other than Surf and Whirlpool but takes double damage from them, and is also unaffected by weather. If the user is holding a Power Herb, the move completes in one turn.",
+      "shortDesc": "Dives underwater turn 1, strikes turn 2."
+    }
+  ]
+}

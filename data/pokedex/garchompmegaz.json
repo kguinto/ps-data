@@ -1,0 +1,36 @@
+{
+  "id": "garchompmegaz",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 445,
+      "name": "Garchomp-Mega-Z",
+      "baseSpecies": "Garchomp",
+      "forme": "Mega-Z",
+      "types": [
+        "Dragon"
+      ],
+      "baseStats": {
+        "hp": 108,
+        "atk": 130,
+        "def": 85,
+        "spa": 141,
+        "spd": 85,
+        "spe": 151
+      },
+      "abilities": {
+        "0": "Levitate"
+      },
+      "heightm": 1.9,
+      "weightkg": 99,
+      "color": "Blue",
+      "eggGroups": [
+        "Monster",
+        "Dragon"
+      ],
+      "requiredItem": "Garchompite Z",
+      "gen": 9,
+      "formeName": "Mega Garchomp Z"
+    }
+  ]
+}

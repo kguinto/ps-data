@@ -1,0 +1,30 @@
+{
+  "id": "spite",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 180,
+      "accuracy": 100,
+      "basePower": 0,
+      "category": "Status",
+      "name": "Spite",
+      "pp": 10,
+      "priority": 0,
+      "flags": {
+        "protect": 1,
+        "reflectable": 1,
+        "mirror": 1,
+        "bypasssub": 1,
+        "metronome": 1
+      },
+      "target": "normal",
+      "type": "Ghost",
+      "zMove": {
+        "effect": "heal"
+      },
+      "contestType": "Tough",
+      "desc": "Causes the target's last move used to lose 4 PP. Fails if the target has not made a move, if the move has 0 PP, or if it no longer knows the move.",
+      "shortDesc": "Lowers the PP of the target's last move by 4."
+    }
+  ]
+}

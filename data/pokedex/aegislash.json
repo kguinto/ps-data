@@ -1,0 +1,43 @@
+{
+  "id": "aegislash",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 681,
+      "name": "Aegislash",
+      "baseForme": "Shield",
+      "types": [
+        "Steel",
+        "Ghost"
+      ],
+      "baseStats": {
+        "hp": 60,
+        "atk": 50,
+        "def": 140,
+        "spa": 50,
+        "spd": 140,
+        "spe": 60
+      },
+      "abilities": {
+        "0": "Stance Change"
+      },
+      "heightm": 1.7,
+      "weightkg": 53,
+      "color": "Brown",
+      "prevo": "Doublade",
+      "evoType": "useItem",
+      "evoItem": "Dusk Stone",
+      "eggGroups": [
+        "Mineral"
+      ],
+      "otherFormes": [
+        "Aegislash-Blade"
+      ],
+      "formeOrder": [
+        "Aegislash",
+        "Aegislash-Blade"
+      ],
+      "formeName": "Shield Forme"
+    }
+  ]
+}

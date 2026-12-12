@@ -1,0 +1,35 @@
+{
+  "id": "pidgeotmega",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 18,
+      "name": "Pidgeot-Mega",
+      "baseSpecies": "Pidgeot",
+      "forme": "Mega",
+      "types": [
+        "Normal",
+        "Flying"
+      ],
+      "baseStats": {
+        "hp": 83,
+        "atk": 80,
+        "def": 80,
+        "spa": 135,
+        "spd": 80,
+        "spe": 121
+      },
+      "abilities": {
+        "0": "No Guard"
+      },
+      "heightm": 2.2,
+      "weightkg": 50.5,
+      "color": "Brown",
+      "eggGroups": [
+        "Flying"
+      ],
+      "requiredItem": "Pidgeotite",
+      "formeName": "Mega Pidgeot"
+    }
+  ]
+}

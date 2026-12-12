@@ -1,0 +1,15 @@
+{
+  "id": "limber",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {
+        "breakable": 1
+      },
+      "name": "Limber",
+      "rating": 2,
+      "num": 7,
+      "shortDesc": "This Pokemon cannot be paralyzed. Gaining this Ability while paralyzed cures it."
+    }
+  ]
+}

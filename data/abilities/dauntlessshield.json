@@ -1,0 +1,13 @@
+{
+  "id": "dauntlessshield",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {},
+      "name": "Dauntless Shield",
+      "rating": 3.5,
+      "num": 235,
+      "shortDesc": "On switch-in, this Pokemon's Defense is raised by 1 stage. Once per battle."
+    }
+  ]
+}

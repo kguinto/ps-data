@@ -1,0 +1,19 @@
+{
+  "id": "dragoninite",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Dragoninite",
+      "spritenum": 547,
+      "megaStone": {
+        "Dragonite": "Dragonite-Mega"
+      },
+      "itemUser": [
+        "Dragonite"
+      ],
+      "num": 2562,
+      "gen": 9,
+      "shortDesc": "If held by a Dragonite, this item allows it to Mega Evolve in battle."
+    }
+  ]
+}

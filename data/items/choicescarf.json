@@ -1,0 +1,17 @@
+{
+  "id": "choicescarf",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Choice Scarf",
+      "spritenum": 69,
+      "fling": {
+        "basePower": 10
+      },
+      "isChoice": true,
+      "num": 287,
+      "gen": 4,
+      "shortDesc": "Holder's Speed is 1.5×, but it can only select the first move it executes."
+    }
+  ]
+}

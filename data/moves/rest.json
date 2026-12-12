@@ -1,0 +1,28 @@
+{
+  "id": "rest",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 156,
+      "accuracy": true,
+      "basePower": 0,
+      "category": "Status",
+      "name": "Rest",
+      "pp": 5,
+      "priority": 0,
+      "flags": {
+        "snatch": 1,
+        "heal": 1,
+        "metronome": 1
+      },
+      "target": "self",
+      "type": "Psychic",
+      "zMove": {
+        "effect": "clearnegativeboost"
+      },
+      "contestType": "Cute",
+      "desc": "The user falls asleep for the next two turns and restores all of its HP, curing itself of any non-volatile status condition in the process. Fails if the user has full HP, is already asleep, or if another effect is preventing sleep.",
+      "shortDesc": "User sleeps 2 turns and restores HP and status."
+    }
+  ]
+}

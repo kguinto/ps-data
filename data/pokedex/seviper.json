@@ -1,0 +1,32 @@
+{
+  "id": "seviper",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 336,
+      "name": "Seviper",
+      "types": [
+        "Poison"
+      ],
+      "baseStats": {
+        "hp": 73,
+        "atk": 100,
+        "def": 60,
+        "spa": 100,
+        "spd": 60,
+        "spe": 65
+      },
+      "abilities": {
+        "0": "Shed Skin",
+        "H": "Infiltrator"
+      },
+      "heightm": 2.7,
+      "weightkg": 52.5,
+      "color": "Black",
+      "eggGroups": [
+        "Field",
+        "Dragon"
+      ]
+    }
+  ]
+}

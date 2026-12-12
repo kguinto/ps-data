@@ -1,0 +1,19 @@
+{
+  "id": "delphoxite",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Delphoxite",
+      "spritenum": 559,
+      "megaStone": {
+        "Delphox": "Delphox-Mega"
+      },
+      "itemUser": [
+        "Delphox"
+      ],
+      "num": 2576,
+      "gen": 9,
+      "shortDesc": "If held by a Delphox, this item allows it to Mega Evolve in battle."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "ampharosite",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Ampharosite",
+      "spritenum": 580,
+      "megaStone": {
+        "Ampharos": "Ampharos-Mega"
+      },
+      "itemUser": [
+        "Ampharos"
+      ],
+      "num": 658,
+      "gen": 6,
+      "shortDesc": "If held by an Ampharos, this item allows it to Mega Evolve in battle."
+    }
+  ]
+}

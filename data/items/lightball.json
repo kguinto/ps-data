@@ -1,0 +1,37 @@
+{
+  "id": "lightball",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Light Ball",
+      "spritenum": 251,
+      "fling": {
+        "basePower": 30,
+        "status": "par"
+      },
+      "onModifyAtkPriority": 1,
+      "onModifySpAPriority": 1,
+      "itemUser": [
+        "Pikachu",
+        "Pikachu-Cosplay",
+        "Pikachu-Rock-Star",
+        "Pikachu-Belle",
+        "Pikachu-Pop-Star",
+        "Pikachu-PhD",
+        "Pikachu-Libre",
+        "Pikachu-Original",
+        "Pikachu-Hoenn",
+        "Pikachu-Sinnoh",
+        "Pikachu-Unova",
+        "Pikachu-Kalos",
+        "Pikachu-Alola",
+        "Pikachu-Partner",
+        "Pikachu-Starter",
+        "Pikachu-World"
+      ],
+      "num": 236,
+      "gen": 2,
+      "shortDesc": "If held by a Pikachu, its Attack and Sp. Atk are doubled."
+    }
+  ]
+}
