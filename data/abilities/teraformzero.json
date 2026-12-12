@@ -1,0 +1,19 @@
+{
+  "id": "teraformzero",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {
+        "failroleplay": 1,
+        "noreceiver": 1,
+        "noentrain": 1,
+        "notrace": 1,
+        "failskillswap": 1
+      },
+      "name": "Teraform Zero",
+      "rating": 3,
+      "num": 309,
+      "shortDesc": "Terapagos: Terastallizing ends the effects of weather and terrain. Once per battle."
+    }
+  ]
+}

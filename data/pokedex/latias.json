@@ -1,0 +1,42 @@
+{
+  "id": "latias",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 380,
+      "name": "Latias",
+      "types": [
+        "Dragon",
+        "Psychic"
+      ],
+      "gender": "F",
+      "baseStats": {
+        "hp": 80,
+        "atk": 80,
+        "def": 90,
+        "spa": 110,
+        "spd": 130,
+        "spe": 110
+      },
+      "abilities": {
+        "0": "Levitate"
+      },
+      "heightm": 1.4,
+      "weightkg": 40,
+      "color": "Red",
+      "tags": [
+        "Sub-Legendary"
+      ],
+      "eggGroups": [
+        "Undiscovered"
+      ],
+      "otherFormes": [
+        "Latias-Mega"
+      ],
+      "formeOrder": [
+        "Latias",
+        "Latias-Mega"
+      ]
+    }
+  ]
+}

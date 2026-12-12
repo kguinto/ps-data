@@ -1,0 +1,26 @@
+{
+  "id": "chillyreception",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 881,
+      "accuracy": true,
+      "basePower": 0,
+      "category": "Status",
+      "name": "Chilly Reception",
+      "pp": 10,
+      "priority": 0,
+      "flags": {},
+      "weather": "snowscape",
+      "selfSwitch": true,
+      "condition": {
+        "duration": 1,
+        "onBeforeMovePriority": 100
+      },
+      "target": "all",
+      "type": "Ice",
+      "desc": "For 5 turns, the weather becomes Snow. The user switches out even if it is trapped and is replaced immediately by a selected party member. The user does not switch out if there are no unfainted party members.",
+      "shortDesc": "Starts Snow. User switches out."
+    }
+  ]
+}

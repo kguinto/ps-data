@@ -1,0 +1,11 @@
+{
+  "id": "bold",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Bold",
+      "plus": "def",
+      "minus": "atk"
+    }
+  ]
+}

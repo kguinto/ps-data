@@ -1,0 +1,37 @@
+{
+  "id": "meowsticmmega",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 678,
+      "name": "Meowstic-M-Mega",
+      "baseSpecies": "Meowstic",
+      "forme": "M-Mega",
+      "types": [
+        "Psychic"
+      ],
+      "gender": "M",
+      "baseStats": {
+        "hp": 74,
+        "atk": 48,
+        "def": 76,
+        "spa": 143,
+        "spd": 101,
+        "spe": 124
+      },
+      "abilities": {
+        "0": "Trace"
+      },
+      "heightm": 0.8,
+      "weightkg": 10.1,
+      "color": "Blue",
+      "eggGroups": [
+        "Field"
+      ],
+      "requiredItem": "Meowsticite",
+      "battleOnly": "Meowstic",
+      "gen": 9,
+      "formeName": "Mega Meowstic (Male)"
+    }
+  ]
+}

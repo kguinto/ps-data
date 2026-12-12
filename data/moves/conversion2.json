@@ -1,0 +1,27 @@
+{
+  "id": "conversion2",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 176,
+      "accuracy": true,
+      "basePower": 0,
+      "category": "Status",
+      "name": "Conversion 2",
+      "pp": 20,
+      "priority": 0,
+      "flags": {
+        "bypasssub": 1,
+        "metronome": 1
+      },
+      "target": "normal",
+      "type": "Normal",
+      "zMove": {
+        "effect": "heal"
+      },
+      "contestType": "Beautiful",
+      "desc": "The user's type changes to match a type that resists or is immune to the type of the last move used by the target, but not either of its current types. The determined type of the move is used rather than the original type. Fails if the target has not made a move, if the user cannot change its type, or if this move would only be able to select one of the user's current types.",
+      "shortDesc": "Changes user's type to resist target's last move."
+    }
+  ]
+}

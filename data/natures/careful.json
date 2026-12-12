@@ -1,0 +1,11 @@
+{
+  "id": "careful",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Careful",
+      "plus": "spd",
+      "minus": "spa"
+    }
+  ]
+}

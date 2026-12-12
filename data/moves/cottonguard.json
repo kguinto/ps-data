@@ -1,0 +1,30 @@
+{
+  "id": "cottonguard",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 538,
+      "accuracy": true,
+      "basePower": 0,
+      "category": "Status",
+      "name": "Cotton Guard",
+      "pp": 10,
+      "priority": 0,
+      "flags": {
+        "snatch": 1,
+        "metronome": 1
+      },
+      "boosts": {
+        "def": 3
+      },
+      "target": "self",
+      "type": "Grass",
+      "zMove": {
+        "effect": "clearnegativeboost"
+      },
+      "contestType": "Cute",
+      "desc": "Raises the user's Defense by 3 stages.",
+      "shortDesc": "Raises the user's Defense by 3."
+    }
+  ]
+}

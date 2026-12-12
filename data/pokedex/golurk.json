@@ -1,0 +1,43 @@
+{
+  "id": "golurk",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 623,
+      "name": "Golurk",
+      "types": [
+        "Ground",
+        "Ghost"
+      ],
+      "gender": "N",
+      "baseStats": {
+        "hp": 89,
+        "atk": 124,
+        "def": 80,
+        "spa": 55,
+        "spd": 80,
+        "spe": 55
+      },
+      "abilities": {
+        "0": "Iron Fist",
+        "1": "Klutz",
+        "H": "No Guard"
+      },
+      "heightm": 2.8,
+      "weightkg": 330,
+      "color": "Green",
+      "prevo": "Golett",
+      "evoLevel": 43,
+      "eggGroups": [
+        "Mineral"
+      ],
+      "otherFormes": [
+        "Golurk-Mega"
+      ],
+      "formeOrder": [
+        "Golurk",
+        "Golurk-Mega"
+      ]
+    }
+  ]
+}

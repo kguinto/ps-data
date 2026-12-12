@@ -1,0 +1,50 @@
+{
+  "id": "greninja",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 658,
+      "name": "Greninja",
+      "types": [
+        "Water",
+        "Dark"
+      ],
+      "genderRatio": {
+        "M": 0.875,
+        "F": 0.125
+      },
+      "baseStats": {
+        "hp": 72,
+        "atk": 95,
+        "def": 67,
+        "spa": 103,
+        "spd": 71,
+        "spe": 122
+      },
+      "abilities": {
+        "0": "Torrent",
+        "H": "Protean",
+        "S": "Battle Bond"
+      },
+      "heightm": 1.5,
+      "weightkg": 40,
+      "color": "Blue",
+      "prevo": "Frogadier",
+      "evoLevel": 36,
+      "eggGroups": [
+        "Water 1"
+      ],
+      "otherFormes": [
+        "Greninja-Bond",
+        "Greninja-Ash",
+        "Greninja-Mega"
+      ],
+      "formeOrder": [
+        "Greninja",
+        "Greninja-Bond",
+        "Greninja-Ash",
+        "Greninja-Mega"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "soak",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 487,
+      "accuracy": 100,
+      "basePower": 0,
+      "category": "Status",
+      "name": "Soak",
+      "pp": 20,
+      "priority": 0,
+      "flags": {
+        "protect": 1,
+        "reflectable": 1,
+        "mirror": 1,
+        "allyanim": 1,
+        "metronome": 1
+      },
+      "target": "normal",
+      "type": "Water",
+      "zMove": {
+        "boost": {
+          "spa": 1
+        }
+      },
+      "contestType": "Cute",
+      "desc": "Causes the target to become a Water type. Fails if the target is an Arceus or a Silvally, if the target is already purely Water type, or if the target is Terastallized.",
+      "shortDesc": "Changes the target's type to Water."
+    }
+  ]
+}

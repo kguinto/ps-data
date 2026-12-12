@@ -1,0 +1,32 @@
+{
+  "id": "worryseed",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 388,
+      "accuracy": 100,
+      "basePower": 0,
+      "category": "Status",
+      "name": "Worry Seed",
+      "pp": 10,
+      "priority": 0,
+      "flags": {
+        "protect": 1,
+        "reflectable": 1,
+        "mirror": 1,
+        "allyanim": 1,
+        "metronome": 1
+      },
+      "target": "normal",
+      "type": "Grass",
+      "zMove": {
+        "boost": {
+          "spe": 1
+        }
+      },
+      "contestType": "Clever",
+      "desc": "Causes the target's Ability to become Insomnia. Fails if the target's Ability is As One, Battle Bond, Comatose, Disguise, Gulp Missile, Ice Face, Insomnia, Multitype, Power Construct, RKS System, Schooling, Shields Down, Stance Change, Tera Shift, Truant, Zen Mode, or Zero to Hero.",
+      "shortDesc": "The target's Ability becomes Insomnia."
+    }
+  ]
+}

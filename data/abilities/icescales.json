@@ -1,0 +1,15 @@
+{
+  "id": "icescales",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {
+        "breakable": 1
+      },
+      "name": "Ice Scales",
+      "rating": 4,
+      "num": 246,
+      "shortDesc": "This Pokemon receives 1/2 damage from special attacks."
+    }
+  ]
+}

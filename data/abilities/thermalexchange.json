@@ -1,0 +1,16 @@
+{
+  "id": "thermalexchange",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {
+        "breakable": 1
+      },
+      "name": "Thermal Exchange",
+      "rating": 2.5,
+      "num": 270,
+      "desc": "This Pokemon's Attack is raised 1 stage after it is damaged by a Fire-type move. This Pokemon cannot be burned. Gaining this Ability while burned cures it.",
+      "shortDesc": "This Pokemon's Attack is raised by 1 when damaged by Fire moves; can't be burned."
+    }
+  ]
+}

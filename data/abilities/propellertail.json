@@ -1,0 +1,14 @@
+{
+  "id": "propellertail",
+  "versions": [
+    {
+      "patches": "*",
+      "onModifyMovePriority": 1,
+      "flags": {},
+      "name": "Propeller Tail",
+      "rating": 0,
+      "num": 239,
+      "shortDesc": "This Pokemon's moves cannot be redirected to a different target by any effect."
+    }
+  ]
+}

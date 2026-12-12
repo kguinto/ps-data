@@ -1,0 +1,31 @@
+{
+  "id": "electroweb",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 527,
+      "accuracy": 95,
+      "basePower": 55,
+      "category": "Special",
+      "name": "Electroweb",
+      "pp": 15,
+      "priority": 0,
+      "flags": {
+        "protect": 1,
+        "mirror": 1,
+        "metronome": 1
+      },
+      "secondary": {
+        "chance": 100,
+        "boosts": {
+          "spe": -1
+        }
+      },
+      "target": "allAdjacentFoes",
+      "type": "Electric",
+      "contestType": "Beautiful",
+      "desc": "Has a 100% chance to lower the target's Speed by 1 stage.",
+      "shortDesc": "100% chance to lower the foe(s) Speed by 1."
+    }
+  ]
+}

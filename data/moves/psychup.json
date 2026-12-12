@@ -1,0 +1,28 @@
+{
+  "id": "psychup",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 244,
+      "accuracy": true,
+      "basePower": 0,
+      "category": "Status",
+      "name": "Psych Up",
+      "pp": 10,
+      "priority": 0,
+      "flags": {
+        "bypasssub": 1,
+        "allyanim": 1,
+        "metronome": 1
+      },
+      "target": "normal",
+      "type": "Normal",
+      "zMove": {
+        "effect": "heal"
+      },
+      "contestType": "Clever",
+      "desc": "The user copies all of the target's current stat stage changes.",
+      "shortDesc": "Copies the target's current stat stages."
+    }
+  ]
+}

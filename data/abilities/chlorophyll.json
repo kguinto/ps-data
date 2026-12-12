@@ -1,0 +1,14 @@
+{
+  "id": "chlorophyll",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {},
+      "name": "Chlorophyll",
+      "rating": 3,
+      "num": 34,
+      "desc": "If Sun is active, this Pokemon's Speed is doubled. This effect is prevented if this Pokemon is holding a Utility Umbrella.",
+      "shortDesc": "If Sun is active, this Pokemon's Speed is doubled."
+    }
+  ]
+}

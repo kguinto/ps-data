@@ -1,0 +1,28 @@
+{
+  "id": "lifedew",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 791,
+      "accuracy": true,
+      "basePower": 0,
+      "category": "Status",
+      "name": "Life Dew",
+      "pp": 10,
+      "priority": 0,
+      "flags": {
+        "snatch": 1,
+        "heal": 1,
+        "bypasssub": 1
+      },
+      "heal": [
+        1,
+        4
+      ],
+      "target": "allies",
+      "type": "Water",
+      "desc": "Each Pokemon on the user's side restores 1/4 of its maximum HP, rounded half up.",
+      "shortDesc": "Heals the user and its allies by 1/4 their max HP."
+    }
+  ]
+}

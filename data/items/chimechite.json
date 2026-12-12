@@ -1,0 +1,19 @@
+{
+  "id": "chimechite",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Chimechite",
+      "spritenum": 498,
+      "megaStone": {
+        "Chimecho": "Chimecho-Mega"
+      },
+      "itemUser": [
+        "Chimecho"
+      ],
+      "num": 2637,
+      "gen": 9,
+      "shortDesc": "If held by a Chimecho, this item allows it to Mega Evolve in battle."
+    }
+  ]
+}

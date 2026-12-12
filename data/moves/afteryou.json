@@ -1,0 +1,29 @@
+{
+  "id": "afteryou",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 495,
+      "accuracy": true,
+      "basePower": 0,
+      "category": "Status",
+      "name": "After You",
+      "pp": 15,
+      "priority": 0,
+      "flags": {
+        "bypasssub": 1,
+        "allyanim": 1
+      },
+      "target": "normal",
+      "type": "Normal",
+      "zMove": {
+        "boost": {
+          "spe": 1
+        }
+      },
+      "contestType": "Cute",
+      "desc": "The target makes its move immediately after the user this turn, no matter the priority of its selected move. Fails if the target would have moved next anyway, or if the target already moved this turn.",
+      "shortDesc": "The target makes its move right after the user."
+    }
+  ]
+}

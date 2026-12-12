@@ -1,0 +1,32 @@
+{
+  "id": "hammerarm",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 359,
+      "accuracy": 90,
+      "basePower": 100,
+      "category": "Physical",
+      "name": "Hammer Arm",
+      "pp": 10,
+      "priority": 0,
+      "flags": {
+        "contact": 1,
+        "protect": 1,
+        "mirror": 1,
+        "punch": 1,
+        "metronome": 1
+      },
+      "self": {
+        "boosts": {
+          "spe": -1
+        }
+      },
+      "target": "normal",
+      "type": "Fighting",
+      "contestType": "Tough",
+      "desc": "Lowers the user's Speed by 1 stage.",
+      "shortDesc": "Lowers the user's Speed by 1."
+    }
+  ]
+}

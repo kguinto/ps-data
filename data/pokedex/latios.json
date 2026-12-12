@@ -1,0 +1,42 @@
+{
+  "id": "latios",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 381,
+      "name": "Latios",
+      "types": [
+        "Dragon",
+        "Psychic"
+      ],
+      "gender": "M",
+      "baseStats": {
+        "hp": 80,
+        "atk": 90,
+        "def": 80,
+        "spa": 130,
+        "spd": 110,
+        "spe": 110
+      },
+      "abilities": {
+        "0": "Levitate"
+      },
+      "heightm": 2,
+      "weightkg": 60,
+      "color": "Blue",
+      "eggGroups": [
+        "Undiscovered"
+      ],
+      "tags": [
+        "Sub-Legendary"
+      ],
+      "otherFormes": [
+        "Latios-Mega"
+      ],
+      "formeOrder": [
+        "Latios",
+        "Latios-Mega"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "salazzle",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 758,
+      "name": "Salazzle",
+      "types": [
+        "Poison",
+        "Fire"
+      ],
+      "gender": "F",
+      "baseStats": {
+        "hp": 68,
+        "atk": 64,
+        "def": 60,
+        "spa": 111,
+        "spd": 60,
+        "spe": 117
+      },
+      "abilities": {
+        "0": "Corrosion",
+        "H": "Oblivious"
+      },
+      "heightm": 1.2,
+      "weightkg": 22.2,
+      "color": "Black",
+      "prevo": "Salandit",
+      "evoLevel": 33,
+      "eggGroups": [
+        "Monster",
+        "Dragon"
+      ],
+      "otherFormes": [
+        "Salazzle-Totem"
+      ],
+      "formeOrder": [
+        "Salazzle",
+        "Salazzle-Totem"
+      ]
+    }
+  ]
+}

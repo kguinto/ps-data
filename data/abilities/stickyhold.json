@@ -1,0 +1,16 @@
+{
+  "id": "stickyhold",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {
+        "breakable": 1
+      },
+      "name": "Sticky Hold",
+      "rating": 1.5,
+      "num": 60,
+      "desc": "This Pokemon cannot lose its held item due to another Pokemon's Ability or attack, unless the attack knocks out this Pokemon. A Sticky Barb will be transferred to other Pokemon regardless of this Ability.",
+      "shortDesc": "This Pokemon cannot lose its held item due to another Pokemon's Ability or attack."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "immunity",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {
+        "breakable": 1
+      },
+      "name": "Immunity",
+      "rating": 2,
+      "num": 17,
+      "shortDesc": "This Pokemon cannot be poisoned. Gaining this Ability while poisoned cures it."
+    }
+  ]
+}

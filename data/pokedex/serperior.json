@@ -1,0 +1,38 @@
+{
+  "id": "serperior",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 497,
+      "name": "Serperior",
+      "types": [
+        "Grass"
+      ],
+      "genderRatio": {
+        "M": 0.875,
+        "F": 0.125
+      },
+      "baseStats": {
+        "hp": 75,
+        "atk": 75,
+        "def": 95,
+        "spa": 75,
+        "spd": 95,
+        "spe": 113
+      },
+      "abilities": {
+        "0": "Overgrow",
+        "H": "Contrary"
+      },
+      "heightm": 3.3,
+      "weightkg": 63,
+      "color": "Green",
+      "prevo": "Servine",
+      "evoLevel": 36,
+      "eggGroups": [
+        "Field",
+        "Grass"
+      ]
+    }
+  ]
+}

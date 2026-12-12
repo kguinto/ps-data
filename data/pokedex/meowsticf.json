@@ -1,0 +1,38 @@
+{
+  "id": "meowsticf",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 678,
+      "name": "Meowstic-F",
+      "baseSpecies": "Meowstic",
+      "forme": "F",
+      "types": [
+        "Psychic"
+      ],
+      "gender": "F",
+      "baseStats": {
+        "hp": 74,
+        "atk": 48,
+        "def": 76,
+        "spa": 83,
+        "spd": 81,
+        "spe": 104
+      },
+      "abilities": {
+        "0": "Keen Eye",
+        "1": "Infiltrator",
+        "H": "Competitive"
+      },
+      "heightm": 0.6,
+      "weightkg": 8.5,
+      "color": "White",
+      "prevo": "Espurr",
+      "evoLevel": 25,
+      "eggGroups": [
+        "Field"
+      ],
+      "formeName": "Female"
+    }
+  ]
+}

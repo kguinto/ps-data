@@ -1,0 +1,69 @@
+{
+  "id": "golisopodmega",
+  "versions": [
+    {
+      "patches": "<2026.9.9",
+      "num": 768,
+      "name": "Golisopod-Mega",
+      "baseSpecies": "Golisopod",
+      "forme": "Mega",
+      "types": [
+        "Bug",
+        "Steel"
+      ],
+      "baseStats": {
+        "hp": 75,
+        "atk": 150,
+        "def": 175,
+        "spa": 70,
+        "spd": 120,
+        "spe": 40
+      },
+      "abilities": {
+        "0": "Emergency Exit"
+      },
+      "heightm": 2.3,
+      "weightkg": 148,
+      "color": "Gray",
+      "eggGroups": [
+        "Bug",
+        "Water 3"
+      ],
+      "requiredItem": "Golisopite",
+      "gen": 9,
+      "formeName": "Mega Golisopod"
+    },
+    {
+      "patches": ">=2026.9.9",
+      "num": 768,
+      "name": "Golisopod-Mega",
+      "baseSpecies": "Golisopod",
+      "forme": "Mega",
+      "types": [
+        "Bug",
+        "Steel"
+      ],
+      "baseStats": {
+        "hp": 75,
+        "atk": 150,
+        "def": 175,
+        "spa": 70,
+        "spd": 120,
+        "spe": 40
+      },
+      "abilities": {
+        "0": "Tough Claws"
+      },
+      "heightm": 2.3,
+      "weightkg": 148,
+      "color": "Gray",
+      "eggGroups": [
+        "Bug",
+        "Water 3"
+      ],
+      "requiredItem": "Golisopite",
+      "gen": 9,
+      "formeName": "Mega Golisopod"
+    }
+  ]
+}

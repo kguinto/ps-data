@@ -1,0 +1,16 @@
+{
+  "id": "furcoat",
+  "versions": [
+    {
+      "patches": "*",
+      "onModifyDefPriority": 6,
+      "flags": {
+        "breakable": 1
+      },
+      "name": "Fur Coat",
+      "rating": 4,
+      "num": 169,
+      "shortDesc": "This Pokemon's Defense is doubled."
+    }
+  ]
+}

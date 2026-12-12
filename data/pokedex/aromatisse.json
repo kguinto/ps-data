@@ -1,0 +1,34 @@
+{
+  "id": "aromatisse",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 683,
+      "name": "Aromatisse",
+      "types": [
+        "Fairy"
+      ],
+      "baseStats": {
+        "hp": 101,
+        "atk": 72,
+        "def": 72,
+        "spa": 99,
+        "spd": 89,
+        "spe": 29
+      },
+      "abilities": {
+        "0": "Healer",
+        "H": "Aroma Veil"
+      },
+      "heightm": 0.8,
+      "weightkg": 15.5,
+      "color": "Pink",
+      "prevo": "Spritzee",
+      "evoType": "trade",
+      "evoItem": "Sachet",
+      "eggGroups": [
+        "Fairy"
+      ]
+    }
+  ]
+}

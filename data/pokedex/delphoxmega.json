@@ -1,0 +1,40 @@
+{
+  "id": "delphoxmega",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 655,
+      "name": "Delphox-Mega",
+      "baseSpecies": "Delphox",
+      "forme": "Mega",
+      "types": [
+        "Fire",
+        "Psychic"
+      ],
+      "genderRatio": {
+        "M": 0.875,
+        "F": 0.125
+      },
+      "baseStats": {
+        "hp": 75,
+        "atk": 69,
+        "def": 72,
+        "spa": 159,
+        "spd": 125,
+        "spe": 134
+      },
+      "abilities": {
+        "0": "Levitate"
+      },
+      "heightm": 1.5,
+      "weightkg": 39,
+      "color": "Red",
+      "eggGroups": [
+        "Field"
+      ],
+      "requiredItem": "Delphoxite",
+      "gen": 9,
+      "formeName": "Mega Delphox"
+    }
+  ]
+}

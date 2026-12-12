@@ -1,0 +1,33 @@
+{
+  "id": "clawitzer",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 693,
+      "name": "Clawitzer",
+      "types": [
+        "Water"
+      ],
+      "baseStats": {
+        "hp": 71,
+        "atk": 73,
+        "def": 88,
+        "spa": 120,
+        "spd": 89,
+        "spe": 59
+      },
+      "abilities": {
+        "0": "Mega Launcher"
+      },
+      "heightm": 1.3,
+      "weightkg": 35.3,
+      "color": "Blue",
+      "prevo": "Clauncher",
+      "evoLevel": 37,
+      "eggGroups": [
+        "Water 1",
+        "Water 3"
+      ]
+    }
+  ]
+}

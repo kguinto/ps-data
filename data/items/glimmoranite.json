@@ -1,0 +1,19 @@
+{
+  "id": "glimmoranite",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Glimmoranite",
+      "spritenum": 512,
+      "megaStone": {
+        "Glimmora": "Glimmora-Mega"
+      },
+      "itemUser": [
+        "Glimmora"
+      ],
+      "num": 2650,
+      "gen": 9,
+      "shortDesc": "If held by a Glimmora, this item allows it to Mega Evolve in battle."
+    }
+  ]
+}

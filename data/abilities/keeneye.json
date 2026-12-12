@@ -1,0 +1,16 @@
+{
+  "id": "keeneye",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {
+        "breakable": 1
+      },
+      "name": "Keen Eye",
+      "rating": 0.5,
+      "num": 51,
+      "desc": "Prevents other Pokemon from lowering this Pokemon's accuracy stat stage. This Pokemon ignores a target's evasiveness stat stage.",
+      "shortDesc": "This Pokemon's accuracy can't be lowered by others; ignores their evasiveness stat."
+    }
+  ]
+}

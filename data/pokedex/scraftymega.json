@@ -1,0 +1,71 @@
+{
+  "id": "scraftymega",
+  "versions": [
+    {
+      "patches": "<2026.6.17",
+      "num": 560,
+      "name": "Scrafty-Mega",
+      "baseSpecies": "Scrafty",
+      "forme": "Mega",
+      "types": [
+        "Dark",
+        "Fighting"
+      ],
+      "baseStats": {
+        "hp": 65,
+        "atk": 130,
+        "def": 135,
+        "spa": 55,
+        "spd": 135,
+        "spe": 68
+      },
+      "abilities": {
+        "0": "Shed Skin",
+        "1": "Moxie",
+        "H": "Intimidate"
+      },
+      "heightm": 1.1,
+      "weightkg": 31,
+      "color": "Red",
+      "eggGroups": [
+        "Field",
+        "Dragon"
+      ],
+      "requiredItem": "Scraftinite",
+      "gen": 9,
+      "formeName": "Mega Scrafty"
+    },
+    {
+      "patches": ">=2026.6.17",
+      "num": 560,
+      "name": "Scrafty-Mega",
+      "baseSpecies": "Scrafty",
+      "forme": "Mega",
+      "types": [
+        "Dark",
+        "Fighting"
+      ],
+      "baseStats": {
+        "hp": 65,
+        "atk": 130,
+        "def": 135,
+        "spa": 55,
+        "spd": 135,
+        "spe": 68
+      },
+      "abilities": {
+        "0": "Intimidate"
+      },
+      "heightm": 1.1,
+      "weightkg": 31,
+      "color": "Red",
+      "eggGroups": [
+        "Field",
+        "Dragon"
+      ],
+      "requiredItem": "Scraftinite",
+      "gen": 9,
+      "formeName": "Mega Scrafty"
+    }
+  ]
+}

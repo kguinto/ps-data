@@ -1,0 +1,13 @@
+{
+  "id": "sniper",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {},
+      "name": "Sniper",
+      "rating": 2,
+      "num": 97,
+      "shortDesc": "If this Pokemon strikes with a critical hit, the damage is multiplied by 1.5."
+    }
+  ]
+}

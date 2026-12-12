@@ -1,0 +1,36 @@
+{
+  "id": "palafinhero",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 964,
+      "name": "Palafin-Hero",
+      "baseSpecies": "Palafin",
+      "forme": "Hero",
+      "types": [
+        "Water"
+      ],
+      "baseStats": {
+        "hp": 100,
+        "atk": 160,
+        "def": 97,
+        "spa": 106,
+        "spd": 87,
+        "spe": 100
+      },
+      "abilities": {
+        "0": "Zero to Hero"
+      },
+      "heightm": 1.8,
+      "weightkg": 97.4,
+      "color": "Blue",
+      "eggGroups": [
+        "Field",
+        "Water 2"
+      ],
+      "requiredAbility": "Zero to Hero",
+      "battleOnly": "Palafin",
+      "formeName": "Hero Form"
+    }
+  ]
+}

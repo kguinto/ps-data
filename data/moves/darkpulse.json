@@ -1,0 +1,31 @@
+{
+  "id": "darkpulse",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 399,
+      "accuracy": 100,
+      "basePower": 80,
+      "category": "Special",
+      "name": "Dark Pulse",
+      "pp": 15,
+      "priority": 0,
+      "flags": {
+        "protect": 1,
+        "mirror": 1,
+        "distance": 1,
+        "metronome": 1,
+        "pulse": 1
+      },
+      "secondary": {
+        "chance": 20,
+        "volatileStatus": "flinch"
+      },
+      "target": "any",
+      "type": "Dark",
+      "contestType": "Cool",
+      "desc": "Has a 20% chance to make the target flinch.",
+      "shortDesc": "20% chance to make the target flinch."
+    }
+  ]
+}

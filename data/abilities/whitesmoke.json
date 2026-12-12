@@ -1,0 +1,15 @@
+{
+  "id": "whitesmoke",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {
+        "breakable": 1
+      },
+      "name": "White Smoke",
+      "rating": 2,
+      "num": 73,
+      "shortDesc": "Prevents other Pokemon from lowering this Pokemon's stat stages."
+    }
+  ]
+}

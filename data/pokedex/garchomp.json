@@ -1,0 +1,44 @@
+{
+  "id": "garchomp",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 445,
+      "name": "Garchomp",
+      "types": [
+        "Dragon",
+        "Ground"
+      ],
+      "baseStats": {
+        "hp": 108,
+        "atk": 130,
+        "def": 95,
+        "spa": 80,
+        "spd": 85,
+        "spe": 102
+      },
+      "abilities": {
+        "0": "Sand Veil",
+        "H": "Rough Skin"
+      },
+      "heightm": 1.9,
+      "weightkg": 95,
+      "color": "Blue",
+      "prevo": "Gabite",
+      "evoLevel": 48,
+      "eggGroups": [
+        "Monster",
+        "Dragon"
+      ],
+      "otherFormes": [
+        "Garchomp-Mega",
+        "Garchomp-Mega-Z"
+      ],
+      "formeOrder": [
+        "Garchomp",
+        "Garchomp-Mega",
+        "Garchomp-Mega-Z"
+      ]
+    }
+  ]
+}

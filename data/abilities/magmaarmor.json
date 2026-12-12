@@ -1,0 +1,15 @@
+{
+  "id": "magmaarmor",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {
+        "breakable": 1
+      },
+      "name": "Magma Armor",
+      "rating": 0.5,
+      "num": 40,
+      "shortDesc": "This Pokemon cannot be frozen. Gaining this Ability while frozen cures it."
+    }
+  ]
+}

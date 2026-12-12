@@ -1,0 +1,45 @@
+{
+  "id": "sinistcha",
+  "versions": [
+    {
+      "patches": "*",
+      "moves": [
+        "calmmind",
+        "curse",
+        "endure",
+        "energyball",
+        "foulplay",
+        "gigadrain",
+        "grassyterrain",
+        "hex",
+        "hyperbeam",
+        "imprison",
+        "irondefense",
+        "leafstorm",
+        "lifedew",
+        "matchagotcha",
+        "memento",
+        "nastyplot",
+        "nightshade",
+        "painsplit",
+        "phantomforce",
+        "poltergeist",
+        "protect",
+        "psychup",
+        "ragepowder",
+        "reflect",
+        "rest",
+        "scald",
+        "shadowball",
+        "sleeptalk",
+        "solarbeam",
+        "spite",
+        "strengthsap",
+        "stunspore",
+        "substitute",
+        "trickroom",
+        "uproar"
+      ]
+    }
+  ]
+}

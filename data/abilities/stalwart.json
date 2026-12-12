@@ -1,0 +1,15 @@
+{
+  "id": "stalwart",
+  "versions": [
+    {
+      "patches": "*",
+      "onModifyMovePriority": 1,
+      "flags": {},
+      "name": "Stalwart",
+      "rating": 0,
+      "num": 242,
+      "desc": "This Pokemon's moves ignore substitutes and cannot be redirected to a different target by any effect.",
+      "shortDesc": "This Pokemon's moves ignore substitutes and cannot be redirected by any effect."
+    }
+  ]
+}

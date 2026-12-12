@@ -1,0 +1,31 @@
+{
+  "id": "waterpulse",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 352,
+      "accuracy": 100,
+      "basePower": 60,
+      "category": "Special",
+      "name": "Water Pulse",
+      "pp": 20,
+      "priority": 0,
+      "flags": {
+        "protect": 1,
+        "mirror": 1,
+        "distance": 1,
+        "metronome": 1,
+        "pulse": 1
+      },
+      "secondary": {
+        "chance": 20,
+        "volatileStatus": "confusion"
+      },
+      "target": "any",
+      "type": "Water",
+      "contestType": "Beautiful",
+      "desc": "Has a 20% chance to confuse the target.",
+      "shortDesc": "20% chance to confuse the target."
+    }
+  ]
+}

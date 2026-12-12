@@ -1,0 +1,19 @@
+{
+  "id": "crabominite",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Crabominite",
+      "spritenum": 507,
+      "megaStone": {
+        "Crabominable": "Crabominable-Mega"
+      },
+      "itemUser": [
+        "Crabominable"
+      ],
+      "num": 2644,
+      "gen": 9,
+      "shortDesc": "If held by a Crabominable, this item allows it to Mega Evolve in battle."
+    }
+  ]
+}

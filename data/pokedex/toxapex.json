@@ -1,0 +1,35 @@
+{
+  "id": "toxapex",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 748,
+      "name": "Toxapex",
+      "types": [
+        "Poison",
+        "Water"
+      ],
+      "baseStats": {
+        "hp": 50,
+        "atk": 63,
+        "def": 152,
+        "spa": 53,
+        "spd": 142,
+        "spe": 35
+      },
+      "abilities": {
+        "0": "Merciless",
+        "1": "Limber",
+        "H": "Regenerator"
+      },
+      "heightm": 0.7,
+      "weightkg": 14.5,
+      "color": "Blue",
+      "prevo": "Mareanie",
+      "evoLevel": 38,
+      "eggGroups": [
+        "Water 1"
+      ]
+    }
+  ]
+}

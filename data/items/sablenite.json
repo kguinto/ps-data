@@ -1,0 +1,19 @@
+{
+  "id": "sablenite",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Sablenite",
+      "spritenum": 614,
+      "megaStone": {
+        "Sableye": "Sableye-Mega"
+      },
+      "itemUser": [
+        "Sableye"
+      ],
+      "num": 754,
+      "gen": 6,
+      "shortDesc": "If held by a Sableye, this item allows it to Mega Evolve in battle."
+    }
+  ]
+}

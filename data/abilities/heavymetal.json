@@ -1,0 +1,17 @@
+{
+  "id": "heavymetal",
+  "versions": [
+    {
+      "patches": "*",
+      "onModifyWeightPriority": 1,
+      "flags": {
+        "breakable": 1
+      },
+      "name": "Heavy Metal",
+      "rating": 0,
+      "num": 134,
+      "desc": "This Pokemon's weight is doubled. This effect is calculated after the effect of Autotomize, and before the effect of Float Stone.",
+      "shortDesc": "This Pokemon's weight is doubled."
+    }
+  ]
+}

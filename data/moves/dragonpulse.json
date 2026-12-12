@@ -1,0 +1,26 @@
+{
+  "id": "dragonpulse",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 406,
+      "accuracy": 100,
+      "basePower": 85,
+      "category": "Special",
+      "name": "Dragon Pulse",
+      "pp": 10,
+      "priority": 0,
+      "flags": {
+        "protect": 1,
+        "mirror": 1,
+        "distance": 1,
+        "metronome": 1,
+        "pulse": 1
+      },
+      "target": "any",
+      "type": "Dragon",
+      "contestType": "Beautiful",
+      "shortDesc": "No additional effect."
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "barbaraclemega",
+  "versions": [
+    {
+      "patches": "<2026.6.17",
+      "num": 689,
+      "name": "Barbaracle-Mega",
+      "baseSpecies": "Barbaracle",
+      "forme": "Mega",
+      "types": [
+        "Rock",
+        "Fighting"
+      ],
+      "baseStats": {
+        "hp": 72,
+        "atk": 140,
+        "def": 130,
+        "spa": 64,
+        "spd": 106,
+        "spe": 88
+      },
+      "abilities": {
+        "0": "Tough Claws",
+        "1": "Sniper",
+        "H": "Pickpocket"
+      },
+      "heightm": 2.2,
+      "weightkg": 100,
+      "color": "Brown",
+      "eggGroups": [
+        "Water 3"
+      ],
+      "requiredItem": "Barbaracite",
+      "gen": 9,
+      "formeName": "Mega Barbaracle"
+    },
+    {
+      "patches": ">=2026.6.17",
+      "num": 689,
+      "name": "Barbaracle-Mega",
+      "baseSpecies": "Barbaracle",
+      "forme": "Mega",
+      "types": [
+        "Rock",
+        "Fighting"
+      ],
+      "baseStats": {
+        "hp": 72,
+        "atk": 140,
+        "def": 130,
+        "spa": 64,
+        "spd": 106,
+        "spe": 88
+      },
+      "abilities": {
+        "0": "Tough Claws"
+      },
+      "heightm": 2.2,
+      "weightkg": 100,
+      "color": "Brown",
+      "eggGroups": [
+        "Water 3"
+      ],
+      "requiredItem": "Barbaracite",
+      "gen": 9,
+      "formeName": "Mega Barbaracle"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "scovillainite",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Scovillainite",
+      "spritenum": 511,
+      "megaStone": {
+        "Scovillain": "Scovillain-Mega"
+      },
+      "itemUser": [
+        "Scovillain"
+      ],
+      "num": 2647,
+      "gen": 9,
+      "shortDesc": "If held by a Scovillain, this item allows it to Mega Evolve in battle."
+    }
+  ]
+}

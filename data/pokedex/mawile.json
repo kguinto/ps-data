@@ -1,0 +1,41 @@
+{
+  "id": "mawile",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 303,
+      "name": "Mawile",
+      "types": [
+        "Steel",
+        "Fairy"
+      ],
+      "baseStats": {
+        "hp": 50,
+        "atk": 85,
+        "def": 85,
+        "spa": 55,
+        "spd": 55,
+        "spe": 50
+      },
+      "abilities": {
+        "0": "Hyper Cutter",
+        "1": "Intimidate",
+        "H": "Sheer Force"
+      },
+      "heightm": 0.6,
+      "weightkg": 11.5,
+      "color": "Black",
+      "eggGroups": [
+        "Field",
+        "Fairy"
+      ],
+      "otherFormes": [
+        "Mawile-Mega"
+      ],
+      "formeOrder": [
+        "Mawile",
+        "Mawile-Mega"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "tintedlens",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {},
+      "name": "Tinted Lens",
+      "rating": 4,
+      "num": 110,
+      "shortDesc": "This Pokemon's attacks that are not very effective on a target deal double damage."
+    }
+  ]
+}

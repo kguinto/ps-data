@@ -1,0 +1,17 @@
+{
+  "id": "overcoat",
+  "versions": [
+    {
+      "patches": "*",
+      "onTryHitPriority": 1,
+      "flags": {
+        "breakable": 1
+      },
+      "name": "Overcoat",
+      "rating": 2,
+      "num": 142,
+      "desc": "This Pokemon is immune to powder moves, damage from Sandstorm, and the effects of Rage Powder and the Effect Spore Ability.",
+      "shortDesc": "This Pokemon is immune to powder moves, Sandstorm damage, and Effect Spore."
+    }
+  ]
+}

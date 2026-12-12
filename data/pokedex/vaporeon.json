@@ -1,0 +1,38 @@
+{
+  "id": "vaporeon",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 134,
+      "name": "Vaporeon",
+      "types": [
+        "Water"
+      ],
+      "genderRatio": {
+        "M": 0.875,
+        "F": 0.125
+      },
+      "baseStats": {
+        "hp": 130,
+        "atk": 65,
+        "def": 60,
+        "spa": 110,
+        "spd": 95,
+        "spe": 65
+      },
+      "abilities": {
+        "0": "Water Absorb",
+        "H": "Hydration"
+      },
+      "heightm": 1,
+      "weightkg": 29,
+      "color": "Blue",
+      "prevo": "Eevee",
+      "evoType": "useItem",
+      "evoItem": "Water Stone",
+      "eggGroups": [
+        "Field"
+      ]
+    }
+  ]
+}

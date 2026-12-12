@@ -1,0 +1,19 @@
+{
+  "id": "drampanite",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Drampanite",
+      "spritenum": 569,
+      "megaStone": {
+        "Drampa": "Drampa-Mega"
+      },
+      "itemUser": [
+        "Drampa"
+      ],
+      "num": 2585,
+      "gen": 9,
+      "shortDesc": "If held by a Drampa, this item allows it to Mega Evolve in battle."
+    }
+  ]
+}

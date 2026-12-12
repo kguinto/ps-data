@@ -1,0 +1,40 @@
+{
+  "id": "charizardmegay",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 6,
+      "name": "Charizard-Mega-Y",
+      "baseSpecies": "Charizard",
+      "forme": "Mega-Y",
+      "types": [
+        "Fire",
+        "Flying"
+      ],
+      "genderRatio": {
+        "M": 0.875,
+        "F": 0.125
+      },
+      "baseStats": {
+        "hp": 78,
+        "atk": 104,
+        "def": 78,
+        "spa": 159,
+        "spd": 115,
+        "spe": 100
+      },
+      "abilities": {
+        "0": "Drought"
+      },
+      "heightm": 1.7,
+      "weightkg": 100.5,
+      "color": "Red",
+      "eggGroups": [
+        "Monster",
+        "Dragon"
+      ],
+      "requiredItem": "Charizardite Y",
+      "formeName": "Mega Charizard Y"
+    }
+  ]
+}

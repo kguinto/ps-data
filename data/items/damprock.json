@@ -1,0 +1,16 @@
+{
+  "id": "damprock",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Damp Rock",
+      "spritenum": 88,
+      "fling": {
+        "basePower": 60
+      },
+      "num": 285,
+      "gen": 4,
+      "shortDesc": "Holder's use of Rain Dance lasts 8 turns instead of 5."
+    }
+  ]
+}

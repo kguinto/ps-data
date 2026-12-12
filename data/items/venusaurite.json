@@ -1,0 +1,19 @@
+{
+  "id": "venusaurite",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Venusaurite",
+      "spritenum": 608,
+      "megaStone": {
+        "Venusaur": "Venusaur-Mega"
+      },
+      "itemUser": [
+        "Venusaur"
+      ],
+      "num": 659,
+      "gen": 6,
+      "shortDesc": "If held by a Venusaur, this item allows it to Mega Evolve in battle."
+    }
+  ]
+}

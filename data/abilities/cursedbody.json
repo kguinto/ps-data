@@ -1,0 +1,14 @@
+{
+  "id": "cursedbody",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {},
+      "name": "Cursed Body",
+      "rating": 2,
+      "num": 130,
+      "desc": "If this Pokemon is hit by an attack, there is a 30% chance that move gets disabled unless one of the attacker's moves is already disabled.",
+      "shortDesc": "If this Pokemon is hit by an attack, there is a 30% chance that move gets disabled."
+    }
+  ]
+}

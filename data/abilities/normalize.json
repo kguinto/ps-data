@@ -1,0 +1,16 @@
+{
+  "id": "normalize",
+  "versions": [
+    {
+      "patches": "*",
+      "onModifyTypePriority": 1,
+      "onBasePowerPriority": 23,
+      "flags": {},
+      "name": "Normalize",
+      "rating": 0,
+      "num": 96,
+      "desc": "This Pokemon's moves are changed to be Normal type and have their power multiplied by 1.2. This effect comes before other effects that change a move's type.",
+      "shortDesc": "This Pokemon's moves are changed to be Normal type and have 1.2× power."
+    }
+  ]
+}

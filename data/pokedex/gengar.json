@@ -1,0 +1,41 @@
+{
+  "id": "gengar",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 94,
+      "name": "Gengar",
+      "types": [
+        "Ghost",
+        "Poison"
+      ],
+      "baseStats": {
+        "hp": 60,
+        "atk": 65,
+        "def": 60,
+        "spa": 130,
+        "spd": 75,
+        "spe": 110
+      },
+      "abilities": {
+        "0": "Cursed Body"
+      },
+      "heightm": 1.5,
+      "weightkg": 40.5,
+      "color": "Purple",
+      "prevo": "Haunter",
+      "evoType": "trade",
+      "eggGroups": [
+        "Amorphous"
+      ],
+      "otherFormes": [
+        "Gengar-Mega"
+      ],
+      "formeOrder": [
+        "Gengar",
+        "Gengar-Mega"
+      ],
+      "canGigantamax": "G-Max Terror"
+    }
+  ]
+}

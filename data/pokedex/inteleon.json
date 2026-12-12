@@ -1,0 +1,39 @@
+{
+  "id": "inteleon",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 818,
+      "name": "Inteleon",
+      "types": [
+        "Water"
+      ],
+      "genderRatio": {
+        "M": 0.875,
+        "F": 0.125
+      },
+      "baseStats": {
+        "hp": 70,
+        "atk": 85,
+        "def": 65,
+        "spa": 125,
+        "spd": 65,
+        "spe": 120
+      },
+      "abilities": {
+        "0": "Torrent",
+        "H": "Sniper"
+      },
+      "heightm": 1.9,
+      "weightkg": 45.2,
+      "color": "Blue",
+      "prevo": "Drizzile",
+      "evoLevel": 35,
+      "eggGroups": [
+        "Water 1",
+        "Field"
+      ],
+      "canGigantamax": "G-Max Hydrosnipe"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "infiltrator",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {},
+      "name": "Infiltrator",
+      "rating": 2.5,
+      "num": 151,
+      "desc": "This Pokemon's moves ignore substitutes and the opposing side's Reflect, Light Screen, Safeguard, Mist, and Aurora Veil.",
+      "shortDesc": "Moves ignore substitutes and foe's Reflect/Light Screen/Safeguard/Mist/Aurora Veil."
+    }
+  ]
+}

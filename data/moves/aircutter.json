@@ -1,0 +1,28 @@
+{
+  "id": "aircutter",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 314,
+      "accuracy": 95,
+      "basePower": 60,
+      "category": "Special",
+      "name": "Air Cutter",
+      "pp": 20,
+      "priority": 0,
+      "flags": {
+        "protect": 1,
+        "mirror": 1,
+        "metronome": 1,
+        "slicing": 1,
+        "wind": 1
+      },
+      "critRatio": 2,
+      "target": "allAdjacentFoes",
+      "type": "Flying",
+      "contestType": "Cool",
+      "desc": "Has a higher chance for a critical hit.",
+      "shortDesc": "High critical hit ratio. Hits adjacent foes."
+    }
+  ]
+}

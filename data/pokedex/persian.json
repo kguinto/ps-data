@@ -1,0 +1,41 @@
+{
+  "id": "persian",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 53,
+      "name": "Persian",
+      "types": [
+        "Normal"
+      ],
+      "baseStats": {
+        "hp": 65,
+        "atk": 70,
+        "def": 60,
+        "spa": 65,
+        "spd": 65,
+        "spe": 115
+      },
+      "abilities": {
+        "0": "Limber",
+        "1": "Technician",
+        "H": "Unnerve"
+      },
+      "heightm": 1,
+      "weightkg": 32,
+      "color": "Yellow",
+      "prevo": "Meowth",
+      "evoLevel": 28,
+      "eggGroups": [
+        "Field"
+      ],
+      "otherFormes": [
+        "Persian-Alola"
+      ],
+      "formeOrder": [
+        "Persian",
+        "Persian-Alola"
+      ]
+    }
+  ]
+}

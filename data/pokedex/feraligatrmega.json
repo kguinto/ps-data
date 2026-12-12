@@ -1,0 +1,41 @@
+{
+  "id": "feraligatrmega",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 160,
+      "name": "Feraligatr-Mega",
+      "baseSpecies": "Feraligatr",
+      "forme": "Mega",
+      "types": [
+        "Water",
+        "Dragon"
+      ],
+      "genderRatio": {
+        "M": 0.875,
+        "F": 0.125
+      },
+      "baseStats": {
+        "hp": 85,
+        "atk": 160,
+        "def": 125,
+        "spa": 89,
+        "spd": 93,
+        "spe": 78
+      },
+      "abilities": {
+        "0": "Dragonize"
+      },
+      "heightm": 2.3,
+      "weightkg": 108.8,
+      "color": "Blue",
+      "eggGroups": [
+        "Monster",
+        "Water 1"
+      ],
+      "requiredItem": "Feraligite",
+      "gen": 9,
+      "formeName": "Mega Feraligatr"
+    }
+  ]
+}

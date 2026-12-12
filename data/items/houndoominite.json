@@ -1,0 +1,19 @@
+{
+  "id": "houndoominite",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Houndoominite",
+      "spritenum": 591,
+      "megaStone": {
+        "Houndoom": "Houndoom-Mega"
+      },
+      "itemUser": [
+        "Houndoom"
+      ],
+      "num": 666,
+      "gen": 6,
+      "shortDesc": "If held by a Houndoom, this item allows it to Mega Evolve in battle."
+    }
+  ]
+}

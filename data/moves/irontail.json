@@ -1,0 +1,32 @@
+{
+  "id": "irontail",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 231,
+      "accuracy": 75,
+      "basePower": 100,
+      "category": "Physical",
+      "name": "Iron Tail",
+      "pp": 15,
+      "priority": 0,
+      "flags": {
+        "contact": 1,
+        "protect": 1,
+        "mirror": 1,
+        "metronome": 1
+      },
+      "secondary": {
+        "chance": 30,
+        "boosts": {
+          "def": -1
+        }
+      },
+      "target": "normal",
+      "type": "Steel",
+      "contestType": "Cool",
+      "desc": "Has a 30% chance to lower the target's Defense by 1 stage.",
+      "shortDesc": "30% chance to lower the target's Defense by 1."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "oblivious",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {
+        "breakable": 1
+      },
+      "name": "Oblivious",
+      "rating": 1.5,
+      "num": 12,
+      "desc": "This Pokemon cannot be infatuated or taunted. Gaining this Ability while infatuated or taunted cures it. This Pokemon is immune to the effect of the Intimidate Ability.",
+      "shortDesc": "This Pokemon cannot be infatuated or taunted. Immune to Intimidate."
+    }
+  ]
+}

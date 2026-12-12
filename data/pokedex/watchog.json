@@ -1,0 +1,34 @@
+{
+  "id": "watchog",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 505,
+      "name": "Watchog",
+      "types": [
+        "Normal"
+      ],
+      "baseStats": {
+        "hp": 60,
+        "atk": 85,
+        "def": 69,
+        "spa": 60,
+        "spd": 69,
+        "spe": 77
+      },
+      "abilities": {
+        "0": "Illuminate",
+        "1": "Keen Eye",
+        "H": "Analytic"
+      },
+      "heightm": 1.1,
+      "weightkg": 27,
+      "color": "Brown",
+      "prevo": "Patrat",
+      "evoLevel": 20,
+      "eggGroups": [
+        "Field"
+      ]
+    }
+  ]
+}

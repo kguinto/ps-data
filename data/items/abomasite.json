@@ -1,0 +1,19 @@
+{
+  "id": "abomasite",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Abomasite",
+      "spritenum": 575,
+      "megaStone": {
+        "Abomasnow": "Abomasnow-Mega"
+      },
+      "itemUser": [
+        "Abomasnow"
+      ],
+      "num": 674,
+      "gen": 6,
+      "shortDesc": "If held by an Abomasnow, this item allows it to Mega Evolve in battle."
+    }
+  ]
+}

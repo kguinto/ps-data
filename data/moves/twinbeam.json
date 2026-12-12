@@ -1,0 +1,25 @@
+{
+  "id": "twinbeam",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 888,
+      "accuracy": 100,
+      "basePower": 40,
+      "category": "Special",
+      "name": "Twin Beam",
+      "pp": 10,
+      "priority": 0,
+      "flags": {
+        "protect": 1,
+        "mirror": 1
+      },
+      "multihit": 2,
+      "target": "normal",
+      "type": "Psychic",
+      "contestType": "Cool",
+      "desc": "Hits twice. If the first hit breaks the target's substitute, it will take damage for the second hit.",
+      "shortDesc": "Hits 2 times in one turn."
+    }
+  ]
+}

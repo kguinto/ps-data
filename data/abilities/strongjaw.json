@@ -1,0 +1,15 @@
+{
+  "id": "strongjaw",
+  "versions": [
+    {
+      "patches": "*",
+      "onBasePowerPriority": 19,
+      "flags": {},
+      "name": "Strong Jaw",
+      "rating": 3.5,
+      "num": 173,
+      "desc": "This Pokemon's bite-based attacks have their power multiplied by 1.5.",
+      "shortDesc": "This Pokemon's bite-based attacks have 1.5× power. Bug Bite is not boosted."
+    }
+  ]
+}

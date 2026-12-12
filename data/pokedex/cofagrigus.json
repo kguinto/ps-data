@@ -1,0 +1,33 @@
+{
+  "id": "cofagrigus",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 563,
+      "name": "Cofagrigus",
+      "types": [
+        "Ghost"
+      ],
+      "baseStats": {
+        "hp": 58,
+        "atk": 50,
+        "def": 145,
+        "spa": 95,
+        "spd": 105,
+        "spe": 30
+      },
+      "abilities": {
+        "0": "Mummy"
+      },
+      "heightm": 1.7,
+      "weightkg": 76.5,
+      "color": "Yellow",
+      "prevo": "Yamask",
+      "evoLevel": 34,
+      "eggGroups": [
+        "Mineral",
+        "Amorphous"
+      ]
+    }
+  ]
+}

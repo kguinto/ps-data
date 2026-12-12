@@ -1,0 +1,46 @@
+{
+  "id": "basculegion",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 902,
+      "name": "Basculegion",
+      "baseForme": "M",
+      "types": [
+        "Water",
+        "Ghost"
+      ],
+      "gender": "M",
+      "baseStats": {
+        "hp": 120,
+        "atk": 112,
+        "def": 65,
+        "spa": 80,
+        "spd": 75,
+        "spe": 78
+      },
+      "abilities": {
+        "0": "Swift Swim",
+        "1": "Adaptability",
+        "H": "Mold Breaker"
+      },
+      "heightm": 3,
+      "weightkg": 110,
+      "color": "Green",
+      "prevo": "Basculin-White-Striped",
+      "evoType": "other",
+      "evoCondition": "Receive 294+ recoil without fainting",
+      "eggGroups": [
+        "Water 2"
+      ],
+      "otherFormes": [
+        "Basculegion-F"
+      ],
+      "formeOrder": [
+        "Basculegion",
+        "Basculegion-F"
+      ],
+      "formeName": "Male"
+    }
+  ]
+}

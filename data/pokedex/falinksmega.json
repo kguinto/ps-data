@@ -1,0 +1,70 @@
+{
+  "id": "falinksmega",
+  "versions": [
+    {
+      "patches": "<2026.6.17",
+      "num": 870,
+      "name": "Falinks-Mega",
+      "baseSpecies": "Falinks",
+      "forme": "Mega",
+      "types": [
+        "Fighting"
+      ],
+      "gender": "N",
+      "baseStats": {
+        "hp": 65,
+        "atk": 135,
+        "def": 135,
+        "spa": 70,
+        "spd": 65,
+        "spe": 100
+      },
+      "abilities": {
+        "0": "Battle Armor",
+        "H": "Defiant"
+      },
+      "heightm": 1.6,
+      "weightkg": 99,
+      "color": "Yellow",
+      "eggGroups": [
+        "Fairy",
+        "Mineral"
+      ],
+      "requiredItem": "Falinksite",
+      "gen": 9,
+      "formeName": "Mega Falinks"
+    },
+    {
+      "patches": ">=2026.6.17",
+      "num": 870,
+      "name": "Falinks-Mega",
+      "baseSpecies": "Falinks",
+      "forme": "Mega",
+      "types": [
+        "Fighting"
+      ],
+      "gender": "N",
+      "baseStats": {
+        "hp": 65,
+        "atk": 135,
+        "def": 135,
+        "spa": 70,
+        "spd": 65,
+        "spe": 100
+      },
+      "abilities": {
+        "0": "Defiant"
+      },
+      "heightm": 1.6,
+      "weightkg": 99,
+      "color": "Yellow",
+      "eggGroups": [
+        "Fairy",
+        "Mineral"
+      ],
+      "requiredItem": "Falinksite",
+      "gen": 9,
+      "formeName": "Mega Falinks"
+    }
+  ]
+}

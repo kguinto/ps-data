@@ -1,0 +1,13 @@
+{
+  "id": "electricsurge",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {},
+      "name": "Electric Surge",
+      "rating": 4,
+      "num": 226,
+      "shortDesc": "On switch-in, this Pokemon summons Electric Terrain."
+    }
+  ]
+}

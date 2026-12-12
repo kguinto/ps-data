@@ -1,0 +1,45 @@
+{
+  "id": "emboar",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 500,
+      "name": "Emboar",
+      "types": [
+        "Fire",
+        "Fighting"
+      ],
+      "genderRatio": {
+        "M": 0.875,
+        "F": 0.125
+      },
+      "baseStats": {
+        "hp": 110,
+        "atk": 123,
+        "def": 65,
+        "spa": 100,
+        "spd": 65,
+        "spe": 65
+      },
+      "abilities": {
+        "0": "Blaze",
+        "H": "Reckless"
+      },
+      "heightm": 1.6,
+      "weightkg": 150,
+      "color": "Red",
+      "prevo": "Pignite",
+      "evoLevel": 36,
+      "eggGroups": [
+        "Field"
+      ],
+      "otherFormes": [
+        "Emboar-Mega"
+      ],
+      "formeOrder": [
+        "Emboar",
+        "Emboar-Mega"
+      ]
+    }
+  ]
+}

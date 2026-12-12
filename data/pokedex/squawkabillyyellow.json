@@ -1,0 +1,36 @@
+{
+  "id": "squawkabillyyellow",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 931,
+      "name": "Squawkabilly-Yellow",
+      "baseSpecies": "Squawkabilly",
+      "forme": "Yellow",
+      "types": [
+        "Normal",
+        "Flying"
+      ],
+      "baseStats": {
+        "hp": 82,
+        "atk": 96,
+        "def": 51,
+        "spa": 45,
+        "spd": 51,
+        "spe": 92
+      },
+      "abilities": {
+        "0": "Intimidate",
+        "1": "Hustle",
+        "H": "Sheer Force"
+      },
+      "heightm": 0.6,
+      "weightkg": 2.4,
+      "color": "Yellow",
+      "eggGroups": [
+        "Flying"
+      ],
+      "formeName": "Yellow Plumage"
+    }
+  ]
+}

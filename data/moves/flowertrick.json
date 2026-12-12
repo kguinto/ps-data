@@ -1,0 +1,25 @@
+{
+  "id": "flowertrick",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 870,
+      "accuracy": true,
+      "basePower": 70,
+      "category": "Physical",
+      "name": "Flower Trick",
+      "pp": 10,
+      "priority": 0,
+      "flags": {
+        "protect": 1,
+        "mirror": 1,
+        "metronome": 1
+      },
+      "willCrit": true,
+      "target": "normal",
+      "type": "Grass",
+      "desc": "This move is always a critical hit unless the target is under the effect of Lucky Chant or has the Battle Armor or Shell Armor Abilities. This move does not check accuracy.",
+      "shortDesc": "Always results in a critical hit; no accuracy check."
+    }
+  ]
+}

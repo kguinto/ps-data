@@ -1,0 +1,37 @@
+{
+  "id": "gliscor",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 472,
+      "name": "Gliscor",
+      "types": [
+        "Ground",
+        "Flying"
+      ],
+      "baseStats": {
+        "hp": 75,
+        "atk": 95,
+        "def": 125,
+        "spa": 45,
+        "spd": 75,
+        "spe": 95
+      },
+      "abilities": {
+        "0": "Hyper Cutter",
+        "1": "Sand Veil",
+        "H": "Poison Heal"
+      },
+      "heightm": 2,
+      "weightkg": 42.5,
+      "color": "Purple",
+      "prevo": "Gligar",
+      "evoType": "levelHold",
+      "evoItem": "Razor Fang",
+      "evoCondition": "at night",
+      "eggGroups": [
+        "Bug"
+      ]
+    }
+  ]
+}

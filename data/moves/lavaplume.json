@@ -1,0 +1,29 @@
+{
+  "id": "lavaplume",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 436,
+      "accuracy": 100,
+      "basePower": 80,
+      "category": "Special",
+      "name": "Lava Plume",
+      "pp": 15,
+      "priority": 0,
+      "flags": {
+        "protect": 1,
+        "mirror": 1,
+        "metronome": 1
+      },
+      "secondary": {
+        "chance": 30,
+        "status": "brn"
+      },
+      "target": "allAdjacent",
+      "type": "Fire",
+      "contestType": "Tough",
+      "desc": "Has a 30% chance to burn the target.",
+      "shortDesc": "30% chance to burn adjacent Pokemon."
+    }
+  ]
+}

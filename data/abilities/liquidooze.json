@@ -1,0 +1,13 @@
+{
+  "id": "liquidooze",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {},
+      "name": "Liquid Ooze",
+      "rating": 2.5,
+      "num": 64,
+      "shortDesc": "This Pokemon damages those draining HP from it for as much as they would heal."
+    }
+  ]
+}

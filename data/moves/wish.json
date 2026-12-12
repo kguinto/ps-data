@@ -1,0 +1,63 @@
+{
+  "id": "wish",
+  "versions": [
+    {
+      "patches": "<2026.9.9",
+      "num": 273,
+      "accuracy": true,
+      "basePower": 0,
+      "category": "Status",
+      "name": "Wish",
+      "pp": 10,
+      "priority": 0,
+      "flags": {
+        "snatch": 1,
+        "heal": 1,
+        "metronome": 1
+      },
+      "slotCondition": "Wish",
+      "condition": {
+        "onResidualOrder": 4
+      },
+      "target": "self",
+      "type": "Normal",
+      "zMove": {
+        "boost": {
+          "spd": 1
+        }
+      },
+      "contestType": "Cute",
+      "desc": "At the end of the next turn, the Pokemon at the user's position has 1/2 of the user's maximum HP restored to it, rounded down. Fails if this move is already in effect for the user's position.",
+      "shortDesc": "Next turn, 50% of the user's max HP is restored."
+    },
+    {
+      "patches": ">=2026.9.9",
+      "num": 273,
+      "accuracy": true,
+      "basePower": 0,
+      "category": "Status",
+      "name": "Wish",
+      "pp": 5,
+      "priority": 0,
+      "flags": {
+        "snatch": 1,
+        "heal": 1,
+        "metronome": 1
+      },
+      "slotCondition": "Wish",
+      "condition": {
+        "onResidualOrder": 4
+      },
+      "target": "self",
+      "type": "Normal",
+      "zMove": {
+        "boost": {
+          "spd": 1
+        }
+      },
+      "contestType": "Cute",
+      "desc": "At the end of the next turn, the Pokemon at the user's position has 1/2 of the user's maximum HP restored to it, rounded down. Fails if this move is already in effect for the user's position.",
+      "shortDesc": "Next turn, 50% of the user's max HP is restored."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "steelix",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 208,
+      "name": "Steelix",
+      "types": [
+        "Steel",
+        "Ground"
+      ],
+      "baseStats": {
+        "hp": 75,
+        "atk": 85,
+        "def": 200,
+        "spa": 55,
+        "spd": 65,
+        "spe": 30
+      },
+      "abilities": {
+        "0": "Rock Head",
+        "1": "Sturdy",
+        "H": "Sheer Force"
+      },
+      "heightm": 9.2,
+      "weightkg": 400,
+      "color": "Gray",
+      "prevo": "Onix",
+      "evoType": "trade",
+      "evoItem": "Metal Coat",
+      "eggGroups": [
+        "Mineral"
+      ],
+      "otherFormes": [
+        "Steelix-Mega"
+      ],
+      "formeOrder": [
+        "Steelix",
+        "Steelix-Mega"
+      ]
+    }
+  ]
+}

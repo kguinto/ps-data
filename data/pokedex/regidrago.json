@@ -1,0 +1,34 @@
+{
+  "id": "regidrago",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 895,
+      "name": "Regidrago",
+      "types": [
+        "Dragon"
+      ],
+      "gender": "N",
+      "baseStats": {
+        "hp": 200,
+        "atk": 100,
+        "def": 50,
+        "spa": 100,
+        "spd": 50,
+        "spe": 80
+      },
+      "abilities": {
+        "0": "Dragon's Maw"
+      },
+      "heightm": 2.1,
+      "weightkg": 200,
+      "color": "Green",
+      "tags": [
+        "Sub-Legendary"
+      ],
+      "eggGroups": [
+        "Undiscovered"
+      ]
+    }
+  ]
+}

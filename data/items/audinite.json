@@ -1,0 +1,19 @@
+{
+  "id": "audinite",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Audinite",
+      "spritenum": 617,
+      "megaStone": {
+        "Audino": "Audino-Mega"
+      },
+      "itemUser": [
+        "Audino"
+      ],
+      "num": 757,
+      "gen": 6,
+      "shortDesc": "If held by an Audino, this item allows it to Mega Evolve in battle."
+    }
+  ]
+}

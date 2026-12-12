@@ -1,0 +1,14 @@
+{
+  "id": "gluttony",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {},
+      "name": "Gluttony",
+      "rating": 1.5,
+      "num": 82,
+      "desc": "When this Pokemon is holding a Berry that usually activates with 1/4 or less of its maximum HP, it is eaten at 1/2 or less of its maximum HP instead.",
+      "shortDesc": "This Pokemon eats Berries at 1/2 max HP or less instead of their usual 1/4 max HP."
+    }
+  ]
+}

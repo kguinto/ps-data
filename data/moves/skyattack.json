@@ -1,0 +1,34 @@
+{
+  "id": "skyattack",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 143,
+      "accuracy": 90,
+      "basePower": 140,
+      "category": "Physical",
+      "name": "Sky Attack",
+      "pp": 5,
+      "priority": 0,
+      "flags": {
+        "charge": 1,
+        "protect": 1,
+        "mirror": 1,
+        "distance": 1,
+        "metronome": 1,
+        "nosleeptalk": 1,
+        "failinstruct": 1
+      },
+      "critRatio": 2,
+      "secondary": {
+        "chance": 30,
+        "volatileStatus": "flinch"
+      },
+      "target": "any",
+      "type": "Flying",
+      "contestType": "Cool",
+      "desc": "Has a 30% chance to make the target flinch and a higher chance for a critical hit. This attack charges on the first turn and executes on the second. If the user is holding a Power Herb, the move completes in one turn.",
+      "shortDesc": "Charges, then hits turn 2. 30% flinch. High crit."
+    }
+  ]
+}

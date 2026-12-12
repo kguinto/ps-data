@@ -1,0 +1,18 @@
+{
+  "id": "yacheberry",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Yache Berry",
+      "spritenum": 567,
+      "isBerry": true,
+      "naturalGift": {
+        "basePower": 80,
+        "type": "Ice"
+      },
+      "num": 188,
+      "gen": 4,
+      "shortDesc": "Halves damage taken from a supereffective Ice-type attack. Single use."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "sandspit",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {},
+      "name": "Sand Spit",
+      "rating": 1,
+      "num": 245,
+      "shortDesc": "When this Pokemon is hit by an attack, the effect of Sandstorm begins."
+    }
+  ]
+}

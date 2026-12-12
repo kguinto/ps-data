@@ -1,0 +1,16 @@
+{
+  "id": "leafguard",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {
+        "breakable": 1
+      },
+      "name": "Leaf Guard",
+      "rating": 0.5,
+      "num": 102,
+      "desc": "If Sun is active, this Pokemon cannot become affected by a non-volatile status condition or Yawn, and Rest will fail for it. This effect is prevented if this Pokemon is holding a Utility Umbrella.",
+      "shortDesc": "If Sun is active, this Pokemon cannot be statused and Rest will fail for it."
+    }
+  ]
+}

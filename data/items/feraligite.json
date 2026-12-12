@@ -1,0 +1,19 @@
+{
+  "id": "feraligite",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Feraligite",
+      "spritenum": 549,
+      "megaStone": {
+        "Feraligatr": "Feraligatr-Mega"
+      },
+      "itemUser": [
+        "Feraligatr"
+      ],
+      "num": 2564,
+      "gen": 9,
+      "shortDesc": "If held by a Feraligatr, this item allows it to Mega Evolve in battle."
+    }
+  ]
+}

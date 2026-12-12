@@ -1,0 +1,16 @@
+{
+  "id": "terrainextender",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Terrain Extender",
+      "spritenum": 662,
+      "fling": {
+        "basePower": 60
+      },
+      "num": 879,
+      "gen": 7,
+      "shortDesc": "Holder's use of Electric/Grassy/Misty/Psychic Terrain lasts 8 turns instead of 5."
+    }
+  ]
+}

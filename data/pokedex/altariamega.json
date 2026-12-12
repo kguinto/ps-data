@@ -1,0 +1,36 @@
+{
+  "id": "altariamega",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 334,
+      "name": "Altaria-Mega",
+      "baseSpecies": "Altaria",
+      "forme": "Mega",
+      "types": [
+        "Dragon",
+        "Fairy"
+      ],
+      "baseStats": {
+        "hp": 75,
+        "atk": 110,
+        "def": 110,
+        "spa": 110,
+        "spd": 105,
+        "spe": 80
+      },
+      "abilities": {
+        "0": "Pixilate"
+      },
+      "heightm": 1.5,
+      "weightkg": 20.6,
+      "color": "Blue",
+      "eggGroups": [
+        "Flying",
+        "Dragon"
+      ],
+      "requiredItem": "Altarianite",
+      "formeName": "Mega Altaria"
+    }
+  ]
+}

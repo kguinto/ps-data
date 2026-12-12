@@ -1,0 +1,15 @@
+{
+  "id": "ironfist",
+  "versions": [
+    {
+      "patches": "*",
+      "onBasePowerPriority": 23,
+      "flags": {},
+      "name": "Iron Fist",
+      "rating": 3,
+      "num": 89,
+      "desc": "This Pokemon's punch-based attacks have their power multiplied by 1.2.",
+      "shortDesc": "This Pokemon's punch-based attacks have 1.2× power. Sucker Punch is not boosted."
+    }
+  ]
+}

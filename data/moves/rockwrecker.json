@@ -1,0 +1,30 @@
+{
+  "id": "rockwrecker",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 439,
+      "accuracy": 90,
+      "basePower": 150,
+      "category": "Physical",
+      "name": "Rock Wrecker",
+      "pp": 5,
+      "priority": 0,
+      "flags": {
+        "recharge": 1,
+        "protect": 1,
+        "mirror": 1,
+        "metronome": 1,
+        "bullet": 1
+      },
+      "self": {
+        "volatileStatus": "mustrecharge"
+      },
+      "target": "normal",
+      "type": "Rock",
+      "contestType": "Tough",
+      "desc": "If this move is successful, the user must recharge on the following turn and cannot select a move.",
+      "shortDesc": "User cannot move next turn."
+    }
+  ]
+}

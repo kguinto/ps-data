@@ -1,0 +1,14 @@
+{
+  "id": "steamengine",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {},
+      "name": "Steam Engine",
+      "rating": 2,
+      "num": 243,
+      "desc": "This Pokemon's Speed is raised by 6 stages after it is damaged by a Fire- or Water-type move.",
+      "shortDesc": "This Pokemon's Speed is raised by 6 stages after it is damaged by Fire/Water moves."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lycanrocmidnight",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 745,
+      "name": "Lycanroc-Midnight",
+      "baseSpecies": "Lycanroc",
+      "forme": "Midnight",
+      "types": [
+        "Rock"
+      ],
+      "baseStats": {
+        "hp": 85,
+        "atk": 115,
+        "def": 75,
+        "spa": 55,
+        "spd": 75,
+        "spe": 82
+      },
+      "abilities": {
+        "0": "Keen Eye",
+        "1": "Vital Spirit",
+        "H": "No Guard"
+      },
+      "heightm": 1.1,
+      "weightkg": 25,
+      "color": "Red",
+      "prevo": "Rockruff",
+      "evoLevel": 25,
+      "evoCondition": "at night",
+      "eggGroups": [
+        "Field"
+      ],
+      "formeName": "Midnight Form"
+    }
+  ]
+}

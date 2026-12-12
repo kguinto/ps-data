@@ -1,0 +1,17 @@
+{
+  "id": "snowcloak",
+  "versions": [
+    {
+      "patches": "*",
+      "onModifyAccuracyPriority": -1,
+      "flags": {
+        "breakable": 1
+      },
+      "name": "Snow Cloak",
+      "rating": 1.5,
+      "num": 81,
+      "desc": "If Snow is active, the accuracy of moves used against this Pokemon is multiplied by 0.8.",
+      "shortDesc": "If Snow is active, this Pokemon's evasiveness is 1.25×."
+    }
+  ]
+}

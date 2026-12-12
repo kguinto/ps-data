@@ -1,0 +1,11 @@
+{
+  "id": "naive",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Naive",
+      "plus": "spe",
+      "minus": "spd"
+    }
+  ]
+}

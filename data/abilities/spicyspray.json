@@ -1,0 +1,13 @@
+{
+  "id": "spicyspray",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {},
+      "name": "Spicy Spray",
+      "rating": 3,
+      "num": 318,
+      "shortDesc": "If this Pokemon is hit by an attack, the attacker becomes burned."
+    }
+  ]
+}

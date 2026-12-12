@@ -1,0 +1,13 @@
+{
+  "id": "swordofruin",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {},
+      "name": "Sword of Ruin",
+      "rating": 4.5,
+      "num": 285,
+      "shortDesc": "Active Pokemon without this Ability have their Defense multiplied by 0.75."
+    }
+  ]
+}

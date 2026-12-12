@@ -1,0 +1,34 @@
+{
+  "id": "fairylock",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 587,
+      "accuracy": true,
+      "basePower": 0,
+      "category": "Status",
+      "name": "Fairy Lock",
+      "pp": 10,
+      "priority": 0,
+      "flags": {
+        "mirror": 1,
+        "bypasssub": 1,
+        "metronome": 1
+      },
+      "pseudoWeather": "fairylock",
+      "condition": {
+        "duration": 2
+      },
+      "target": "all",
+      "type": "Fairy",
+      "zMove": {
+        "boost": {
+          "def": 1
+        }
+      },
+      "contestType": "Clever",
+      "desc": "Prevents all active Pokemon from switching next turn. A Pokemon can still switch out if it is holding Shed Shell or uses Baton Pass, Flip Turn, Parting Shot, Teleport, U-turn, or Volt Switch. Fails if the effect is already active.",
+      "shortDesc": "Prevents all Pokemon from switching next turn."
+    }
+  ]
+}

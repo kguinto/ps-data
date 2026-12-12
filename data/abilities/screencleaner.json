@@ -1,0 +1,13 @@
+{
+  "id": "screencleaner",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {},
+      "name": "Screen Cleaner",
+      "rating": 2,
+      "num": 251,
+      "shortDesc": "On switch-in, the effects of Aurora Veil, Light Screen, and Reflect end for both sides."
+    }
+  ]
+}

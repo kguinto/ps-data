@@ -1,0 +1,18 @@
+{
+  "id": "sitrusberry",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Sitrus Berry",
+      "spritenum": 448,
+      "isBerry": true,
+      "naturalGift": {
+        "basePower": 80,
+        "type": "Psychic"
+      },
+      "num": 158,
+      "gen": 3,
+      "shortDesc": "Restores 1/4 max HP when at 1/2 max HP or less. Single use."
+    }
+  ]
+}

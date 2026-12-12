@@ -1,0 +1,48 @@
+{
+  "id": "gourgeist",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 711,
+      "name": "Gourgeist",
+      "baseForme": "Average",
+      "types": [
+        "Ghost",
+        "Grass"
+      ],
+      "baseStats": {
+        "hp": 65,
+        "atk": 90,
+        "def": 122,
+        "spa": 58,
+        "spd": 75,
+        "spe": 84
+      },
+      "abilities": {
+        "0": "Pickup",
+        "1": "Frisk",
+        "H": "Insomnia"
+      },
+      "heightm": 0.9,
+      "weightkg": 12.5,
+      "color": "Brown",
+      "prevo": "Pumpkaboo",
+      "evoType": "trade",
+      "eggGroups": [
+        "Amorphous"
+      ],
+      "otherFormes": [
+        "Gourgeist-Small",
+        "Gourgeist-Large",
+        "Gourgeist-Super"
+      ],
+      "formeOrder": [
+        "Gourgeist",
+        "Gourgeist-Small",
+        "Gourgeist-Large",
+        "Gourgeist-Super"
+      ],
+      "formeName": "Medium Variety"
+    }
+  ]
+}

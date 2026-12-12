@@ -1,0 +1,16 @@
+{
+  "id": "owntempo",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {
+        "breakable": 1
+      },
+      "name": "Own Tempo",
+      "rating": 1.5,
+      "num": 20,
+      "desc": "This Pokemon cannot be confused. Gaining this Ability while confused cures it. This Pokemon is immune to the effect of the Intimidate Ability.",
+      "shortDesc": "This Pokemon cannot be confused. Immune to Intimidate."
+    }
+  ]
+}

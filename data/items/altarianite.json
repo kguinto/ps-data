@@ -1,0 +1,19 @@
+{
+  "id": "altarianite",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Altarianite",
+      "spritenum": 615,
+      "megaStone": {
+        "Altaria": "Altaria-Mega"
+      },
+      "itemUser": [
+        "Altaria"
+      ],
+      "num": 755,
+      "gen": 6,
+      "shortDesc": "If held by an Altaria, this item allows it to Mega Evolve in battle."
+    }
+  ]
+}

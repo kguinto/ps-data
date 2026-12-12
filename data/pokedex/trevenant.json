@@ -1,0 +1,36 @@
+{
+  "id": "trevenant",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 709,
+      "name": "Trevenant",
+      "types": [
+        "Ghost",
+        "Grass"
+      ],
+      "baseStats": {
+        "hp": 85,
+        "atk": 110,
+        "def": 76,
+        "spa": 65,
+        "spd": 82,
+        "spe": 56
+      },
+      "abilities": {
+        "0": "Natural Cure",
+        "1": "Frisk",
+        "H": "Harvest"
+      },
+      "heightm": 1.5,
+      "weightkg": 71,
+      "color": "Brown",
+      "prevo": "Phantump",
+      "evoType": "trade",
+      "eggGroups": [
+        "Grass",
+        "Amorphous"
+      ]
+    }
+  ]
+}

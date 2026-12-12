@@ -1,0 +1,46 @@
+{
+  "id": "arcanine",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 59,
+      "name": "Arcanine",
+      "types": [
+        "Fire"
+      ],
+      "genderRatio": {
+        "M": 0.75,
+        "F": 0.25
+      },
+      "baseStats": {
+        "hp": 90,
+        "atk": 110,
+        "def": 80,
+        "spa": 100,
+        "spd": 80,
+        "spe": 95
+      },
+      "abilities": {
+        "0": "Intimidate",
+        "1": "Flash Fire",
+        "H": "Justified"
+      },
+      "heightm": 1.9,
+      "weightkg": 155,
+      "color": "Brown",
+      "prevo": "Growlithe",
+      "evoType": "useItem",
+      "evoItem": "Fire Stone",
+      "eggGroups": [
+        "Field"
+      ],
+      "otherFormes": [
+        "Arcanine-Hisui"
+      ],
+      "formeOrder": [
+        "Arcanine",
+        "Arcanine-Hisui"
+      ]
+    }
+  ]
+}

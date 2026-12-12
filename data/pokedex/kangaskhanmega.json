@@ -1,0 +1,35 @@
+{
+  "id": "kangaskhanmega",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 115,
+      "name": "Kangaskhan-Mega",
+      "baseSpecies": "Kangaskhan",
+      "forme": "Mega",
+      "types": [
+        "Normal"
+      ],
+      "gender": "F",
+      "baseStats": {
+        "hp": 105,
+        "atk": 125,
+        "def": 100,
+        "spa": 60,
+        "spd": 100,
+        "spe": 100
+      },
+      "abilities": {
+        "0": "Parental Bond"
+      },
+      "heightm": 2.2,
+      "weightkg": 100,
+      "color": "Brown",
+      "eggGroups": [
+        "Monster"
+      ],
+      "requiredItem": "Kangaskhanite",
+      "formeName": "Mega Kangaskhan"
+    }
+  ]
+}

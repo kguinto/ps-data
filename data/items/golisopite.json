@@ -1,0 +1,19 @@
+{
+  "id": "golisopite",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Golisopite",
+      "spritenum": 508,
+      "megaStone": {
+        "Golisopod": "Golisopod-Mega"
+      },
+      "itemUser": [
+        "Golisopod"
+      ],
+      "num": 2645,
+      "gen": 9,
+      "shortDesc": "If held by a Golisopod, this item allows it to Mega Evolve in battle."
+    }
+  ]
+}

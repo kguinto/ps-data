@@ -1,0 +1,13 @@
+{
+  "id": "regenerator",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {},
+      "name": "Regenerator",
+      "rating": 4.5,
+      "num": 144,
+      "shortDesc": "This Pokemon restores 1/3 of its maximum HP, rounded down, when it switches out."
+    }
+  ]
+}

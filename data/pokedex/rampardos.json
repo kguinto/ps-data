@@ -1,0 +1,37 @@
+{
+  "id": "rampardos",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 409,
+      "name": "Rampardos",
+      "types": [
+        "Rock"
+      ],
+      "genderRatio": {
+        "M": 0.875,
+        "F": 0.125
+      },
+      "baseStats": {
+        "hp": 97,
+        "atk": 165,
+        "def": 60,
+        "spa": 65,
+        "spd": 50,
+        "spe": 58
+      },
+      "abilities": {
+        "0": "Mold Breaker",
+        "H": "Sheer Force"
+      },
+      "heightm": 1.6,
+      "weightkg": 102.5,
+      "color": "Blue",
+      "prevo": "Cranidos",
+      "evoLevel": 30,
+      "eggGroups": [
+        "Monster"
+      ]
+    }
+  ]
+}

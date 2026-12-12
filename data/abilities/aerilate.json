@@ -1,0 +1,16 @@
+{
+  "id": "aerilate",
+  "versions": [
+    {
+      "patches": "*",
+      "onModifyTypePriority": -1,
+      "onBasePowerPriority": 23,
+      "flags": {},
+      "name": "Aerilate",
+      "rating": 4,
+      "num": 184,
+      "desc": "This Pokemon's Normal-type moves become Flying-type moves and have their power multiplied by 1.2. This effect comes after other effects that change a move's type, but before Ion Deluge and Electrify's effects.",
+      "shortDesc": "This Pokemon's Normal-type moves become Flying type and have 1.2× power."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "ironbarbs",
+  "versions": [
+    {
+      "patches": "*",
+      "onDamagingHitOrder": 1,
+      "flags": {},
+      "name": "Iron Barbs",
+      "rating": 2.5,
+      "num": 160,
+      "desc": "Pokemon making contact with this Pokemon lose 1/8 of their maximum HP, rounded down.",
+      "shortDesc": "Pokemon making contact with this Pokemon lose 1/8 of their max HP."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "tatsugirinite",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Tatsugirinite",
+      "spritenum": 513,
+      "megaStone": {
+        "Tatsugiri": "Tatsugiri-Curly-Mega",
+        "Tatsugiri-Droopy": "Tatsugiri-Droopy-Mega",
+        "Tatsugiri-Stretchy": "Tatsugiri-Stretchy-Mega"
+      },
+      "itemUser": [
+        "Tatsugiri",
+        "Tatsugiri-Droopy",
+        "Tatsugiri-Stretchy"
+      ],
+      "num": 2649,
+      "gen": 9,
+      "shortDesc": "If held by a Tatsugiri, this item allows it to Mega Evolve in battle."
+    }
+  ]
+}

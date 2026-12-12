@@ -1,0 +1,338 @@
+# ps-data
+
+JSON snapshots of the Pokémon Showdown data tables for the Champions format.
+Game data is versioned by **game patch**. Legality is versioned per **VGC
+regulation**, and within a regulation by patch too.
+
+`data/` is laid out for the sync and for reviewing its output, not for
+consumers. Packages built from it (npm, Rust crate, CDN files) are planned but
+don't exist yet. Until they do, `data/` is the only output.
+
+## Output
+
+```
+data/
+  manifest.json                                 # repository, synced commit, per-table sources
+  patches.json                                  # the patch list
+  pokedex/      bulbasaur.json  …               # one file per entity, versioned by patch
+  abilities/    adaptability.json  …
+  moves/        rockslide.json  …
+  items/        abomasite.json  …
+  learnsets/    venusaur.json  …
+  typechart/    fire.json  …
+  natures/      adamant.json  …
+  regulations/
+    M-A.json  M-B.json  M-C.json  M-D.json      # whitelists, one file each
+```
+
+One file per entity means a patch PR lists exactly the entities the patch
+changed, and `git log data/moves/rockslide.json` is that move's patch history.
+
+### Entity files
+
+`data/<table>/<id>.json`:
+
+```json
+{
+  "id": "rockslide",
+  "versions": [
+    { "patches": "<2026.12.2", "accuracy": 90, "secondary": { "chance": 30, "volatileStatus": "flinch" }, "…": "…" },
+    { "patches": ">=2026.12.2", "accuracy": 95, "secondary": { "chance": 20, "volatileStatus": "flinch" }, "…": "…" }
+  ]
+}
+```
+
+- `versions` is always an array, oldest first. Each version says which patches
+  it covers as a semver range (see [Patches](#patches)).
+- Learnset versions hold `moves`, a sorted list of move IDs.
+- `id` is the Showdown ID and the filename. The sync checks that every ID is
+  `[a-z0-9]+` and not a reserved Windows name (`con`, `aux`, `nul`, `com1`…).
+- There is no per-file provenance. That lives in `manifest.json` and
+  `patches.json`.
+
+To find an entity's data in a patch:
+
+```ts
+entry.versions.find((v) => semver.satisfies(patchId, v.patches));
+```
+
+No version means the entity doesn't exist in that patch.
+
+### `manifest.json`
+
+`repository`, the synced `commit`, `reviewedThrough` (see
+[Spotting new patches](#spotting-new-patches)), and per table the source
+`paths` read at the synced commit and the `count` of entity files. The count
+lets anything that reads a table directory check that it found every file.
+
+### Tables
+
+| Table | Base | Mod file (every mod in the chain, if present) | Text | Transform |
+|---|---|---|---|---|
+| `pokedex` | `data/pokedex.ts` | `pokedex.ts` | `data/text/pokedex.ts` | cosmetic-forme stubs dropped, `formeName` added |
+| `abilities` | `data/abilities.ts` | `abilities.ts` | `data/text/abilities.ts` | |
+| `moves` | `data/moves.ts` | `moves.ts` | `data/text/moves.ts` | PP capped at 20, as `champions/scripts.ts` does |
+| `items` | `data/items.ts` | `items.ts` | `data/text/items.ts` | |
+| `learnsets` | none | `learnsets.ts` | | sorted move-ID lists |
+| `typechart` | `data/typechart.ts` | `typechart.ts` | | `damageTaken` limited to real types (0 neutral, 1 weak, 2 resist, 3 immune) |
+| `natures` | `data/natures.ts` | `natures.ts` | | |
+
+The tables are read for the `champions` mod. A mod file that doesn't exist
+today (the champions mod has no `pokedex.ts`) is picked up as soon as one
+appears.
+
+Handler functions are dropped when serialising, so changes that live only in
+code (the stat formula in `scripts.ts`, status handlers in `conditions.ts`, an
+ability's handler) leave no trace in the tables. `patches.json` lists every
+file a patch touched, and the sync prints the ones the tables can't see.
+
+## Patches
+
+A patch's id is the UTC date of its first commit, as `YYYY.M.D` with no
+leading zeros: `2026.4.11`, `2026.6.17`, `2026.9.9`, `2026.12.2`. That's valid
+semver, so ids sort and compare with any semver library.
+
+`patches.json` lists them oldest first:
+
+```json
+{ "id": "2026.12.2", "version": "1.3.0",
+  "commits": ["273d6e767…", "d5a4a8f1e…"],
+  "title": "Implement Champions v1.3.0 data",
+  "regulations": ["M-C", "M-D"],
+  "files": ["…"] }
+```
+
+- `version` is the game version when a commit message states one (`v1.3.0`,
+  `1.1.0`), otherwise null.
+- `title` is the first line of the first commit.
+- `regulations` are those whose format runs on the `champions` mod at the
+  patch's last commit (the parent of the next patch's first commit, or the
+  synced commit).
+- `files` is every file the patch's commits touched.
+
+### Ranges
+
+| Covers | Range |
+|---|---|
+| every patch | `*` |
+| the first patch through patch *k* | `<` id of patch *k+1* |
+| patch *k* through the newest | `>=k` |
+| patch *j* through patch *k* | `>=j <` id of patch *k+1* |
+| more than one run (shouldn't happen; the sync warns) | runs joined with ` \|\| ` |
+
+Upper bounds use the next patch's id, never the last covered one, so a patch
+nobody recorded still falls in the right range. The newest patch's range stays
+open, so adding a patch rewrites only the entities it changes. A patch released
+after the last sync is covered by `>=newest` until the next sync.
+
+Versions are split on everything except `isNonstandard`, `desc` and
+`shortDesc`. Legality lives in the regulation whitelists, and text comes from
+the newest patch a version covers.
+
+### How the versions are built
+
+The only hand-kept input is `PATCHES` in `src/sync.ts`: the upstream commits
+that implement each patch. Everything else is read from upstream.
+
+1. Build every table at the synced commit. That's the newest patch.
+2. For each patch from newest to second-oldest, build the tables just before
+   its first commit and at its last commit. Every field that differs was
+   changed by the patch.
+3. Revert those fields on the newer patch's tables to get the previous
+   patch's. An entry the patch added is removed, and one it deleted is
+   restored.
+
+Commits outside `PATCHES` count as Showdown fixes and stay in every patch.
+Text counts too: a description a patch's own commits changed is reverted for
+older patches. A description fixed in a later commit is not, because that
+commit counts as a fix.
+
+When a later fix teaches a species a move that only a later patch added to the
+game (Qwilfish learned Barb Barrage in `cc17bb7`, after 1.1.0 added it), the
+older patch's learnset leaves the move out. The sync prints each one. In the
+newest patch, a nonstandard or unknown learnset move makes the sync throw.
+
+### Adding a patch
+
+Add the patch's commits to `PATCHES` as one entry, oldest first, and rerun.
+Commits from the same UTC day belong in one entry: two patches starting on the
+same day make the sync throw. If different commits state different game
+versions, the sync throws.
+
+### Spotting new patches
+
+No upstream commit is marked as a patch, so deciding what counts as one is a
+human call. `REVIEWED_THROUGH` in `src/sync.ts` is the newest upstream commit
+whose table changes someone has checked. On each sync, if the tables differ
+between it and the synced commit, the sync lists each commit in between that
+changed a table source file, with per-table change counts:
+
+```
+d5a4a8f Champions: Implement December 2026 balance changes — 15 moves, 1 abilities, 57 learnsets
+```
+
+It doesn't fail. Either add the commits to `PATCHES`, or, if they were fixes,
+move `REVIEWED_THROUGH` forward. Until you do, the list is printed on every
+sync.
+
+### Syncing an older commit
+
+`pnpm sync <commit>` uses only the patches whose commits the synced commit
+contains, so the output is what it would have been on that day. When patches
+are dropped, the sync prints them and proceeds with `--truncate`, asks on a
+terminal, and otherwise throws. A commit before the first patch, or one between
+the commits of a multi-commit patch, makes it throw.
+
+## Regulations
+
+`data/regulations/<reg>.json`:
+
+```json
+{
+  "regulation": "M-C",
+  "patches": ">=2026.9.9",
+  "versions": [
+    { "patches": ">=2026.9.9 <2026.12.2",
+      "format": { "name": "…", "mod": "champions", "ruleset": ["…"] },
+      "species": ["…"], "abilities": ["…"], "items": ["…"], "moves": ["…"] },
+    { "patches": ">=2026.12.2", "format": { "…": "…", "banlist": ["…"] }, "…": "…" }
+  ]
+}
+```
+
+- `patches` is every patch the regulation belongs to.
+- Each version is the whitelist at the last commit of the patches it covers,
+  built from the regulation's own format there. Consecutive patches with equal
+  legality share a version. A ban added partway through a patch applies to the
+  whole patch here. Exact ban dates are out of scope.
+- `species` are the species that are legal and not banned, with tiers resolved
+  as Showdown does (below). `abilities`, `items` and `moves` are entries that
+  aren't `isNonstandard` and aren't banned.
+- There are no learnsets here. What a Pokémon can use in a regulation is its
+  learnset for the patch, filtered to the regulation's `moves`.
+
+The regulations are the `[Gen 9 Champions] VGC <year> Reg <X>` entries in
+`config/formats.ts` (not their `(Bo3)` twins). A new one upstream is picked up
+on the next sync. A file in `data/regulations/` that no patch runs on
+`champions` any more makes the sync throw instead of silently dropping it.
+
+### Species legality
+
+The formats-data is base `data/formats-data.ts` with the mod's copy overlaid.
+Many formes have no tier of their own, and Showdown fills one in
+(`sim/dex-species.ts`). The sync does the same: a forme without `tier`,
+`doublesTier` or `natDexTier` takes the tier of its base species for Mimikyu
+formes, of the id without `totem` for Totems, of its `battleOnly` species if
+it has one, and otherwise of its base species. Only the tier is inherited, not
+`isNonstandard`. This makes Meowstic-F, Toxtricity-Low-Key, Squawkabilly and
+Tatsugiri formes, Aegislash-Blade, Palafin-Hero and others legal, as in
+Showdown.
+
+Showdown also allows Vivillon-Fancy and Vivillon-Pokeball: they have no tier
+of their own, so they inherit Vivillon's. They are event-only and likely
+unobtainable in Champions, but the output keeps Showdown's behaviour.
+
+### Banlists
+
+Several regulations can share a mod, and M-C and M-D both run on `champions`.
+What sets M-C apart is its format's `banlist`. The sync resolves each banlist
+name the way `validateBanRule` in `sim/dex-formats.ts` does:
+
+- A species named by its base ID, when it has other formes, bans the whole
+  base species. `Heatran` also bans `heatranmega`.
+- A forme name (`Greninja-Bond`) or `<Name>-Base` bans only that one forme.
+- Abilities, items and moves are matched by ID.
+
+A name that matches nothing, or matches more than one thing, makes the sync
+throw. That covers aliases, tags and `+` combinations, which the sync doesn't
+support. The sync also throws on an `unbanlist`, a `restricted` list, or a
+`+`/`-`/`*` rule inside `ruleset`.
+
+## Pruning
+
+The tables keep only what a legal team can bring or reach in battle:
+
+1. Every species, ability and item in any regulation's whitelist, in any
+   patch. Anything that was ever legal stays.
+2. From there: a species brings its abilities, its learnset and its form
+   family, and a Mega Stone brings its Mega. The base species is always kept,
+   so `baseSpecies` always resolves (Floette is nonstandard in Champions, but
+   Floette-Eternal and Floette-Mega aren't). Other formes are kept only if
+   they're standard in the `champions` formats-data at some patch, which drops
+   Totems, Pikachu caps and the like.
+3. Moves are kept if they're standard in at least one patch, plus Struggle.
+   Metronome can call any move in the game.
+4. The type chart and natures aren't pruned.
+
+Every reference from a kept entry (abilities, base species, `battleOnly`,
+`changesFrom`, `megaStone`, learnset moves) must resolve to a kept entry, or
+the sync throws.
+
+## Syncing the Showdown data
+
+```sh
+pnpm sync                       # from the current upstream master
+pnpm sync <commit>              # from a specific commit (or branch/tag)
+pnpm sync <commit> --truncate   # drop newer patches without asking
+```
+
+Needs Node 22.18 or later, which runs the TypeScript sources directly. Set
+`GITHUB_TOKEN` to raise the GitHub API limit. Unauthenticated, it's 60 calls an
+hour, and a sync makes about a dozen.
+
+The script reads [smogon/pokemon-showdown](https://github.com/smogon/pokemon-showdown)
+from GitHub, never from the `pokemon-showdown` npm package, which lags master
+by months. It resolves the ref to a full commit SHA, reads commit metadata
+through the API, and fetches every file from raw.githubusercontent.com at a
+SHA. Each TypeScript table, `config/formats.ts` included, is evaluated with
+esbuild.
+
+The sync builds everything in memory, writes the whole tree to `data.new/`,
+then swaps it in for `data/`. An entity that is no longer built leaves no file
+behind, and a failure leaves `data/` as it was.
+
+### Overlay rules
+
+Where a mod overlays a table, the snapshot holds the merged result. This
+follows Showdown's ModdedDex, applied once per mod in the chain:
+
+- a `null` mod entry deletes the inherited entry;
+- a mod entry with `inherit: true` is spread over the inherited entry, and
+  `inherit` is dropped. Inside it, a `condition` with its own `inherit: true`
+  is spread over the inherited `condition` the same way;
+- any other mod entry replaces the inherited entry;
+- inherited entries the mod doesn't mention are kept.
+
+`desc`/`shortDesc` come from `data/text/*`, and the `champions` variant wins
+when there is one.
+
+### Checks at sync time
+
+Warnings, printed but not fatal:
+
+- **Archive cross-check.** Showdown keeps some older regulations in archive
+  mods (`championsregmb`, and `championsregma` at the commit pinned in
+  `PINNED`). The entries an archive overrides should match the reconstructed
+  patch of its regulation, ignoring text and legality. Known benign
+  mismatches: entries the archive marks `Future` (not in the game then; the
+  archive inherits current data), such as Slash and Milk Drink for M-B.
+- **Changes the tables can't see.** Files under `data/` (other mods,
+  formats-data, translations and random battles aside) or `sim/` that a patch
+  touched, and table files a patch touched without changing the merged table
+  (a handler-only edit).
+- **Other commits inside a multi-commit patch's range** that touch a table
+  source file.
+- **Non-adjacent versions** (`||` in a range).
+- **Unreviewed changes** since `REVIEWED_THROUGH`.
+
+### Never hand-edit the JSON
+
+The files in `data/` are generated. To change them, rerun `pnpm sync`. If the
+output is wrong, fix the transform in `src/snapshot.ts` or `src/history.ts`.
+
+## Tests
+
+```sh
+pnpm test        # unit tests for the pure transforms, no network
+pnpm typecheck
+```

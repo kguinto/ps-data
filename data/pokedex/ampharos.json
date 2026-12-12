@@ -1,0 +1,41 @@
+{
+  "id": "ampharos",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 181,
+      "name": "Ampharos",
+      "types": [
+        "Electric"
+      ],
+      "baseStats": {
+        "hp": 90,
+        "atk": 75,
+        "def": 85,
+        "spa": 115,
+        "spd": 90,
+        "spe": 55
+      },
+      "abilities": {
+        "0": "Static",
+        "H": "Plus"
+      },
+      "heightm": 1.4,
+      "weightkg": 61.5,
+      "color": "Yellow",
+      "prevo": "Flaaffy",
+      "evoLevel": 30,
+      "eggGroups": [
+        "Monster",
+        "Field"
+      ],
+      "otherFormes": [
+        "Ampharos-Mega"
+      ],
+      "formeOrder": [
+        "Ampharos",
+        "Ampharos-Mega"
+      ]
+    }
+  ]
+}

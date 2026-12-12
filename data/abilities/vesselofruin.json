@@ -1,0 +1,13 @@
+{
+  "id": "vesselofruin",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {},
+      "name": "Vessel of Ruin",
+      "rating": 4.5,
+      "num": 284,
+      "shortDesc": "Active Pokemon without this Ability have their Special Attack multiplied by 0.75."
+    }
+  ]
+}

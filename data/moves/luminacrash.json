@@ -1,0 +1,30 @@
+{
+  "id": "luminacrash",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 855,
+      "accuracy": 100,
+      "basePower": 80,
+      "category": "Special",
+      "name": "Lumina Crash",
+      "pp": 10,
+      "priority": 0,
+      "flags": {
+        "protect": 1,
+        "mirror": 1,
+        "metronome": 1
+      },
+      "secondary": {
+        "chance": 100,
+        "boosts": {
+          "spd": -2
+        }
+      },
+      "target": "normal",
+      "type": "Psychic",
+      "desc": "Has a 100% chance to lower the target's Special Defense by 2 stages.",
+      "shortDesc": "100% chance to lower the target's Sp. Def by 2."
+    }
+  ]
+}

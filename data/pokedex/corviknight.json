@@ -1,0 +1,36 @@
+{
+  "id": "corviknight",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 823,
+      "name": "Corviknight",
+      "types": [
+        "Flying",
+        "Steel"
+      ],
+      "baseStats": {
+        "hp": 98,
+        "atk": 87,
+        "def": 105,
+        "spa": 53,
+        "spd": 85,
+        "spe": 67
+      },
+      "abilities": {
+        "0": "Pressure",
+        "1": "Unnerve",
+        "H": "Mirror Armor"
+      },
+      "heightm": 2.2,
+      "weightkg": 75,
+      "color": "Purple",
+      "prevo": "Corvisquire",
+      "evoLevel": 38,
+      "eggGroups": [
+        "Flying"
+      ],
+      "canGigantamax": "G-Max Wind Rage"
+    }
+  ]
+}

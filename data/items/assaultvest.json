@@ -1,0 +1,17 @@
+{
+  "id": "assaultvest",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Assault Vest",
+      "spritenum": 581,
+      "fling": {
+        "basePower": 80
+      },
+      "onModifySpDPriority": 1,
+      "num": 640,
+      "gen": 6,
+      "shortDesc": "Holder's Sp. Def is 1.5×, but it can only select damaging moves."
+    }
+  ]
+}

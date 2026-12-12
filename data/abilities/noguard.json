@@ -1,0 +1,14 @@
+{
+  "id": "noguard",
+  "versions": [
+    {
+      "patches": "*",
+      "onAnyInvulnerabilityPriority": 1,
+      "flags": {},
+      "name": "No Guard",
+      "rating": 4,
+      "num": 99,
+      "shortDesc": "Every move used by or against this Pokemon will always hit."
+    }
+  ]
+}

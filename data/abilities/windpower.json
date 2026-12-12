@@ -1,0 +1,15 @@
+{
+  "id": "windpower",
+  "versions": [
+    {
+      "patches": "*",
+      "onDamagingHitOrder": 1,
+      "flags": {},
+      "name": "Wind Power",
+      "rating": 1,
+      "num": 277,
+      "desc": "This Pokemon gains the Charge effect when it takes a hit from a wind move or when Tailwind begins on this Pokemon's side.",
+      "shortDesc": "This Pokemon gains the Charge effect when hit by a wind move or Tailwind begins."
+    }
+  ]
+}

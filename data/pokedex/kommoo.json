@@ -1,0 +1,42 @@
+{
+  "id": "kommoo",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 784,
+      "name": "Kommo-o",
+      "types": [
+        "Dragon",
+        "Fighting"
+      ],
+      "baseStats": {
+        "hp": 75,
+        "atk": 110,
+        "def": 125,
+        "spa": 100,
+        "spd": 105,
+        "spe": 85
+      },
+      "abilities": {
+        "0": "Bulletproof",
+        "1": "Soundproof",
+        "H": "Overcoat"
+      },
+      "heightm": 1.6,
+      "weightkg": 78.2,
+      "color": "Gray",
+      "prevo": "Hakamo-o",
+      "evoLevel": 45,
+      "eggGroups": [
+        "Dragon"
+      ],
+      "otherFormes": [
+        "Kommo-o-Totem"
+      ],
+      "formeOrder": [
+        "Kommo-o",
+        "Kommo-o-Totem"
+      ]
+    }
+  ]
+}

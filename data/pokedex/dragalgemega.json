@@ -1,0 +1,71 @@
+{
+  "id": "dragalgemega",
+  "versions": [
+    {
+      "patches": "<2026.6.17",
+      "num": 691,
+      "name": "Dragalge-Mega",
+      "baseSpecies": "Dragalge",
+      "forme": "Mega",
+      "types": [
+        "Poison",
+        "Dragon"
+      ],
+      "baseStats": {
+        "hp": 65,
+        "atk": 85,
+        "def": 105,
+        "spa": 132,
+        "spd": 163,
+        "spe": 44
+      },
+      "abilities": {
+        "0": "Poison Point",
+        "1": "Poison Touch",
+        "H": "Adaptability"
+      },
+      "heightm": 2.1,
+      "weightkg": 100.3,
+      "color": "Brown",
+      "eggGroups": [
+        "Water 1",
+        "Dragon"
+      ],
+      "requiredItem": "Dragalgite",
+      "gen": 9,
+      "formeName": "Mega Dragalge"
+    },
+    {
+      "patches": ">=2026.6.17",
+      "num": 691,
+      "name": "Dragalge-Mega",
+      "baseSpecies": "Dragalge",
+      "forme": "Mega",
+      "types": [
+        "Poison",
+        "Dragon"
+      ],
+      "baseStats": {
+        "hp": 65,
+        "atk": 85,
+        "def": 105,
+        "spa": 132,
+        "spd": 163,
+        "spe": 44
+      },
+      "abilities": {
+        "0": "Regenerator"
+      },
+      "heightm": 2.1,
+      "weightkg": 100.3,
+      "color": "Brown",
+      "eggGroups": [
+        "Water 1",
+        "Dragon"
+      ],
+      "requiredItem": "Dragalgite",
+      "gen": 9,
+      "formeName": "Mega Dragalge"
+    }
+  ]
+}

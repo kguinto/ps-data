@@ -1,0 +1,17 @@
+{
+  "id": "zoomlens",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Zoom Lens",
+      "spritenum": 574,
+      "fling": {
+        "basePower": 10
+      },
+      "onSourceModifyAccuracyPriority": -2,
+      "num": 276,
+      "gen": 4,
+      "shortDesc": "The accuracy of attacks by the holder is 1.2× if it moves after its target."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "steelworker",
+  "versions": [
+    {
+      "patches": "*",
+      "onModifyAtkPriority": 5,
+      "onModifySpAPriority": 5,
+      "flags": {},
+      "name": "Steelworker",
+      "rating": 3.5,
+      "num": 200,
+      "shortDesc": "This Pokemon's offensive stat is multiplied by 1.5 while using a Steel-type attack."
+    }
+  ]
+}

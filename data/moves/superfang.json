@@ -1,0 +1,26 @@
+{
+  "id": "superfang",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 162,
+      "accuracy": 90,
+      "basePower": 0,
+      "category": "Physical",
+      "name": "Super Fang",
+      "pp": 10,
+      "priority": 0,
+      "flags": {
+        "contact": 1,
+        "protect": 1,
+        "mirror": 1,
+        "metronome": 1
+      },
+      "target": "normal",
+      "type": "Normal",
+      "contestType": "Tough",
+      "desc": "Deals damage to the target equal to half of its current HP, rounded down, but not less than 1 HP.",
+      "shortDesc": "Does damage equal to 1/2 target's current HP."
+    }
+  ]
+}

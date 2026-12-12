@@ -1,0 +1,33 @@
+{
+  "id": "sleeptalk",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 214,
+      "accuracy": true,
+      "basePower": 0,
+      "category": "Status",
+      "name": "Sleep Talk",
+      "pp": 10,
+      "priority": 0,
+      "flags": {
+        "failencore": 1,
+        "nosleeptalk": 1,
+        "noassist": 1,
+        "failcopycat": 1,
+        "failmimic": 1,
+        "failinstruct": 1
+      },
+      "sleepUsable": true,
+      "callsMove": true,
+      "target": "self",
+      "type": "Normal",
+      "zMove": {
+        "effect": "crit2"
+      },
+      "contestType": "Cute",
+      "desc": "One of the user's known moves, besides this move, is selected for use at random. Fails if the user is not asleep. The selected move does not have PP deducted from it, and can currently have 0 PP. This move cannot select Assist, Beak Blast, Belch, Bide, Blazing Torque, Celebrate, Chatter, Combat Torque, Copycat, Dynamax Cannon, Focus Punch, Hold Hands, Magical Torque, Me First, Metronome, Mimic, Mirror Move, Nature Power, Noxious Torque, Shell Trap, Sketch, Sleep Talk, Struggle, Uproar, Wicked Torque, or any two-turn move.",
+      "shortDesc": "User must be asleep. Uses another known move."
+    }
+  ]
+}

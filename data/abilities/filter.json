@@ -1,0 +1,15 @@
+{
+  "id": "filter",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {
+        "breakable": 1
+      },
+      "name": "Filter",
+      "rating": 3,
+      "num": 111,
+      "shortDesc": "This Pokemon receives 3/4 damage from supereffective attacks."
+    }
+  ]
+}

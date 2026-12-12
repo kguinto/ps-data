@@ -1,0 +1,32 @@
+{
+  "id": "sheercold",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 329,
+      "accuracy": 30,
+      "basePower": 0,
+      "category": "Special",
+      "name": "Sheer Cold",
+      "pp": 5,
+      "priority": 0,
+      "flags": {
+        "protect": 1,
+        "mirror": 1,
+        "metronome": 1
+      },
+      "ohko": "Ice",
+      "target": "normal",
+      "type": "Ice",
+      "zMove": {
+        "basePower": 180
+      },
+      "maxMove": {
+        "basePower": 130
+      },
+      "contestType": "Beautiful",
+      "desc": "Deals damage to the target equal to the target's maximum HP. Ignores accuracy and evasiveness modifiers. This attack's accuracy is equal to (user's level - target's level + X)%, where X is 30 if the user is an Ice type and 20 otherwise, and fails if the target is at a higher level. Ice-type Pokemon and Pokemon with the Sturdy Ability are immune.",
+      "shortDesc": "OHKOs non-Ice targets. Fails if user's lower level."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "greninjabond",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 658,
+      "name": "Greninja-Bond",
+      "baseSpecies": "Greninja",
+      "forme": "Bond",
+      "types": [
+        "Water",
+        "Dark"
+      ],
+      "gender": "M",
+      "baseStats": {
+        "hp": 72,
+        "atk": 95,
+        "def": 67,
+        "spa": 103,
+        "spd": 71,
+        "spe": 122
+      },
+      "abilities": {
+        "0": "Battle Bond"
+      },
+      "heightm": 1.5,
+      "weightkg": 40,
+      "color": "Blue",
+      "eggGroups": [
+        "Undiscovered"
+      ],
+      "gen": 7,
+      "formeName": "Battle Bond"
+    }
+  ]
+}

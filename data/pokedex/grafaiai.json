@@ -1,0 +1,35 @@
+{
+  "id": "grafaiai",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 945,
+      "name": "Grafaiai",
+      "types": [
+        "Poison",
+        "Normal"
+      ],
+      "baseStats": {
+        "hp": 63,
+        "atk": 95,
+        "def": 65,
+        "spa": 80,
+        "spd": 72,
+        "spe": 110
+      },
+      "abilities": {
+        "0": "Unburden",
+        "1": "Poison Touch",
+        "H": "Prankster"
+      },
+      "heightm": 0.7,
+      "weightkg": 27.2,
+      "color": "Gray",
+      "prevo": "Shroodle",
+      "evoLevel": 28,
+      "eggGroups": [
+        "Field"
+      ]
+    }
+  ]
+}

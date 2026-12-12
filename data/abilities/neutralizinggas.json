@@ -1,0 +1,22 @@
+{
+  "id": "neutralizinggas",
+  "versions": [
+    {
+      "patches": "*",
+      "onSwitchInPriority": 2,
+      "flags": {
+        "failroleplay": 1,
+        "noreceiver": 1,
+        "noentrain": 1,
+        "notrace": 1,
+        "failskillswap": 1,
+        "notransform": 1
+      },
+      "name": "Neutralizing Gas",
+      "rating": 3.5,
+      "num": 256,
+      "desc": "While this Pokemon is active, Abilities have no effect. This Ability activates before hazards and other Abilities take effect. Does not affect the As One, Battle Bond, Comatose, Disguise, Gulp Missile, Ice Face, Multitype, Neutralizing Gas, Power Construct, RKS System, Schooling, Shields Down, Stance Change, Tera Shift, Zen Mode, or Zero to Hero Abilities.",
+      "shortDesc": "While this Pokemon is active, Abilities have no effect."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "endeavor",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 283,
+      "accuracy": 100,
+      "basePower": 0,
+      "category": "Physical",
+      "name": "Endeavor",
+      "pp": 5,
+      "priority": 0,
+      "flags": {
+        "contact": 1,
+        "protect": 1,
+        "mirror": 1,
+        "metronome": 1,
+        "noparentalbond": 1
+      },
+      "target": "normal",
+      "type": "Normal",
+      "zMove": {
+        "basePower": 160
+      },
+      "maxMove": {
+        "basePower": 130
+      },
+      "contestType": "Tough",
+      "desc": "Deals damage to the target equal to (target's current HP - user's current HP). The target is unaffected if its current HP is less than or equal to the user's current HP.",
+      "shortDesc": "Lowers the target's HP to the user's HP."
+    }
+  ]
+}

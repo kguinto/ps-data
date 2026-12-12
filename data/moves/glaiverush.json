@@ -1,0 +1,32 @@
+{
+  "id": "glaiverush",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 862,
+      "accuracy": 100,
+      "basePower": 120,
+      "category": "Physical",
+      "name": "Glaive Rush",
+      "pp": 5,
+      "priority": 0,
+      "flags": {
+        "contact": 1,
+        "protect": 1,
+        "mirror": 1,
+        "metronome": 1
+      },
+      "self": {
+        "volatileStatus": "glaiverush"
+      },
+      "condition": {
+        "noCopy": true,
+        "onBeforeMovePriority": 100
+      },
+      "target": "normal",
+      "type": "Dragon",
+      "desc": "If this move is successful, moves targeted at the user deal double damage and do not check accuracy until the user's next turn.",
+      "shortDesc": "User takes sure-hit 2× damage until its next turn."
+    }
+  ]
+}

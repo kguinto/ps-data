@@ -1,0 +1,35 @@
+{
+  "id": "armarouge",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 936,
+      "name": "Armarouge",
+      "types": [
+        "Fire",
+        "Psychic"
+      ],
+      "baseStats": {
+        "hp": 85,
+        "atk": 60,
+        "def": 100,
+        "spa": 125,
+        "spd": 80,
+        "spe": 75
+      },
+      "abilities": {
+        "0": "Flash Fire",
+        "H": "Weak Armor"
+      },
+      "heightm": 1.5,
+      "weightkg": 85,
+      "color": "Red",
+      "prevo": "Charcadet",
+      "evoType": "useItem",
+      "evoItem": "Auspicious Armor",
+      "eggGroups": [
+        "Human-Like"
+      ]
+    }
+  ]
+}

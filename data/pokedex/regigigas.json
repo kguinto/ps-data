@@ -1,0 +1,34 @@
+{
+  "id": "regigigas",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 486,
+      "name": "Regigigas",
+      "types": [
+        "Normal"
+      ],
+      "gender": "N",
+      "baseStats": {
+        "hp": 110,
+        "atk": 160,
+        "def": 110,
+        "spa": 80,
+        "spd": 110,
+        "spe": 100
+      },
+      "abilities": {
+        "0": "Slow Start"
+      },
+      "heightm": 3.7,
+      "weightkg": 420,
+      "color": "White",
+      "tags": [
+        "Sub-Legendary"
+      ],
+      "eggGroups": [
+        "Undiscovered"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "scizorite",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Scizorite",
+      "spritenum": 605,
+      "megaStone": {
+        "Scizor": "Scizor-Mega"
+      },
+      "itemUser": [
+        "Scizor"
+      ],
+      "num": 670,
+      "gen": 6,
+      "shortDesc": "If held by a Scizor, this item allows it to Mega Evolve in battle."
+    }
+  ]
+}

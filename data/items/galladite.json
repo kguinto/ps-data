@@ -1,0 +1,19 @@
+{
+  "id": "galladite",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Galladite",
+      "spritenum": 616,
+      "megaStone": {
+        "Gallade": "Gallade-Mega"
+      },
+      "itemUser": [
+        "Gallade"
+      ],
+      "num": 756,
+      "gen": 6,
+      "shortDesc": "If held by a Gallade, this item allows it to Mega Evolve in battle."
+    }
+  ]
+}

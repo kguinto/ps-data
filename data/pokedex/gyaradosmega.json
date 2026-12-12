@@ -1,0 +1,36 @@
+{
+  "id": "gyaradosmega",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 130,
+      "name": "Gyarados-Mega",
+      "baseSpecies": "Gyarados",
+      "forme": "Mega",
+      "types": [
+        "Water",
+        "Dark"
+      ],
+      "baseStats": {
+        "hp": 95,
+        "atk": 155,
+        "def": 109,
+        "spa": 70,
+        "spd": 130,
+        "spe": 81
+      },
+      "abilities": {
+        "0": "Mold Breaker"
+      },
+      "heightm": 6.5,
+      "weightkg": 305,
+      "color": "Blue",
+      "eggGroups": [
+        "Water 2",
+        "Dragon"
+      ],
+      "requiredItem": "Gyaradosite",
+      "formeName": "Mega Gyarados"
+    }
+  ]
+}

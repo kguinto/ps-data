@@ -1,0 +1,17 @@
+{
+  "id": "silkscarf",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Silk Scarf",
+      "spritenum": 444,
+      "fling": {
+        "basePower": 10
+      },
+      "onBasePowerPriority": 15,
+      "num": 251,
+      "gen": 3,
+      "shortDesc": "Holder's Normal-type attacks have 1.2× power."
+    }
+  ]
+}

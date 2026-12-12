@@ -1,0 +1,19 @@
+{
+  "id": "froslassite",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Froslassite",
+      "spritenum": 551,
+      "megaStone": {
+        "Froslass": "Froslass-Mega"
+      },
+      "itemUser": [
+        "Froslass"
+      ],
+      "num": 2566,
+      "gen": 9,
+      "shortDesc": "If held by a Froslass, this item allows it to Mega Evolve in battle."
+    }
+  ]
+}

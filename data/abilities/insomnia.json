@@ -1,0 +1,15 @@
+{
+  "id": "insomnia",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {
+        "breakable": 1
+      },
+      "name": "Insomnia",
+      "rating": 1.5,
+      "num": 15,
+      "shortDesc": "This Pokemon cannot fall asleep. Gaining this Ability while asleep cures it."
+    }
+  ]
+}

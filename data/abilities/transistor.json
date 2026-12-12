@@ -1,0 +1,15 @@
+{
+  "id": "transistor",
+  "versions": [
+    {
+      "patches": "*",
+      "onModifyAtkPriority": 5,
+      "onModifySpAPriority": 5,
+      "flags": {},
+      "name": "Transistor",
+      "rating": 3.5,
+      "num": 262,
+      "shortDesc": "This Pokemon's offensive stat is multiplied by 1.3 while using an Electric-type attack."
+    }
+  ]
+}

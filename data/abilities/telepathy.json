@@ -1,0 +1,15 @@
+{
+  "id": "telepathy",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {
+        "breakable": 1
+      },
+      "name": "Telepathy",
+      "rating": 0,
+      "num": 140,
+      "shortDesc": "This Pokemon does not take damage from attacks made by its allies."
+    }
+  ]
+}

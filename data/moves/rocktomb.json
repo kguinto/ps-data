@@ -1,0 +1,31 @@
+{
+  "id": "rocktomb",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 317,
+      "accuracy": 95,
+      "basePower": 60,
+      "category": "Physical",
+      "name": "Rock Tomb",
+      "pp": 15,
+      "priority": 0,
+      "flags": {
+        "protect": 1,
+        "mirror": 1,
+        "metronome": 1
+      },
+      "secondary": {
+        "chance": 100,
+        "boosts": {
+          "spe": -1
+        }
+      },
+      "target": "normal",
+      "type": "Rock",
+      "contestType": "Clever",
+      "desc": "Has a 100% chance to lower the target's Speed by 1 stage.",
+      "shortDesc": "100% chance to lower the target's Speed by 1."
+    }
+  ]
+}

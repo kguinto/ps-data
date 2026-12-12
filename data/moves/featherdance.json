@@ -1,0 +1,36 @@
+{
+  "id": "featherdance",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 297,
+      "accuracy": 100,
+      "basePower": 0,
+      "category": "Status",
+      "name": "Feather Dance",
+      "pp": 15,
+      "priority": 0,
+      "flags": {
+        "protect": 1,
+        "reflectable": 1,
+        "mirror": 1,
+        "dance": 1,
+        "allyanim": 1,
+        "metronome": 1
+      },
+      "boosts": {
+        "atk": -2
+      },
+      "target": "normal",
+      "type": "Flying",
+      "zMove": {
+        "boost": {
+          "def": 1
+        }
+      },
+      "contestType": "Beautiful",
+      "desc": "Lowers the target's Attack by 2 stages.",
+      "shortDesc": "Lowers the target's Attack by 2."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "speedswap",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 683,
+      "accuracy": true,
+      "basePower": 0,
+      "category": "Status",
+      "name": "Speed Swap",
+      "pp": 10,
+      "priority": 0,
+      "flags": {
+        "protect": 1,
+        "mirror": 1,
+        "bypasssub": 1,
+        "allyanim": 1,
+        "metronome": 1
+      },
+      "target": "normal",
+      "type": "Psychic",
+      "zMove": {
+        "boost": {
+          "spe": 1
+        }
+      },
+      "contestType": "Clever",
+      "desc": "The user swaps its Speed stat with the target. Stat stage changes are unaffected.",
+      "shortDesc": "Swaps Speed stat with target."
+    }
+  ]
+}

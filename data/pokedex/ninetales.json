@@ -1,0 +1,45 @@
+{
+  "id": "ninetales",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 38,
+      "name": "Ninetales",
+      "types": [
+        "Fire"
+      ],
+      "genderRatio": {
+        "M": 0.25,
+        "F": 0.75
+      },
+      "baseStats": {
+        "hp": 73,
+        "atk": 76,
+        "def": 75,
+        "spa": 81,
+        "spd": 100,
+        "spe": 100
+      },
+      "abilities": {
+        "0": "Flash Fire",
+        "H": "Drought"
+      },
+      "heightm": 1.1,
+      "weightkg": 19.9,
+      "color": "Yellow",
+      "prevo": "Vulpix",
+      "evoType": "useItem",
+      "evoItem": "Fire Stone",
+      "eggGroups": [
+        "Field"
+      ],
+      "otherFormes": [
+        "Ninetales-Alola"
+      ],
+      "formeOrder": [
+        "Ninetales",
+        "Ninetales-Alola"
+      ]
+    }
+  ]
+}

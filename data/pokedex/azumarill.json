@@ -1,0 +1,36 @@
+{
+  "id": "azumarill",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 184,
+      "name": "Azumarill",
+      "types": [
+        "Water",
+        "Fairy"
+      ],
+      "baseStats": {
+        "hp": 100,
+        "atk": 50,
+        "def": 80,
+        "spa": 60,
+        "spd": 80,
+        "spe": 50
+      },
+      "abilities": {
+        "0": "Thick Fat",
+        "1": "Huge Power",
+        "H": "Sap Sipper"
+      },
+      "heightm": 0.8,
+      "weightkg": 28.5,
+      "color": "Blue",
+      "prevo": "Marill",
+      "evoLevel": 18,
+      "eggGroups": [
+        "Water 1",
+        "Fairy"
+      ]
+    }
+  ]
+}

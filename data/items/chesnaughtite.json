@@ -1,0 +1,19 @@
+{
+  "id": "chesnaughtite",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Chesnaughtite",
+      "spritenum": 558,
+      "megaStone": {
+        "Chesnaught": "Chesnaught-Mega"
+      },
+      "itemUser": [
+        "Chesnaught"
+      ],
+      "num": 2575,
+      "gen": 9,
+      "shortDesc": "If held by a Chesnaught, this item allows it to Mega Evolve in battle."
+    }
+  ]
+}

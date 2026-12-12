@@ -1,0 +1,36 @@
+{
+  "id": "chandeluremega",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 609,
+      "name": "Chandelure-Mega",
+      "baseSpecies": "Chandelure",
+      "forme": "Mega",
+      "types": [
+        "Ghost",
+        "Fire"
+      ],
+      "baseStats": {
+        "hp": 60,
+        "atk": 75,
+        "def": 110,
+        "spa": 175,
+        "spd": 110,
+        "spe": 90
+      },
+      "abilities": {
+        "0": "Infiltrator"
+      },
+      "heightm": 2.5,
+      "weightkg": 69.6,
+      "color": "Black",
+      "eggGroups": [
+        "Amorphous"
+      ],
+      "requiredItem": "Chandelurite",
+      "gen": 9,
+      "formeName": "Mega Chandelure"
+    }
+  ]
+}

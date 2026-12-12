@@ -1,0 +1,33 @@
+{
+  "id": "crushclaw",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 306,
+      "accuracy": 95,
+      "basePower": 75,
+      "category": "Physical",
+      "name": "Crush Claw",
+      "pp": 10,
+      "priority": 0,
+      "flags": {
+        "contact": 1,
+        "protect": 1,
+        "mirror": 1,
+        "metronome": 1,
+        "slicing": 1
+      },
+      "secondary": {
+        "chance": 50,
+        "boosts": {
+          "def": -1
+        }
+      },
+      "target": "normal",
+      "type": "Normal",
+      "contestType": "Cool",
+      "desc": "Has a 50% chance to lower the target's Defense by 1 stage.",
+      "shortDesc": "50% chance to lower the target's Defense by 1."
+    }
+  ]
+}

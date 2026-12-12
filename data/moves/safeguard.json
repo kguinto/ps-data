@@ -1,0 +1,35 @@
+{
+  "id": "safeguard",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 219,
+      "accuracy": true,
+      "basePower": 0,
+      "category": "Status",
+      "name": "Safeguard",
+      "pp": 20,
+      "priority": 0,
+      "flags": {
+        "snatch": 1,
+        "metronome": 1
+      },
+      "sideCondition": "safeguard",
+      "condition": {
+        "duration": 5,
+        "onSideResidualOrder": 26,
+        "onSideResidualSubOrder": 3
+      },
+      "target": "allySide",
+      "type": "Normal",
+      "zMove": {
+        "boost": {
+          "spe": 1
+        }
+      },
+      "contestType": "Beautiful",
+      "desc": "For 5 turns, the user and its party members cannot have non-volatile status conditions or confusion inflicted on them by other Pokemon. Pokemon on the user's side cannot become affected by Yawn but can fall asleep from its effect. It is removed from the user's side if the user or an ally is successfully hit by Defog. Fails if the effect is already active on the user's side.",
+      "shortDesc": "For 5 turns, protects user's party from status."
+    }
+  ]
+}

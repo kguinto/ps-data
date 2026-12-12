@@ -1,0 +1,14 @@
+{
+  "id": "raindish",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {},
+      "name": "Rain Dish",
+      "rating": 1.5,
+      "num": 44,
+      "desc": "If Rain is active, this Pokemon restores 1/16 of its maximum HP, rounded down, at the end of each turn. This effect is prevented if this Pokemon is holding a Utility Umbrella.",
+      "shortDesc": "If Rain is active, this Pokemon heals 1/16 of its max HP each turn."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "dragonite",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 149,
+      "name": "Dragonite",
+      "types": [
+        "Dragon",
+        "Flying"
+      ],
+      "baseStats": {
+        "hp": 91,
+        "atk": 134,
+        "def": 95,
+        "spa": 100,
+        "spd": 100,
+        "spe": 80
+      },
+      "abilities": {
+        "0": "Inner Focus",
+        "H": "Multiscale"
+      },
+      "heightm": 2.2,
+      "weightkg": 210,
+      "color": "Brown",
+      "prevo": "Dragonair",
+      "evoLevel": 55,
+      "eggGroups": [
+        "Water 1",
+        "Dragon"
+      ],
+      "otherFormes": [
+        "Dragonite-Mega"
+      ],
+      "formeOrder": [
+        "Dragonite",
+        "Dragonite-Mega"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "acrobatics",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 512,
+      "accuracy": 100,
+      "basePower": 55,
+      "category": "Physical",
+      "name": "Acrobatics",
+      "pp": 15,
+      "priority": 0,
+      "flags": {
+        "contact": 1,
+        "protect": 1,
+        "mirror": 1,
+        "distance": 1,
+        "metronome": 1
+      },
+      "target": "any",
+      "type": "Flying",
+      "contestType": "Cool",
+      "shortDesc": "Power doubles if the user has no held item."
+    }
+  ]
+}

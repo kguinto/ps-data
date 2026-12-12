@@ -1,0 +1,35 @@
+{
+  "id": "regice",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 378,
+      "name": "Regice",
+      "types": [
+        "Ice"
+      ],
+      "gender": "N",
+      "baseStats": {
+        "hp": 80,
+        "atk": 50,
+        "def": 100,
+        "spa": 100,
+        "spd": 200,
+        "spe": 50
+      },
+      "abilities": {
+        "0": "Clear Body",
+        "H": "Ice Body"
+      },
+      "heightm": 1.8,
+      "weightkg": 175,
+      "color": "Blue",
+      "tags": [
+        "Sub-Legendary"
+      ],
+      "eggGroups": [
+        "Undiscovered"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "pastelveil",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {
+        "breakable": 1
+      },
+      "name": "Pastel Veil",
+      "rating": 2,
+      "num": 257,
+      "desc": "This Pokemon and its allies cannot be poisoned. Gaining this Ability while this Pokemon or its ally is poisoned cures them. If this Ability is being ignored during an effect that causes poison, this Pokemon is cured immediately but its ally is not.",
+      "shortDesc": "This Pokemon and its allies cannot be poisoned. On switch-in, cures poisoned allies."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "mountaingale",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 836,
+      "accuracy": 85,
+      "basePower": 120,
+      "category": "Physical",
+      "name": "Mountain Gale",
+      "pp": 10,
+      "priority": 0,
+      "flags": {
+        "protect": 1,
+        "mirror": 1,
+        "metronome": 1
+      },
+      "secondary": {
+        "chance": 30,
+        "volatileStatus": "flinch"
+      },
+      "target": "normal",
+      "type": "Ice",
+      "desc": "Has a 30% chance to make the target flinch.",
+      "shortDesc": "30% chance to make the target flinch."
+    }
+  ]
+}

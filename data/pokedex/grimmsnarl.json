@@ -1,0 +1,38 @@
+{
+  "id": "grimmsnarl",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 861,
+      "name": "Grimmsnarl",
+      "types": [
+        "Dark",
+        "Fairy"
+      ],
+      "gender": "M",
+      "baseStats": {
+        "hp": 95,
+        "atk": 120,
+        "def": 65,
+        "spa": 95,
+        "spd": 75,
+        "spe": 60
+      },
+      "abilities": {
+        "0": "Prankster",
+        "1": "Frisk",
+        "H": "Pickpocket"
+      },
+      "heightm": 1.5,
+      "weightkg": 61,
+      "color": "Purple",
+      "prevo": "Morgrem",
+      "evoLevel": 42,
+      "eggGroups": [
+        "Fairy",
+        "Human-Like"
+      ],
+      "canGigantamax": "G-Max Snooze"
+    }
+  ]
+}

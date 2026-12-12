@@ -1,0 +1,33 @@
+{
+  "id": "helpinghand",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 270,
+      "accuracy": true,
+      "basePower": 0,
+      "category": "Status",
+      "name": "Helping Hand",
+      "pp": 20,
+      "priority": 5,
+      "flags": {
+        "bypasssub": 1,
+        "noassist": 1,
+        "failcopycat": 1
+      },
+      "volatileStatus": "helpinghand",
+      "condition": {
+        "duration": 1,
+        "onBasePowerPriority": 10
+      },
+      "target": "adjacentAlly",
+      "type": "Normal",
+      "zMove": {
+        "effect": "clearnegativeboost"
+      },
+      "contestType": "Clever",
+      "desc": "The power of the target's attack this turn is multiplied by 1.5 (this effect is stackable). Fails if there is no ally adjacent to the user or if the ally already moved this turn, but does not fail if the ally is using a two-turn move.",
+      "shortDesc": "One adjacent ally's move power is 1.5× this turn."
+    }
+  ]
+}

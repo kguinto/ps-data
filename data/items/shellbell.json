@@ -1,0 +1,17 @@
+{
+  "id": "shellbell",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Shell Bell",
+      "spritenum": 438,
+      "fling": {
+        "basePower": 30
+      },
+      "onAfterMoveSecondarySelfPriority": -1,
+      "num": 253,
+      "gen": 3,
+      "shortDesc": "After an attack, holder gains 1/8 of the damage in HP dealt to other Pokemon."
+    }
+  ]
+}

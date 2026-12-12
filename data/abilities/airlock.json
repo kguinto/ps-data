@@ -1,0 +1,14 @@
+{
+  "id": "airlock",
+  "versions": [
+    {
+      "patches": "*",
+      "suppressWeather": true,
+      "flags": {},
+      "name": "Air Lock",
+      "rating": 1.5,
+      "num": 76,
+      "shortDesc": "While this Pokemon is active, the effects of weather conditions are disabled."
+    }
+  ]
+}

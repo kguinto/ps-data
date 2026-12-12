@@ -1,0 +1,34 @@
+{
+  "id": "swalot",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 317,
+      "name": "Swalot",
+      "types": [
+        "Poison"
+      ],
+      "baseStats": {
+        "hp": 100,
+        "atk": 73,
+        "def": 83,
+        "spa": 73,
+        "spd": 83,
+        "spe": 55
+      },
+      "abilities": {
+        "0": "Liquid Ooze",
+        "1": "Sticky Hold",
+        "H": "Gluttony"
+      },
+      "heightm": 1.7,
+      "weightkg": 80,
+      "color": "Purple",
+      "prevo": "Gulpin",
+      "evoLevel": 26,
+      "eggGroups": [
+        "Amorphous"
+      ]
+    }
+  ]
+}

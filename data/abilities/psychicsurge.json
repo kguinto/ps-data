@@ -1,0 +1,13 @@
+{
+  "id": "psychicsurge",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {},
+      "name": "Psychic Surge",
+      "rating": 4,
+      "num": 227,
+      "shortDesc": "On switch-in, this Pokemon summons Psychic Terrain."
+    }
+  ]
+}

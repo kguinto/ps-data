@@ -1,0 +1,19 @@
+{
+  "id": "dragalgite",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Dragalgite",
+      "spritenum": 565,
+      "megaStone": {
+        "Dragalge": "Dragalge-Mega"
+      },
+      "itemUser": [
+        "Dragalge"
+      ],
+      "num": 2582,
+      "gen": 9,
+      "shortDesc": "If held by a Dragalge, this item allows it to Mega Evolve in battle."
+    }
+  ]
+}

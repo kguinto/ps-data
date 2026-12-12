@@ -1,0 +1,19 @@
+{
+  "id": "charizarditey",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Charizardite Y",
+      "spritenum": 586,
+      "megaStone": {
+        "Charizard": "Charizard-Mega-Y"
+      },
+      "itemUser": [
+        "Charizard"
+      ],
+      "num": 678,
+      "gen": 6,
+      "shortDesc": "If held by a Charizard, this item allows it to Mega Evolve into Mega Charizard Y."
+    }
+  ]
+}

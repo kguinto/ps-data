@@ -1,0 +1,16 @@
+{
+  "id": "airballoon",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Air Balloon",
+      "spritenum": 6,
+      "fling": {
+        "basePower": 10
+      },
+      "num": 541,
+      "gen": 5,
+      "shortDesc": "Holder is immune to Ground-type attacks. Pops when holder is hit."
+    }
+  ]
+}

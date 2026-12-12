@@ -1,0 +1,13 @@
+{
+  "id": "naturalcure",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {},
+      "name": "Natural Cure",
+      "rating": 2.5,
+      "num": 30,
+      "shortDesc": "This Pokemon has its non-volatile status condition cured when it switches out."
+    }
+  ]
+}

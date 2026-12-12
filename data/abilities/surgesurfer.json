@@ -1,0 +1,13 @@
+{
+  "id": "surgesurfer",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {},
+      "name": "Surge Surfer",
+      "rating": 3,
+      "num": 207,
+      "shortDesc": "If Electric Terrain is active, this Pokemon's Speed is doubled."
+    }
+  ]
+}

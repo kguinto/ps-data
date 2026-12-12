@@ -1,0 +1,42 @@
+{
+  "id": "houndoom",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 229,
+      "name": "Houndoom",
+      "types": [
+        "Dark",
+        "Fire"
+      ],
+      "baseStats": {
+        "hp": 75,
+        "atk": 90,
+        "def": 50,
+        "spa": 110,
+        "spd": 80,
+        "spe": 95
+      },
+      "abilities": {
+        "0": "Early Bird",
+        "1": "Flash Fire",
+        "H": "Unnerve"
+      },
+      "heightm": 1.4,
+      "weightkg": 35,
+      "color": "Black",
+      "prevo": "Houndour",
+      "evoLevel": 24,
+      "eggGroups": [
+        "Field"
+      ],
+      "otherFormes": [
+        "Houndoom-Mega"
+      ],
+      "formeOrder": [
+        "Houndoom",
+        "Houndoom-Mega"
+      ]
+    }
+  ]
+}

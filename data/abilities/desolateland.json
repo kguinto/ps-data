@@ -1,0 +1,14 @@
+{
+  "id": "desolateland",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {},
+      "name": "Desolate Land",
+      "rating": 4.5,
+      "num": 190,
+      "desc": "On switch-in, the weather becomes Intense Sun, which includes all the effects of Sun and prevents damaging Water-type moves from executing. This weather remains in effect until this Ability is no longer active for any Pokemon, or the weather is changed by the Delta Stream or Primordial Sea Abilities.",
+      "shortDesc": "On switch-in, extremely harsh sunlight begins until this Ability is not active in battle."
+    }
+  ]
+}

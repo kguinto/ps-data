@@ -1,0 +1,15 @@
+{
+  "id": "soundproof",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {
+        "breakable": 1
+      },
+      "name": "Soundproof",
+      "rating": 2,
+      "num": 43,
+      "shortDesc": "This Pokemon is immune to sound-based moves, unless it used the move."
+    }
+  ]
+}

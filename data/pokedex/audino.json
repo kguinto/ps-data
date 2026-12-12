@@ -1,0 +1,39 @@
+{
+  "id": "audino",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 531,
+      "name": "Audino",
+      "types": [
+        "Normal"
+      ],
+      "baseStats": {
+        "hp": 103,
+        "atk": 60,
+        "def": 86,
+        "spa": 60,
+        "spd": 86,
+        "spe": 50
+      },
+      "abilities": {
+        "0": "Healer",
+        "1": "Regenerator",
+        "H": "Klutz"
+      },
+      "heightm": 1.1,
+      "weightkg": 31,
+      "color": "Pink",
+      "eggGroups": [
+        "Fairy"
+      ],
+      "otherFormes": [
+        "Audino-Mega"
+      ],
+      "formeOrder": [
+        "Audino",
+        "Audino-Mega"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "chilanberry",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Chilan Berry",
+      "spritenum": 66,
+      "isBerry": true,
+      "naturalGift": {
+        "basePower": 80,
+        "type": "Normal"
+      },
+      "num": 200,
+      "gen": 4,
+      "shortDesc": "Halves damage taken from a Normal-type attack. Single use."
+    }
+  ]
+}

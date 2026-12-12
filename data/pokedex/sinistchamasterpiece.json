@@ -1,0 +1,39 @@
+{
+  "id": "sinistchamasterpiece",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 1013,
+      "name": "Sinistcha-Masterpiece",
+      "baseSpecies": "Sinistcha",
+      "forme": "Masterpiece",
+      "types": [
+        "Grass",
+        "Ghost"
+      ],
+      "gender": "N",
+      "baseStats": {
+        "hp": 71,
+        "atk": 60,
+        "def": 106,
+        "spa": 121,
+        "spd": 80,
+        "spe": 70
+      },
+      "abilities": {
+        "0": "Hospitality",
+        "H": "Heatproof"
+      },
+      "heightm": 0.2,
+      "weightkg": 2.2,
+      "color": "Green",
+      "prevo": "Poltchageist-Artisan",
+      "evoType": "useItem",
+      "evoItem": "Masterpiece Teacup",
+      "eggGroups": [
+        "Undiscovered"
+      ],
+      "formeName": "Masterpiece Form"
+    }
+  ]
+}

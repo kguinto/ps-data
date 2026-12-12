@@ -1,0 +1,33 @@
+{
+  "id": "flamigo",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 973,
+      "name": "Flamigo",
+      "types": [
+        "Flying",
+        "Fighting"
+      ],
+      "baseStats": {
+        "hp": 82,
+        "atk": 115,
+        "def": 74,
+        "spa": 75,
+        "spd": 64,
+        "spe": 90
+      },
+      "abilities": {
+        "0": "Scrappy",
+        "1": "Tangled Feet",
+        "H": "Costar"
+      },
+      "heightm": 1.6,
+      "weightkg": 37,
+      "color": "Pink",
+      "eggGroups": [
+        "Flying"
+      ]
+    }
+  ]
+}

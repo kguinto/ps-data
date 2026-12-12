@@ -1,0 +1,26 @@
+{
+  "id": "knockoff",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 282,
+      "accuracy": 100,
+      "basePower": 65,
+      "category": "Physical",
+      "name": "Knock Off",
+      "pp": 20,
+      "priority": 0,
+      "flags": {
+        "contact": 1,
+        "protect": 1,
+        "mirror": 1,
+        "metronome": 1
+      },
+      "target": "normal",
+      "type": "Dark",
+      "contestType": "Clever",
+      "desc": "This move's power is multiplied by 1.5 if the target is holding an item, and the target loses its held item. A target with the Sticky Hold Ability does not lose its held item if it has not fainted. This move does not increase in power or remove the target's item if it is a Mega Stone held by the species that can Mega Evolve with it. Items lost to this move cannot be regained with Recycle or the Harvest Ability.",
+      "shortDesc": "1.5× damage if foe holds an item. Removes item."
+    }
+  ]
+}

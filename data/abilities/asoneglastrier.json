@@ -1,0 +1,21 @@
+{
+  "id": "asoneglastrier",
+  "versions": [
+    {
+      "patches": "*",
+      "onSwitchInPriority": 1,
+      "flags": {
+        "failroleplay": 1,
+        "noreceiver": 1,
+        "noentrain": 1,
+        "notrace": 1,
+        "failskillswap": 1,
+        "cantsuppress": 1
+      },
+      "name": "As One (Glastrier)",
+      "rating": 3.5,
+      "num": 266,
+      "shortDesc": "Combination of the Unnerve and Chilling Neigh Abilities."
+    }
+  ]
+}

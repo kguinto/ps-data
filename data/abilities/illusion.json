@@ -1,0 +1,20 @@
+{
+  "id": "illusion",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {
+        "failroleplay": 1,
+        "noreceiver": 1,
+        "noentrain": 1,
+        "notrace": 1,
+        "failskillswap": 1
+      },
+      "name": "Illusion",
+      "rating": 4.5,
+      "num": 149,
+      "desc": "When this Pokemon switches in, it appears as the last unfainted Pokemon in its party until it takes direct damage from another Pokemon's attack. This Pokemon's actual level and HP are displayed instead of those of the mimicked Pokemon.",
+      "shortDesc": "This Pokemon appears as the last Pokemon in the party until it takes direct damage."
+    }
+  ]
+}

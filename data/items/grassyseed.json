@@ -1,0 +1,20 @@
+{
+  "id": "grassyseed",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Grassy Seed",
+      "spritenum": 667,
+      "fling": {
+        "basePower": 10
+      },
+      "onSwitchInPriority": -1,
+      "boosts": {
+        "def": 1
+      },
+      "num": 884,
+      "gen": 7,
+      "shortDesc": "If the terrain is Grassy Terrain, raises holder's Defense by 1 stage. Single use."
+    }
+  ]
+}

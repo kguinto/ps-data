@@ -1,0 +1,18 @@
+{
+  "id": "oranberry",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Oran Berry",
+      "spritenum": 319,
+      "isBerry": true,
+      "naturalGift": {
+        "basePower": 80,
+        "type": "Poison"
+      },
+      "num": 155,
+      "gen": 3,
+      "shortDesc": "Restores 10 HP when at 1/2 max HP or less. Single use."
+    }
+  ]
+}

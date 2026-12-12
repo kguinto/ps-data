@@ -1,0 +1,15 @@
+{
+  "id": "simple",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {
+        "breakable": 1
+      },
+      "name": "Simple",
+      "rating": 4,
+      "num": 86,
+      "shortDesc": "When one of this Pokemon's stat stages is raised or lowered, the amount is doubled."
+    }
+  ]
+}

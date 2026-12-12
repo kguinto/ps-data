@@ -1,0 +1,13 @@
+{
+  "id": "stamina",
+  "versions": [
+    {
+      "patches": "*",
+      "flags": {},
+      "name": "Stamina",
+      "rating": 4,
+      "num": 192,
+      "shortDesc": "This Pokemon's Defense is raised by 1 stage after it is damaged by a move."
+    }
+  ]
+}

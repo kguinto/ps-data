@@ -1,0 +1,19 @@
+{
+  "id": "salamencite",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Salamencite",
+      "spritenum": 627,
+      "megaStone": {
+        "Salamence": "Salamence-Mega"
+      },
+      "itemUser": [
+        "Salamence"
+      ],
+      "num": 769,
+      "gen": 6,
+      "shortDesc": "If held by a Salamence, this item allows it to Mega Evolve in battle."
+    }
+  ]
+}

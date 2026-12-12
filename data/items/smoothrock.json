@@ -1,0 +1,16 @@
+{
+  "id": "smoothrock",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Smooth Rock",
+      "spritenum": 453,
+      "fling": {
+        "basePower": 10
+      },
+      "num": 283,
+      "gen": 4,
+      "shortDesc": "Holder's use of Sandstorm lasts 8 turns instead of 5."
+    }
+  ]
+}

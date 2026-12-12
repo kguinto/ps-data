@@ -1,0 +1,36 @@
+{
+  "id": "wyrdeer",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 899,
+      "name": "Wyrdeer",
+      "types": [
+        "Normal",
+        "Psychic"
+      ],
+      "baseStats": {
+        "hp": 103,
+        "atk": 105,
+        "def": 72,
+        "spa": 105,
+        "spd": 75,
+        "spe": 65
+      },
+      "abilities": {
+        "0": "Intimidate",
+        "1": "Frisk",
+        "H": "Sap Sipper"
+      },
+      "heightm": 1.8,
+      "weightkg": 95.1,
+      "color": "Gray",
+      "prevo": "Stantler",
+      "evoType": "other",
+      "evoCondition": "Use Agile style Psyshield Bash 20 times",
+      "eggGroups": [
+        "Field"
+      ]
+    }
+  ]
+}

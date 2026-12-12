@@ -1,0 +1,18 @@
+{
+  "id": "persimberry",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Persim Berry",
+      "spritenum": 334,
+      "isBerry": true,
+      "naturalGift": {
+        "basePower": 80,
+        "type": "Ground"
+      },
+      "num": 156,
+      "gen": 3,
+      "shortDesc": "Holder is cured if it is confused. Single use."
+    }
+  ]
+}

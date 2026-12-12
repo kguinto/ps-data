@@ -1,0 +1,41 @@
+{
+  "id": "golisopod",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 768,
+      "name": "Golisopod",
+      "types": [
+        "Bug",
+        "Water"
+      ],
+      "baseStats": {
+        "hp": 75,
+        "atk": 125,
+        "def": 140,
+        "spa": 60,
+        "spd": 90,
+        "spe": 40
+      },
+      "abilities": {
+        "0": "Emergency Exit"
+      },
+      "heightm": 2,
+      "weightkg": 108,
+      "color": "Gray",
+      "prevo": "Wimpod",
+      "evoLevel": 30,
+      "eggGroups": [
+        "Bug",
+        "Water 3"
+      ],
+      "otherFormes": [
+        "Golisopod-Mega"
+      ],
+      "formeOrder": [
+        "Golisopod",
+        "Golisopod-Mega"
+      ]
+    }
+  ]
+}

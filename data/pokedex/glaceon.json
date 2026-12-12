@@ -1,0 +1,38 @@
+{
+  "id": "glaceon",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 471,
+      "name": "Glaceon",
+      "types": [
+        "Ice"
+      ],
+      "genderRatio": {
+        "M": 0.875,
+        "F": 0.125
+      },
+      "baseStats": {
+        "hp": 65,
+        "atk": 60,
+        "def": 110,
+        "spa": 130,
+        "spd": 95,
+        "spe": 65
+      },
+      "abilities": {
+        "0": "Snow Cloak",
+        "H": "Ice Body"
+      },
+      "heightm": 0.8,
+      "weightkg": 25.9,
+      "color": "Blue",
+      "prevo": "Eevee",
+      "evoType": "useItem",
+      "evoItem": "Ice Stone",
+      "eggGroups": [
+        "Field"
+      ]
+    }
+  ]
+}

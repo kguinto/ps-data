@@ -1,0 +1,38 @@
+{
+  "id": "bastiodon",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 411,
+      "name": "Bastiodon",
+      "types": [
+        "Rock",
+        "Steel"
+      ],
+      "genderRatio": {
+        "M": 0.875,
+        "F": 0.125
+      },
+      "baseStats": {
+        "hp": 60,
+        "atk": 52,
+        "def": 168,
+        "spa": 47,
+        "spd": 138,
+        "spe": 30
+      },
+      "abilities": {
+        "0": "Sturdy",
+        "H": "Soundproof"
+      },
+      "heightm": 1.3,
+      "weightkg": 149.5,
+      "color": "Gray",
+      "prevo": "Shieldon",
+      "evoLevel": 30,
+      "eggGroups": [
+        "Monster"
+      ]
+    }
+  ]
+}

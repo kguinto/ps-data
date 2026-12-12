@@ -1,0 +1,37 @@
+{
+  "id": "hawluchamega",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 701,
+      "name": "Hawlucha-Mega",
+      "baseSpecies": "Hawlucha",
+      "forme": "Mega",
+      "types": [
+        "Fighting",
+        "Flying"
+      ],
+      "baseStats": {
+        "hp": 78,
+        "atk": 137,
+        "def": 100,
+        "spa": 74,
+        "spd": 93,
+        "spe": 118
+      },
+      "abilities": {
+        "0": "No Guard"
+      },
+      "heightm": 1,
+      "weightkg": 25,
+      "color": "Green",
+      "eggGroups": [
+        "Flying",
+        "Human-Like"
+      ],
+      "requiredItem": "Hawluchanite",
+      "gen": 9,
+      "formeName": "Mega Hawlucha"
+    }
+  ]
+}

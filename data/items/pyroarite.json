@@ -1,0 +1,19 @@
+{
+  "id": "pyroarite",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Pyroarite",
+      "spritenum": 561,
+      "megaStone": {
+        "Pyroar": "Pyroar-Mega"
+      },
+      "itemUser": [
+        "Pyroar"
+      ],
+      "num": 2578,
+      "gen": 9,
+      "shortDesc": "If held by a Pyroar, this item allows it to Mega Evolve in battle."
+    }
+  ]
+}

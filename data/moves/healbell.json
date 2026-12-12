@@ -1,0 +1,30 @@
+{
+  "id": "healbell",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 215,
+      "accuracy": true,
+      "basePower": 0,
+      "category": "Status",
+      "name": "Heal Bell",
+      "pp": 5,
+      "priority": 0,
+      "flags": {
+        "snatch": 1,
+        "sound": 1,
+        "distance": 1,
+        "bypasssub": 1,
+        "metronome": 1
+      },
+      "target": "allyTeam",
+      "type": "Normal",
+      "zMove": {
+        "effect": "heal"
+      },
+      "contestType": "Beautiful",
+      "desc": "Every Pokemon in the user's party is cured of its non-volatile status condition. Active Pokemon with the Soundproof Ability are not cured, unless they are the user.",
+      "shortDesc": "Cures the user's party of all status conditions."
+    }
+  ]
+}

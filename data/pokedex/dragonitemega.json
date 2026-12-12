@@ -1,0 +1,37 @@
+{
+  "id": "dragonitemega",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 149,
+      "name": "Dragonite-Mega",
+      "baseSpecies": "Dragonite",
+      "forme": "Mega",
+      "types": [
+        "Dragon",
+        "Flying"
+      ],
+      "baseStats": {
+        "hp": 91,
+        "atk": 124,
+        "def": 115,
+        "spa": 145,
+        "spd": 125,
+        "spe": 100
+      },
+      "abilities": {
+        "0": "Multiscale"
+      },
+      "heightm": 2.2,
+      "weightkg": 290,
+      "color": "Brown",
+      "eggGroups": [
+        "Water 1",
+        "Dragon"
+      ],
+      "requiredItem": "Dragoninite",
+      "gen": 9,
+      "formeName": "Mega Dragonite"
+    }
+  ]
+}

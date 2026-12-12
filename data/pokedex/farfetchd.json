@@ -1,0 +1,41 @@
+{
+  "id": "farfetchd",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 83,
+      "name": "Farfetch’d",
+      "types": [
+        "Normal",
+        "Flying"
+      ],
+      "baseStats": {
+        "hp": 52,
+        "atk": 90,
+        "def": 55,
+        "spa": 58,
+        "spd": 62,
+        "spe": 60
+      },
+      "abilities": {
+        "0": "Keen Eye",
+        "1": "Inner Focus",
+        "H": "Defiant"
+      },
+      "heightm": 0.8,
+      "weightkg": 15,
+      "color": "Brown",
+      "eggGroups": [
+        "Flying",
+        "Field"
+      ],
+      "otherFormes": [
+        "Farfetch’d-Galar"
+      ],
+      "formeOrder": [
+        "Farfetch’d",
+        "Farfetch’d-Galar"
+      ]
+    }
+  ]
+}

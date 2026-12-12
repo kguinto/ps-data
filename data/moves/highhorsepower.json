@@ -1,0 +1,25 @@
+{
+  "id": "highhorsepower",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 667,
+      "accuracy": 95,
+      "basePower": 95,
+      "category": "Physical",
+      "name": "High Horsepower",
+      "pp": 10,
+      "priority": 0,
+      "flags": {
+        "contact": 1,
+        "protect": 1,
+        "mirror": 1,
+        "metronome": 1
+      },
+      "target": "normal",
+      "type": "Ground",
+      "contestType": "Tough",
+      "shortDesc": "No additional effect."
+    }
+  ]
+}

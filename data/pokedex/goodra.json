@@ -1,0 +1,42 @@
+{
+  "id": "goodra",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 706,
+      "name": "Goodra",
+      "types": [
+        "Dragon"
+      ],
+      "baseStats": {
+        "hp": 90,
+        "atk": 100,
+        "def": 70,
+        "spa": 110,
+        "spd": 150,
+        "spe": 80
+      },
+      "abilities": {
+        "0": "Sap Sipper",
+        "1": "Hydration",
+        "H": "Gooey"
+      },
+      "heightm": 2,
+      "weightkg": 150.5,
+      "color": "Purple",
+      "prevo": "Sliggoo",
+      "evoLevel": 50,
+      "evoCondition": "during rain",
+      "eggGroups": [
+        "Dragon"
+      ],
+      "otherFormes": [
+        "Goodra-Hisui"
+      ],
+      "formeOrder": [
+        "Goodra",
+        "Goodra-Hisui"
+      ]
+    }
+  ]
+}

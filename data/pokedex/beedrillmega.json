@@ -1,0 +1,35 @@
+{
+  "id": "beedrillmega",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 15,
+      "name": "Beedrill-Mega",
+      "baseSpecies": "Beedrill",
+      "forme": "Mega",
+      "types": [
+        "Bug",
+        "Poison"
+      ],
+      "baseStats": {
+        "hp": 65,
+        "atk": 150,
+        "def": 40,
+        "spa": 15,
+        "spd": 80,
+        "spe": 145
+      },
+      "abilities": {
+        "0": "Adaptability"
+      },
+      "heightm": 1.4,
+      "weightkg": 40.5,
+      "color": "Yellow",
+      "eggGroups": [
+        "Bug"
+      ],
+      "requiredItem": "Beedrillite",
+      "formeName": "Mega Beedrill"
+    }
+  ]
+}

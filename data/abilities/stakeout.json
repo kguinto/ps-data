@@ -1,0 +1,15 @@
+{
+  "id": "stakeout",
+  "versions": [
+    {
+      "patches": "*",
+      "onModifyAtkPriority": 5,
+      "onModifySpAPriority": 5,
+      "flags": {},
+      "name": "Stakeout",
+      "rating": 4.5,
+      "num": 198,
+      "shortDesc": "This Pokemon's offensive stat is doubled against a target that switched in this turn."
+    }
+  ]
+}

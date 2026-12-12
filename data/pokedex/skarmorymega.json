@@ -1,0 +1,36 @@
+{
+  "id": "skarmorymega",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 227,
+      "name": "Skarmory-Mega",
+      "baseSpecies": "Skarmory",
+      "forme": "Mega",
+      "types": [
+        "Steel",
+        "Flying"
+      ],
+      "baseStats": {
+        "hp": 65,
+        "atk": 140,
+        "def": 110,
+        "spa": 40,
+        "spd": 100,
+        "spe": 110
+      },
+      "abilities": {
+        "0": "Stalwart"
+      },
+      "heightm": 1.7,
+      "weightkg": 40.4,
+      "color": "Gray",
+      "eggGroups": [
+        "Flying"
+      ],
+      "requiredItem": "Skarmorite",
+      "gen": 9,
+      "formeName": "Mega Skarmory"
+    }
+  ]
+}

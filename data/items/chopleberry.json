@@ -1,0 +1,18 @@
+{
+  "id": "chopleberry",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Chople Berry",
+      "spritenum": 71,
+      "isBerry": true,
+      "naturalGift": {
+        "basePower": 80,
+        "type": "Fighting"
+      },
+      "num": 189,
+      "gen": 4,
+      "shortDesc": "Halves damage taken from a supereffective Fighting-type attack. Single use."
+    }
+  ]
+}

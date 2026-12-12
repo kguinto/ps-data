@@ -1,0 +1,19 @@
+{
+  "id": "pidgeotite",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Pidgeotite",
+      "spritenum": 622,
+      "megaStone": {
+        "Pidgeot": "Pidgeot-Mega"
+      },
+      "itemUser": [
+        "Pidgeot"
+      ],
+      "num": 762,
+      "gen": 6,
+      "shortDesc": "If held by a Pidgeot, this item allows it to Mega Evolve in battle."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "covet",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 343,
+      "accuracy": 100,
+      "basePower": 60,
+      "category": "Physical",
+      "name": "Covet",
+      "pp": 20,
+      "priority": 0,
+      "flags": {
+        "contact": 1,
+        "protect": 1,
+        "mirror": 1,
+        "failmefirst": 1,
+        "noassist": 1,
+        "failcopycat": 1
+      },
+      "target": "normal",
+      "type": "Normal",
+      "contestType": "Cute",
+      "desc": "If this attack was successful and the user is not holding an item, it steals the target's held item. A target with the Sticky Hold Ability does not lose its held item if it has not fainted. The target's item is not stolen if it is a Mega Stone and either the user or the target is the species that can Mega Evolve with it. Items lost to this move cannot be regained with Recycle or the Harvest Ability.",
+      "shortDesc": "If the user has no item, it steals the target's."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "ninetalesalola",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 38,
+      "name": "Ninetales-Alola",
+      "baseSpecies": "Ninetales",
+      "forme": "Alola",
+      "types": [
+        "Ice",
+        "Fairy"
+      ],
+      "genderRatio": {
+        "M": 0.25,
+        "F": 0.75
+      },
+      "baseStats": {
+        "hp": 73,
+        "atk": 67,
+        "def": 75,
+        "spa": 81,
+        "spd": 100,
+        "spe": 109
+      },
+      "abilities": {
+        "0": "Snow Cloak",
+        "H": "Snow Warning"
+      },
+      "heightm": 1.1,
+      "weightkg": 19.9,
+      "color": "Blue",
+      "prevo": "Vulpix-Alola",
+      "evoType": "useItem",
+      "evoItem": "Ice Stone",
+      "eggGroups": [
+        "Field"
+      ],
+      "formeName": "Alolan Form"
+    }
+  ]
+}

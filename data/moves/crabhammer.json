@@ -1,0 +1,27 @@
+{
+  "id": "crabhammer",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 152,
+      "accuracy": 95,
+      "basePower": 100,
+      "category": "Physical",
+      "name": "Crabhammer",
+      "pp": 10,
+      "priority": 0,
+      "flags": {
+        "contact": 1,
+        "protect": 1,
+        "mirror": 1,
+        "metronome": 1
+      },
+      "critRatio": 2,
+      "target": "normal",
+      "type": "Water",
+      "contestType": "Tough",
+      "desc": "Has a higher chance for a critical hit.",
+      "shortDesc": "High critical hit ratio."
+    }
+  ]
+}

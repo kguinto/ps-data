@@ -1,0 +1,19 @@
+{
+  "id": "beedrillite",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Beedrillite",
+      "spritenum": 628,
+      "megaStone": {
+        "Beedrill": "Beedrill-Mega"
+      },
+      "itemUser": [
+        "Beedrill"
+      ],
+      "num": 770,
+      "gen": 6,
+      "shortDesc": "If held by a Beedrill, this item allows it to Mega Evolve in battle."
+    }
+  ]
+}

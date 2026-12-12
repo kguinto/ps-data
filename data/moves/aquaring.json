@@ -1,0 +1,33 @@
+{
+  "id": "aquaring",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 392,
+      "accuracy": true,
+      "basePower": 0,
+      "category": "Status",
+      "name": "Aqua Ring",
+      "pp": 20,
+      "priority": 0,
+      "flags": {
+        "snatch": 1,
+        "metronome": 1
+      },
+      "volatileStatus": "aquaring",
+      "condition": {
+        "onResidualOrder": 6
+      },
+      "target": "self",
+      "type": "Water",
+      "zMove": {
+        "boost": {
+          "def": 1
+        }
+      },
+      "contestType": "Beautiful",
+      "desc": "The user has 1/16 of its maximum HP, rounded down, restored at the end of each turn while it remains active. If Big Root is held by the user, the HP recovered is 1.3× normal, rounded half down. If the user uses Baton Pass, the replacement will receive the healing effect.",
+      "shortDesc": "User recovers 1/16 max HP per turn."
+    }
+  ]
+}

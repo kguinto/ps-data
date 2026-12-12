@@ -1,0 +1,28 @@
+{
+  "id": "synthesis",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 235,
+      "accuracy": true,
+      "basePower": 0,
+      "category": "Status",
+      "name": "Synthesis",
+      "pp": 5,
+      "priority": 0,
+      "flags": {
+        "snatch": 1,
+        "heal": 1,
+        "metronome": 1
+      },
+      "target": "self",
+      "type": "Grass",
+      "zMove": {
+        "effect": "clearnegativeboost"
+      },
+      "contestType": "Clever",
+      "desc": "The user restores 1/2 of its maximum HP if Strong Winds or no weather conditions are in effect or if the user is holding Utility Umbrella, 2/3 of its maximum HP if the weather is Intense Sun or Sun, and 1/4 of its maximum HP if the weather is Heavy Rain, Rain, Sandstorm, or Snow, all rounded half down.",
+      "shortDesc": "Heals the user by a weather-dependent amount."
+    }
+  ]
+}

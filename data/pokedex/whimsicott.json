@@ -1,0 +1,37 @@
+{
+  "id": "whimsicott",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 547,
+      "name": "Whimsicott",
+      "types": [
+        "Grass",
+        "Fairy"
+      ],
+      "baseStats": {
+        "hp": 60,
+        "atk": 67,
+        "def": 85,
+        "spa": 77,
+        "spd": 75,
+        "spe": 116
+      },
+      "abilities": {
+        "0": "Prankster",
+        "1": "Infiltrator",
+        "H": "Chlorophyll"
+      },
+      "heightm": 0.7,
+      "weightkg": 6.6,
+      "color": "Green",
+      "prevo": "Cottonee",
+      "evoType": "useItem",
+      "evoItem": "Sun Stone",
+      "eggGroups": [
+        "Fairy",
+        "Grass"
+      ]
+    }
+  ]
+}

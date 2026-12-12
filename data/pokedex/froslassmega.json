@@ -1,0 +1,38 @@
+{
+  "id": "froslassmega",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 478,
+      "name": "Froslass-Mega",
+      "baseSpecies": "Froslass",
+      "forme": "Mega",
+      "types": [
+        "Ice",
+        "Ghost"
+      ],
+      "gender": "F",
+      "baseStats": {
+        "hp": 70,
+        "atk": 80,
+        "def": 70,
+        "spa": 140,
+        "spd": 100,
+        "spe": 120
+      },
+      "abilities": {
+        "0": "Snow Warning"
+      },
+      "heightm": 2.6,
+      "weightkg": 29.6,
+      "color": "White",
+      "eggGroups": [
+        "Fairy",
+        "Mineral"
+      ],
+      "requiredItem": "Froslassite",
+      "gen": 9,
+      "formeName": "Mega Froslass"
+    }
+  ]
+}

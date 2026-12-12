@@ -1,0 +1,19 @@
+{
+  "id": "alakazite",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Alakazite",
+      "spritenum": 579,
+      "megaStone": {
+        "Alakazam": "Alakazam-Mega"
+      },
+      "itemUser": [
+        "Alakazam"
+      ],
+      "num": 679,
+      "gen": 6,
+      "shortDesc": "If held by an Alakazam, this item allows it to Mega Evolve in battle."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "clefablite",
+  "versions": [
+    {
+      "patches": "*",
+      "name": "Clefablite",
+      "spritenum": 544,
+      "megaStone": {
+        "Clefable": "Clefable-Mega"
+      },
+      "itemUser": [
+        "Clefable"
+      ],
+      "num": 2559,
+      "gen": 9,
+      "shortDesc": "If held by a Clefable, this item allows it to Mega Evolve in battle."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "stealthrock",
+  "versions": [
+    {
+      "patches": "*",
+      "num": 446,
+      "accuracy": true,
+      "basePower": 0,
+      "category": "Status",
+      "name": "Stealth Rock",
+      "pp": 20,
+      "priority": 0,
+      "flags": {
+        "reflectable": 1,
+        "metronome": 1,
+        "mustpressure": 1
+      },
+      "sideCondition": "stealthrock",
+      "condition": {},
+      "target": "foeSide",
+      "type": "Rock",
+      "zMove": {
+        "boost": {
+          "def": 1
+        }
+      },
+      "contestType": "Cool",
+      "desc": "Sets up a hazard on the opposing side of the field, damaging each opposing Pokemon that switches in. Fails if the effect is already active on the opposing side. Foes lose 1/32, 1/16, 1/8, 1/4, or 1/2 of their maximum HP, rounded down, based on their weakness to the Rock type; 0.25×, 0.5×, neutral, 2×, or 4×, respectively. Can be removed from the opposing side if any Pokemon uses Tidy Up, or if any opposing Pokemon uses Mortal Spin, Rapid Spin, or Defog successfully, or is hit by Defog.",
+      "shortDesc": "Hurts foes on switch-in. Factors Rock weakness."
+    }
+  ]
+}
