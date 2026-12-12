@@ -3,12 +3,16 @@
   "versions": [
     {
       "patches": "*",
-      "onResidualOrder": 28,
-      "onResidualSubOrder": 2,
       "flags": {},
       "name": "Bad Dreams",
       "rating": 1.5,
       "num": 123,
+      "handlers": {
+        "onResidual": {
+          "order": 28,
+          "subOrder": 2
+        }
+      },
       "desc": "Causes opposing Pokemon to lose 1/8 of their maximum HP, rounded down, at the end of each turn if they are asleep.",
       "shortDesc": "Causes sleeping foes to lose 1/8 of their max HP at the end of each turn."
     }

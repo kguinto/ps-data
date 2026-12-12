@@ -17,8 +17,12 @@
       "sideCondition": "reflect",
       "condition": {
         "duration": 5,
-        "onSideResidualOrder": 26,
-        "onSideResidualSubOrder": 1
+        "handlers": {
+          "onSideResidual": {
+            "order": 26,
+            "subOrder": 1
+          }
+        }
       },
       "target": "allySide",
       "type": "Psychic",

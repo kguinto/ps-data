@@ -19,7 +19,11 @@
       "condition": {
         "noCopy": true,
         "duration": 4,
-        "onResidualOrder": 14
+        "handlers": {
+          "onResidual": {
+            "order": 14
+          }
+        }
       },
       "secondary": {
         "chance": 100,

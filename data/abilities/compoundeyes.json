@@ -3,11 +3,15 @@
   "versions": [
     {
       "patches": "*",
-      "onSourceModifyAccuracyPriority": -1,
       "flags": {},
       "name": "Compound Eyes",
       "rating": 3,
       "num": 14,
+      "handlers": {
+        "onSourceModifyAccuracy": {
+          "priority": -1
+        }
+      },
       "shortDesc": "This Pokemon's moves have their accuracy multiplied by 1.3."
     }
   ]

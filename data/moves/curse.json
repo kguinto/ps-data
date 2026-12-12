@@ -15,7 +15,11 @@
         "metronome": 1
       },
       "condition": {
-        "onResidualOrder": 12
+        "handlers": {
+          "onResidual": {
+            "order": 12
+          }
+        }
       },
       "target": "normal",
       "type": "Ghost",

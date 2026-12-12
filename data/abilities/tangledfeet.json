@@ -3,13 +3,17 @@
   "versions": [
     {
       "patches": "*",
-      "onModifyAccuracyPriority": -1,
       "flags": {
         "breakable": 1
       },
       "name": "Tangled Feet",
       "rating": 1,
       "num": 77,
+      "handlers": {
+        "onModifyAccuracy": {
+          "priority": -1
+        }
+      },
       "shortDesc": "This Pokemon's evasiveness is doubled as long as it is confused."
     }
   ]

@@ -8,9 +8,13 @@
       "fling": {
         "basePower": 30
       },
-      "onAfterMoveSecondarySelfPriority": -1,
       "num": 253,
       "gen": 3,
+      "handlers": {
+        "onAfterMoveSecondarySelf": {
+          "priority": -1
+        }
+      },
       "shortDesc": "After an attack, holder gains 1/8 of the damage in HP dealt to other Pokemon."
     }
   ]

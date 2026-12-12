@@ -3,14 +3,20 @@
   "versions": [
     {
       "patches": "*",
-      "onSourceModifyAtkPriority": 5,
-      "onSourceModifySpAPriority": 5,
       "flags": {
         "breakable": 1
       },
       "name": "Water Bubble",
       "rating": 4.5,
       "num": 199,
+      "handlers": {
+        "onSourceModifyAtk": {
+          "priority": 5
+        },
+        "onSourceModifySpA": {
+          "priority": 5
+        }
+      },
       "desc": "This Pokemon's offensive stat is doubled while using a Water-type attack. If a Pokemon uses a Fire-type attack against this Pokemon, that Pokemon's offensive stat is halved when calculating the damage to this Pokemon. This Pokemon cannot be burned. Gaining this Ability while burned cures it.",
       "shortDesc": "This Pokemon's Water power is 2×; it can't be burned; Fire power against it is halved."
     }

@@ -18,7 +18,11 @@
       "volatileStatus": "ragepowder",
       "condition": {
         "duration": 1,
-        "onFoeRedirectTargetPriority": 1
+        "handlers": {
+          "onFoeRedirectTarget": {
+            "priority": 1
+          }
+        }
       },
       "target": "self",
       "type": "Bug",

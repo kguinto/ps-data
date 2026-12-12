@@ -20,7 +20,11 @@
       "volatileStatus": "attract",
       "condition": {
         "noCopy": true,
-        "onBeforeMovePriority": 2
+        "handlers": {
+          "onBeforeMove": {
+            "priority": 2
+          }
+        }
       },
       "target": "normal",
       "type": "Normal",

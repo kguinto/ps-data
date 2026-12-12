@@ -15,7 +15,11 @@
       "selfSwitch": true,
       "condition": {
         "duration": 1,
-        "onBeforeMovePriority": 100
+        "handlers": {
+          "onBeforeMove": {
+            "priority": 100
+          }
+        }
       },
       "target": "all",
       "type": "Ice",

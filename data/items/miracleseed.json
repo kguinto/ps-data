@@ -8,9 +8,13 @@
         "basePower": 30
       },
       "spritenum": 292,
-      "onBasePowerPriority": 15,
       "num": 239,
       "gen": 2,
+      "handlers": {
+        "onBasePower": {
+          "priority": 15
+        }
+      },
       "shortDesc": "Holder's Grass-type attacks have 1.2× power."
     }
   ]

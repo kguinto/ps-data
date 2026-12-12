@@ -3,12 +3,16 @@
   "versions": [
     {
       "patches": "*",
-      "onResidualOrder": 28,
-      "onResidualSubOrder": 2,
       "flags": {},
       "name": "Harvest",
       "rating": 2.5,
       "num": 139,
+      "handlers": {
+        "onResidual": {
+          "order": 28,
+          "subOrder": 2
+        }
+      },
       "desc": "If the last item this Pokemon used is a Berry, there is a 50% chance it gets restored at the end of each turn. If Sun is active, this chance is 100%.",
       "shortDesc": "If last item used is a Berry, 50% chance to restore it each end of turn. 100% in Sun."
     }

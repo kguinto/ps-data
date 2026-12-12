@@ -3,11 +3,15 @@
   "versions": [
     {
       "patches": "*",
-      "onBasePowerPriority": 19,
       "flags": {},
       "name": "Toxic Boost",
       "rating": 3,
       "num": 137,
+      "handlers": {
+        "onBasePower": {
+          "priority": 19
+        }
+      },
       "desc": "While this Pokemon is poisoned, the power of its physical attacks is multiplied by 2.",
       "shortDesc": "While this Pokemon is poisoned, its physical attacks have 2× power."
     }

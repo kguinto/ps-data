@@ -16,7 +16,11 @@
       },
       "volatileStatus": "charge",
       "condition": {
-        "onBasePowerPriority": 9
+        "handlers": {
+          "onBasePower": {
+            "priority": 9
+          }
+        }
       },
       "boosts": {
         "spd": 1

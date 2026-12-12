@@ -3,14 +3,20 @@
   "versions": [
     {
       "patches": "*",
-      "onSourceModifyAtkPriority": 6,
-      "onSourceModifySpAPriority": 5,
       "flags": {
         "breakable": 1
       },
       "name": "Thick Fat",
       "rating": 3.5,
       "num": 47,
+      "handlers": {
+        "onSourceModifyAtk": {
+          "priority": 6
+        },
+        "onSourceModifySpA": {
+          "priority": 5
+        }
+      },
       "desc": "If a Pokemon uses a Fire- or Ice-type attack against this Pokemon, that Pokemon's offensive stat is halved when calculating the damage to this Pokemon.",
       "shortDesc": "Fire-/Ice-type moves against this Pokemon deal damage with a halved offensive stat."
     }

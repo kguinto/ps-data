@@ -17,8 +17,12 @@
       "pseudoWeather": "magicroom",
       "condition": {
         "duration": 5,
-        "onFieldResidualOrder": 27,
-        "onFieldResidualSubOrder": 6
+        "handlers": {
+          "onFieldResidual": {
+            "order": 27,
+            "subOrder": 6
+          }
+        }
       },
       "target": "all",
       "type": "Psychic",

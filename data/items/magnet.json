@@ -8,9 +8,13 @@
       "fling": {
         "basePower": 30
       },
-      "onBasePowerPriority": 15,
       "num": 242,
       "gen": 2,
+      "handlers": {
+        "onBasePower": {
+          "priority": 15
+        }
+      },
       "shortDesc": "Holder's Electric-type attacks have 1.2× power."
     }
   ]

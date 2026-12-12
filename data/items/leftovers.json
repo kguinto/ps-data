@@ -8,10 +8,14 @@
       "fling": {
         "basePower": 10
       },
-      "onResidualOrder": 5,
-      "onResidualSubOrder": 4,
       "num": 234,
       "gen": 2,
+      "handlers": {
+        "onResidual": {
+          "order": 5,
+          "subOrder": 4
+        }
+      },
       "shortDesc": "At the end of every turn, holder restores 1/16 of its max HP."
     }
   ]

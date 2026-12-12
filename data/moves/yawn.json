@@ -20,7 +20,11 @@
       "condition": {
         "noCopy": true,
         "duration": 2,
-        "onResidualOrder": 23
+        "handlers": {
+          "onResidual": {
+            "order": 23
+          }
+        }
       },
       "target": "normal",
       "type": "Normal",

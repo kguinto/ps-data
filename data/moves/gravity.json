@@ -17,9 +17,15 @@
       "pseudoWeather": "gravity",
       "condition": {
         "duration": 5,
-        "onBeforeMovePriority": 6,
-        "onFieldResidualOrder": 27,
-        "onFieldResidualSubOrder": 2
+        "handlers": {
+          "onBeforeMove": {
+            "priority": 6
+          },
+          "onFieldResidual": {
+            "order": 27,
+            "subOrder": 2
+          }
+        }
       },
       "target": "all",
       "type": "Psychic",

@@ -9,8 +9,6 @@
         "basePower": 30,
         "status": "par"
       },
-      "onModifyAtkPriority": 1,
-      "onModifySpAPriority": 1,
       "itemUser": [
         "Pikachu",
         "Pikachu-Cosplay",
@@ -31,6 +29,14 @@
       ],
       "num": 236,
       "gen": 2,
+      "handlers": {
+        "onModifyAtk": {
+          "priority": 1
+        },
+        "onModifySpA": {
+          "priority": 1
+        }
+      },
       "shortDesc": "If held by a Pikachu, its Attack and Sp. Atk are doubled."
     }
   ]

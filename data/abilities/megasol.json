@@ -3,11 +3,15 @@
   "versions": [
     {
       "patches": "*",
-      "onWeatherModifyDamagePriority": 1,
       "flags": {},
       "name": "Mega Sol",
       "rating": 3,
       "num": 315,
+      "handlers": {
+        "onWeatherModifyDamage": {
+          "priority": 1
+        }
+      },
       "shortDesc": "This Pokemon's moves are used as if the effects of Sun were active."
     }
   ]

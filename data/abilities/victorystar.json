@@ -3,11 +3,15 @@
   "versions": [
     {
       "patches": "*",
-      "onAnyModifyAccuracyPriority": -1,
       "flags": {},
       "name": "Victory Star",
       "rating": 2,
       "num": 162,
+      "handlers": {
+        "onAnyModifyAccuracy": {
+          "priority": -1
+        }
+      },
       "shortDesc": "This Pokemon and its allies' moves have their accuracy multiplied by 1.1."
     }
   ]

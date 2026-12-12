@@ -5,8 +5,14 @@
       "patches": "*",
       "condition": {
         "noCopy": true,
-        "onModifyAtkPriority": 5,
-        "onModifySpAPriority": 5
+        "handlers": {
+          "onModifyAtk": {
+            "priority": 5
+          },
+          "onModifySpA": {
+            "priority": 5
+          }
+        }
       },
       "flags": {
         "breakable": 1

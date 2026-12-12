@@ -3,11 +3,15 @@
   "versions": [
     {
       "patches": "*",
-      "onAllyBasePowerPriority": 22,
       "flags": {},
       "name": "Steely Spirit",
       "rating": 3.5,
       "num": 252,
+      "handlers": {
+        "onAllyBasePower": {
+          "priority": 22
+        }
+      },
       "desc": "This Pokemon and its allies' Steel-type moves have their power multiplied by 1.5. This affects Doom Desire even if the user is not on the field.",
       "shortDesc": "This Pokemon and its allies' Steel-type moves have their power multiplied by 1.5."
     }

@@ -9,10 +9,14 @@
         "basePower": 30,
         "status": "tox"
       },
-      "onResidualOrder": 28,
-      "onResidualSubOrder": 3,
       "num": 272,
       "gen": 4,
+      "handlers": {
+        "onResidual": {
+          "order": 28,
+          "subOrder": 3
+        }
+      },
       "shortDesc": "At the end of every turn, this item attempts to badly poison the holder."
     }
   ]

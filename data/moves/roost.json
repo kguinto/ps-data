@@ -24,8 +24,14 @@
       },
       "condition": {
         "duration": 1,
-        "onResidualOrder": 25,
-        "onTypePriority": -1
+        "handlers": {
+          "onResidual": {
+            "order": 25
+          },
+          "onType": {
+            "priority": -1
+          }
+        }
       },
       "target": "self",
       "type": "Flying",

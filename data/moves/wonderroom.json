@@ -17,8 +17,12 @@
       "pseudoWeather": "wonderroom",
       "condition": {
         "duration": 5,
-        "onFieldResidualOrder": 27,
-        "onFieldResidualSubOrder": 5
+        "handlers": {
+          "onFieldResidual": {
+            "order": 27,
+            "subOrder": 5
+          }
+        }
       },
       "target": "all",
       "type": "Psychic",

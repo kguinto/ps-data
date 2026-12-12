@@ -3,13 +3,17 @@
   "versions": [
     {
       "patches": "*",
-      "onModifyMovePriority": -5,
       "flags": {
         "breakable": 1
       },
       "name": "Mind's Eye",
       "rating": 0,
       "num": 300,
+      "handlers": {
+        "onModifyMove": {
+          "priority": -5
+        }
+      },
       "desc": "This Pokemon can hit Ghost types with Normal- and Fighting-type moves. Prevents other Pokemon from lowering this Pokemon's accuracy stat stage. This Pokemon ignores a target's evasiveness stat stage.",
       "shortDesc": "Fighting, Normal moves hit Ghost. Accuracy can't be lowered, ignores evasiveness."
     }

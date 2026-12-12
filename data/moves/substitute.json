@@ -17,7 +17,11 @@
       },
       "volatileStatus": "substitute",
       "condition": {
-        "onTryPrimaryHitPriority": -1
+        "handlers": {
+          "onTryPrimaryHit": {
+            "priority": -1
+          }
+        }
       },
       "target": "self",
       "type": "Normal",

@@ -8,12 +8,16 @@
       "fling": {
         "basePower": 10
       },
-      "onSwitchInPriority": -1,
       "boosts": {
         "spd": 1
       },
       "num": 883,
       "gen": 7,
+      "handlers": {
+        "onSwitchIn": {
+          "priority": -1
+        }
+      },
       "shortDesc": "If the terrain is Misty Terrain, raises holder's Sp. Def by 1 stage. Single use."
     }
   ]

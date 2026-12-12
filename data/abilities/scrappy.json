@@ -3,11 +3,15 @@
   "versions": [
     {
       "patches": "*",
-      "onModifyMovePriority": -5,
       "flags": {},
       "name": "Scrappy",
       "rating": 3,
       "num": 113,
+      "handlers": {
+        "onModifyMove": {
+          "priority": -5
+        }
+      },
       "desc": "This Pokemon can hit Ghost types with Normal- and Fighting-type moves. This Pokemon is immune to the effect of the Intimidate Ability.",
       "shortDesc": "Fighting, Normal moves hit Ghost. Immune to Intimidate."
     }

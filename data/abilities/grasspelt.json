@@ -3,13 +3,17 @@
   "versions": [
     {
       "patches": "*",
-      "onModifyDefPriority": 6,
       "flags": {
         "breakable": 1
       },
       "name": "Grass Pelt",
       "rating": 0.5,
       "num": 179,
+      "handlers": {
+        "onModifyDef": {
+          "priority": 6
+        }
+      },
       "shortDesc": "If Grassy Terrain is active, this Pokemon's Defense is multiplied by 1.5."
     }
   ]

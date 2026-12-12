@@ -16,7 +16,11 @@
       },
       "volatileStatus": "aquaring",
       "condition": {
-        "onResidualOrder": 6
+        "handlers": {
+          "onResidual": {
+            "order": 6
+          }
+        }
       },
       "target": "self",
       "type": "Water",

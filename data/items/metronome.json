@@ -9,7 +9,11 @@
         "basePower": 30
       },
       "condition": {
-        "onTryMovePriority": -2
+        "handlers": {
+          "onTryMove": {
+            "priority": -2
+          }
+        }
       },
       "num": 277,
       "gen": 4,

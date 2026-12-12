@@ -17,7 +17,11 @@
       },
       "volatileStatus": "octolock",
       "condition": {
-        "onResidualOrder": 14
+        "handlers": {
+          "onResidual": {
+            "order": 14
+          }
+        }
       },
       "target": "normal",
       "type": "Fighting",

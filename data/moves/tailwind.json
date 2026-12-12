@@ -18,8 +18,12 @@
       "sideCondition": "tailwind",
       "condition": {
         "duration": 4,
-        "onSideResidualOrder": 26,
-        "onSideResidualSubOrder": 5
+        "handlers": {
+          "onSideResidual": {
+            "order": 26,
+            "subOrder": 5
+          }
+        }
       },
       "target": "allySide",
       "type": "Flying",

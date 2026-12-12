@@ -3,14 +3,20 @@
   "versions": [
     {
       "patches": "*",
-      "onSourceModifyAtkPriority": 6,
-      "onSourceModifySpAPriority": 5,
       "flags": {
         "breakable": 1
       },
       "name": "Heatproof",
       "rating": 2,
       "num": 85,
+      "handlers": {
+        "onSourceModifyAtk": {
+          "priority": 6
+        },
+        "onSourceModifySpA": {
+          "priority": 5
+        }
+      },
       "desc": "If a Pokemon uses a Fire-type attack against this Pokemon, that Pokemon's offensive stat is halved when calculating the damage to this Pokemon. This Pokemon takes half of the usual burn damage, rounded down.",
       "shortDesc": "Fire damage against this Pokemon is dealt with 1/2 offensive stat; 1/2 burn damage."
     }

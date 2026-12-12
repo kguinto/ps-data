@@ -3,7 +3,6 @@
   "versions": [
     {
       "patches": "*",
-      "onModifyMovePriority": -1,
       "flags": {
         "failroleplay": 1,
         "noreceiver": 1,
@@ -15,6 +14,11 @@
       "name": "Battle Bond",
       "rating": 3.5,
       "num": 210,
+      "handlers": {
+        "onModifyMove": {
+          "priority": -1
+        }
+      },
       "desc": "If this Pokemon is a Greninja, its Attack, Special Attack, and Speed are raised by 1 stage if it attacks and knocks out another Pokemon. This effect can only happen once per battle.",
       "shortDesc": "After KOing a Pokemon: raises Attack, Sp. Atk, Speed by 1 stage. Once per battle."
     }

@@ -20,8 +20,14 @@
       "volatileStatus": "taunt",
       "condition": {
         "duration": 3,
-        "onResidualOrder": 15,
-        "onBeforeMovePriority": 5
+        "handlers": {
+          "onBeforeMove": {
+            "priority": 5
+          },
+          "onResidual": {
+            "order": 15
+          }
+        }
       },
       "target": "normal",
       "type": "Dark",

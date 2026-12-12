@@ -3,11 +3,15 @@
   "versions": [
     {
       "patches": "*",
-      "onModifyMovePriority": -1,
       "flags": {},
       "name": "Stench",
       "rating": 0.5,
       "num": 1,
+      "handlers": {
+        "onModifyMove": {
+          "priority": -1
+        }
+      },
       "desc": "This Pokemon's attacks without a chance to make the target flinch gain a 10% chance to make the target flinch.",
       "shortDesc": "This Pokemon's attacks without a chance to flinch gain a 10% chance to flinch."
     }

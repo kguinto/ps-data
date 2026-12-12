@@ -3,7 +3,6 @@
   "versions": [
     {
       "patches": "*",
-      "onSwitchInPriority": 1,
       "flags": {
         "failroleplay": 1,
         "noreceiver": 1,
@@ -15,6 +14,11 @@
       "name": "As One (Spectrier)",
       "rating": 3.5,
       "num": 267,
+      "handlers": {
+        "onSwitchIn": {
+          "priority": 1
+        }
+      },
       "shortDesc": "Combination of the Unnerve and Grim Neigh Abilities."
     }
   ]

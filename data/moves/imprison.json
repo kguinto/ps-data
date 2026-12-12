@@ -19,7 +19,11 @@
       "volatileStatus": "imprison",
       "condition": {
         "noCopy": true,
-        "onFoeBeforeMovePriority": 4
+        "handlers": {
+          "onFoeBeforeMove": {
+            "priority": 4
+          }
+        }
       },
       "target": "self",
       "type": "Psychic",

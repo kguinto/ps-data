@@ -21,7 +21,11 @@
       },
       "condition": {
         "noCopy": true,
-        "onBeforeMovePriority": 100
+        "handlers": {
+          "onBeforeMove": {
+            "priority": 100
+          }
+        }
       },
       "target": "normal",
       "type": "Dragon",

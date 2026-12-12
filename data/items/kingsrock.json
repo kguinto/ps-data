@@ -9,9 +9,13 @@
         "basePower": 30,
         "volatileStatus": "flinch"
       },
-      "onModifyMovePriority": -1,
       "num": 221,
       "gen": 2,
+      "handlers": {
+        "onModifyMove": {
+          "priority": -1
+        }
+      },
       "desc": "Holder's attacks without a chance to make the target flinch gain a 10% chance to make the target flinch. Evolves Poliwhirl into Politoed and Slowpoke into Slowking when traded.",
       "shortDesc": "Holder's attacks without a chance to flinch gain a 10% chance to flinch."
     }

@@ -17,7 +17,11 @@
       },
       "volatileStatus": "ingrain",
       "condition": {
-        "onResidualOrder": 7
+        "handlers": {
+          "onResidual": {
+            "order": 7
+          }
+        }
       },
       "target": "self",
       "type": "Grass",

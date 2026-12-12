@@ -19,7 +19,11 @@
       "volatileStatus": "kingsshield",
       "condition": {
         "duration": 1,
-        "onTryHitPriority": 3
+        "handlers": {
+          "onTryHit": {
+            "priority": 3
+          }
+        }
       },
       "target": "self",
       "type": "Steel",

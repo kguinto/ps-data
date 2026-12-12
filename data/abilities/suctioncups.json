@@ -3,13 +3,17 @@
   "versions": [
     {
       "patches": "*",
-      "onDragOutPriority": 1,
       "flags": {
         "breakable": 1
       },
       "name": "Suction Cups",
       "rating": 1,
       "num": 21,
+      "handlers": {
+        "onDragOut": {
+          "priority": 1
+        }
+      },
       "shortDesc": "This Pokemon cannot be forced to switch out by another Pokemon's attack or item."
     }
   ]

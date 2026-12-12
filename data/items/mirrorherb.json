@@ -8,10 +8,16 @@
       "fling": {
         "basePower": 30
       },
-      "onAnySwitchInPriority": -3,
-      "onResidualOrder": 29,
       "num": 1883,
       "gen": 9,
+      "handlers": {
+        "onAnySwitchIn": {
+          "priority": -3
+        },
+        "onResidual": {
+          "order": 29
+        }
+      },
       "shortDesc": "When an opposing Pokemon raises a stat stage, the holder copies it. Single use."
     }
   ]

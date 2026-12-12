@@ -18,10 +18,18 @@
       "condition": {
         "effectType": "Terrain",
         "duration": 5,
-        "onTryHitPriority": 4,
-        "onBasePowerPriority": 6,
-        "onFieldResidualOrder": 27,
-        "onFieldResidualSubOrder": 7
+        "handlers": {
+          "onBasePower": {
+            "priority": 6
+          },
+          "onFieldResidual": {
+            "order": 27,
+            "subOrder": 7
+          },
+          "onTryHit": {
+            "priority": 4
+          }
+        }
       },
       "target": "all",
       "type": "Psychic",

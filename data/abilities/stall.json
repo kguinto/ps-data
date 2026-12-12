@@ -3,11 +3,15 @@
   "versions": [
     {
       "patches": "*",
-      "onFractionalPriority": -0.1,
       "flags": {},
       "name": "Stall",
       "rating": -1,
       "num": 100,
+      "handlers": {
+        "onFractionalPriority": {
+          "value": -0.1
+        }
+      },
       "shortDesc": "This Pokemon moves last among Pokemon using the same or greater priority moves."
     }
   ]

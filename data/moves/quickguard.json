@@ -16,7 +16,11 @@
       "sideCondition": "quickguard",
       "condition": {
         "duration": 1,
-        "onTryHitPriority": 4
+        "handlers": {
+          "onTryHit": {
+            "priority": 4
+          }
+        }
       },
       "target": "allySide",
       "type": "Fighting",

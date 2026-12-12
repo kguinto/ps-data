@@ -8,10 +8,14 @@
       "fling": {
         "basePower": 10
       },
-      "onModifySpAPriority": 1,
       "isChoice": true,
       "num": 297,
       "gen": 4,
+      "handlers": {
+        "onModifySpA": {
+          "priority": 1
+        }
+      },
       "shortDesc": "Holder's Sp. Atk is 1.5×, but it can only select the first move it executes."
     }
   ]
