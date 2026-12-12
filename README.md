@@ -5,9 +5,9 @@ Game data is versioned by **game patch**. Legality is versioned per **VGC
 regulation**, and within a regulation by patch too.
 
 `data/` is laid out for the sync and for reviewing its output, not for
-consumers. Use the package built from it instead (see [Packages](#packages)):
-a Rust crate in `packages/rust`, named `ps-data` and not published to a
-registry yet. A JS/TS package is planned.
+consumers. Use the packages built from it instead (see [Packages](#packages)):
+a JS/TS package in `packages/js` and a Rust crate in `packages/rust`, both
+named `ps-data` and neither published to a registry yet.
 
 ## Output
 
@@ -438,8 +438,14 @@ output is wrong, fix the transform in `src/snapshot.ts` or `src/history.ts`.
 
 ## Packages
 
-The Rust crate embeds `data/` and exposes the raw versioned tables, and a
-view of the game as of one patch.
+Both packages embed `data/` and expose the same API: the raw versioned
+tables, and a view of the game as of one patch.
+
+```ts
+import { patch, latest } from 'ps-data';                 // packages/js
+patch('2026.9.9').moves.rockslide?.accuracy;             // 90
+latest().regulation('M-C')?.learnset('venusaurmega');    // Venusaur's moves, limited to M-C
+```
 
 ```rust
 let p = ps_data::patch("2026.9.9".parse()?)?;            // packages/rust
@@ -462,13 +468,18 @@ assert_eq!(p.moves["rockslide"].accuracy, ps_data::Accuracy::Percent(90));
 Building:
 
 ```sh
-pnpm build:packages   # the Rust crate
-pnpm test:packages    # its tests
+pnpm build:packages   # packages/js/dist and the Rust crate
+pnpm test:packages    # both packages' tests, then a parity check between them
 ```
 
-The crate parses every file in `data/` with `deny_unknown_fields` and checks
-that it round-trips, so a field upstream adds fails the package tests until
-the types are updated.
+Each package checks every file in `data/` against its types: the JS package
+compiles the data as typed literals (no unknown fields), and the Rust crate
+parses it with `deny_unknown_fields` and checks that it round-trips. The
+parity check (`packages/parity.ts`) runs the same queries through both, for
+every recorded patch and some unrecorded ones, and fails on any difference.
+
+A field upstream adds therefore fails the package tests until the types are
+updated, in both packages.
 
 ## Tests
 
