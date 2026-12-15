@@ -1,0 +1,148 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+  checks: write # dorny/test-reporter publishes each suite as a check run
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  # Pull requests from forks get a read-only token and can't create check
+  # runs, so they skip the reports; the test steps still pass or fail the job.
+  CAN_REPORT: ${{ github.event_name == 'push' || github.event.pull_request.head.repo.full_name == github.repository }}
+
+jobs:
+  # Which packages exist. The package jobs below skip until their package
+  # lands on the branch, so this workflow can merge ahead of them.
+  packages:
+    name: Detect packages
+    runs-on: ubuntu-latest
+    outputs:
+      rust: ${{ steps.detect.outputs.rust }}
+      js: ${{ steps.detect.outputs.js }}
+    steps:
+      - uses: actions/checkout@v6
+      - id: detect
+        run: |
+          echo "rust=$([ -f packages/rust/Cargo.toml ] && echo true || echo false)" >> "$GITHUB_OUTPUT"
+          echo "js=$([ -f packages/js/package.json ] && echo true || echo false)" >> "$GITHUB_OUTPUT"
+
+  sync:
+    name: Sync (src/)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: pnpm/action-setup@v6
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22.18 # the minimum in package.json's engines
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm typecheck
+      # `pnpm test` plus a JUnit reporter. Reporter flags must come before
+      # the glob, so this can't pass them through `pnpm test --`.
+      - name: Test
+        run: >-
+          node --test
+          --test-reporter=spec --test-reporter-destination=stdout
+          --test-reporter=junit --test-reporter-destination=junit.xml
+          'test/**/*.test.ts'
+      - uses: dorny/test-reporter@v3
+        if: ${{ !cancelled() && env.CAN_REPORT == 'true' }}
+        with:
+          name: Sync tests
+          path: junit.xml
+          reporter: java-junit
+          use-actions-summary: 'false' # a check run per suite, not the job summary
+
+  js-package:
+    name: JS package (packages/js)
+    needs: packages
+    if: needs.packages.outputs.js == 'true'
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: packages/js
+    steps:
+      - uses: actions/checkout@v6
+      - uses: pnpm/action-setup@v6
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22.18
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm typecheck
+      # The package's `test` script with a JUnit reporter (see the sync job).
+      - name: Test
+        run: >-
+          node scripts/bundle.ts &&
+          node --test
+          --test-reporter=spec --test-reporter-destination=stdout
+          --test-reporter=junit --test-reporter-destination=junit.xml
+          'test/**/*.test.ts'
+      - uses: dorny/test-reporter@v3
+        if: ${{ !cancelled() && env.CAN_REPORT == 'true' }}
+        with:
+          name: JS package tests
+          path: packages/js/junit.xml
+          reporter: java-junit
+          use-actions-summary: 'false' # a check run per suite, not the job summary
+
+  rust:
+    name: Rust crate (packages/rust)
+    needs: packages
+    if: needs.packages.outputs.rust == 'true'
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: packages/rust
+    steps:
+      - uses: actions/checkout@v6
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: clippy, rustfmt
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: packages/rust
+      - uses: taiki-e/install-action@nextest
+      - run: cargo fmt --check
+      - run: cargo clippy --all-targets -- -D warnings
+      - run: cargo nextest run --profile ci
+      # nextest doesn't run doctests.
+      - run: cargo test --doc
+      - uses: dorny/test-reporter@v3
+        if: ${{ !cancelled() && env.CAN_REPORT == 'true' }}
+        with:
+          name: Rust tests
+          path: packages/rust/target/nextest/ci/junit.xml
+          reporter: java-junit
+          use-actions-summary: 'false' # a check run per suite, not the job summary
+
+  parity:
+    name: JS/Rust parity
+    needs: packages
+    # packages/parity.ts arrives with the JS package and needs both.
+    if: needs.packages.outputs.js == 'true' && needs.packages.outputs.rust == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: pnpm/action-setup@v6
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22.18
+          cache: pnpm
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: packages/rust
+      - run: pnpm install --frozen-lockfile
+      - run: node scripts/bundle.ts
+        working-directory: packages/js
+      - run: node packages/parity.ts
