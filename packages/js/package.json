@@ -1,0 +1,28 @@
+{
+  "name": "ps-data",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Pokémon Showdown's Champions data, versioned by game patch, with regulation whitelists.",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "data",
+    "dist"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "bundle": "node scripts/bundle.ts",
+    "build": "node scripts/bundle.ts && tsc -p tsconfig.build.json",
+    "test": "node scripts/bundle.ts && node --test 'test/**/*.test.ts'",
+    "typecheck": "node scripts/bundle.ts && tsc && node scripts/check-data-types.ts"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.2",
+    "typescript": "6.0.3"
+  }
+}

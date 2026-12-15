@@ -10,8 +10,8 @@
     "sync": "node src/sync.ts",
     "test": "node --test 'test/**/*.test.ts'",
     "typecheck": "tsc",
-    "build:packages": "cargo build --manifest-path packages/rust/Cargo.toml",
-    "test:packages": "cargo test --manifest-path packages/rust/Cargo.toml"
+    "build:packages": "pnpm -C packages/js build && cargo build --manifest-path packages/rust/Cargo.toml",
+    "test:packages": "pnpm -C packages/js typecheck && pnpm -C packages/js test && cargo test --manifest-path packages/rust/Cargo.toml && node packages/parity.ts"
   },
   "devDependencies": {
     "@types/node": "22.20.2",

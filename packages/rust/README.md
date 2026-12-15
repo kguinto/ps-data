@@ -48,6 +48,7 @@ functions only). Each struct's `iter()` walks the handlers an entity has.
 
 ```sh
 cargo test
+cargo run --example dump   # what packages/parity.ts compares with the JS package
 ```
 
 The tests parse every table and check that it round-trips through the types
