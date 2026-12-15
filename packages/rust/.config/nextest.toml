@@ -1,0 +1,10 @@
+# cargo-nextest profiles. CI runs `cargo nextest run --profile ci`, which
+# writes JUnit XML for .github/workflows/ci.yml to publish as a check.
+
+[profile.ci]
+# Run every test and report all failures, not just the first.
+fail-fast = false
+
+[profile.ci.junit]
+# Relative to target/nextest/ci/.
+path = "junit.xml"
