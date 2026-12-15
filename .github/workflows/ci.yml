@@ -60,6 +60,7 @@ jobs:
           name: Sync tests
           path: junit.xml
           reporter: java-junit
+          use-actions-summary: 'false' # a check run per suite, not the job summary
 
   js-package:
     name: JS package (packages/js)
@@ -92,6 +93,7 @@ jobs:
           name: JS package tests
           path: packages/js/junit.xml
           reporter: java-junit
+          use-actions-summary: 'false' # a check run per suite, not the job summary
 
   rust:
     name: Rust crate (packages/rust)
@@ -121,6 +123,7 @@ jobs:
           name: Rust tests
           path: packages/rust/target/nextest/ci/junit.xml
           reporter: java-junit
+          use-actions-summary: 'false' # a check run per suite, not the job summary
 
   parity:
     name: JS/Rust parity
