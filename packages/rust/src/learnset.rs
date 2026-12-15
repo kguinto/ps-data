@@ -243,6 +243,39 @@ mod tests {
     }
 
     #[test]
+    fn battle_only_list_uses_its_first_entry() {
+        // Showdown's Necrozma-Ultra; no Champions species has a list today.
+        let ultra = forme("Necrozma-Ultra", "Necrozma", |s| {
+            s.forme = Some("Ultra".into());
+            s.battle_only = Some(OneOrMany::Many(vec![
+                "Necrozma-Dawn-Wings".into(),
+                "Necrozma-Dusk-Mane".into(),
+            ]));
+        });
+        assert_eq!(changes_from(&ultra), Some("Necrozma-Dawn-Wings"));
+
+        let dex = [
+            species("Necrozma"),
+            forme("Necrozma-Dusk-Mane", "Necrozma", |s| {
+                s.changes_from = Some("Necrozma".into())
+            }),
+            forme("Necrozma-Dawn-Wings", "Necrozma", |s| {
+                s.changes_from = Some("Necrozma".into())
+            }),
+            ultra,
+        ];
+        let ls = [
+            ("necrozma", learn(&["photongeyser"])),
+            ("necrozmaduskmane", learn(&["sunsteelstrike"])),
+            ("necrozmadawnwings", learn(&["moongeistbeam"])),
+        ];
+        assert_eq!(
+            resolve(&dex, &ls, "necrozmaultra").unwrap(),
+            ["moongeistbeam", "photongeyser"]
+        );
+    }
+
+    #[test]
     fn changes_from_continues_after_a_learnset_except_kyurem() {
         let dex = [
             species("Rotom"),
