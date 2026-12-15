@@ -5,8 +5,9 @@ Game data is versioned by **game patch**. Legality is versioned per **VGC
 regulation**, and within a regulation by patch too.
 
 `data/` is laid out for the sync and for reviewing its output, not for
-consumers. Packages built from it (npm, Rust crate, CDN files) are planned but
-don't exist yet. Until they do, `data/` is the only output.
+consumers. Use the package built from it instead (see [Packages](#packages)):
+a Rust crate in `packages/rust`, named `ps-data` and not published to a
+registry yet. A JS/TS package is planned.
 
 ## Output
 
@@ -188,8 +189,8 @@ fragments (`[]` for functions only):
 
 It merges the declarations of every commit the tables were built from (the
 synced commit and both ends of each patch; `manifest.json` lists them under
-`handlers`), so it covers every version in `data/`. The planned packages
-will generate their handler types from it.
+`handlers`), so it covers every version in `data/`. The packages generate
+their handler types from it.
 
 ## Patches
 
@@ -434,6 +435,40 @@ Warnings, printed but not fatal:
 
 The files in `data/` are generated. To change them, rerun `pnpm sync`. If the
 output is wrong, fix the transform in `src/snapshot.ts` or `src/history.ts`.
+
+## Packages
+
+The Rust crate embeds `data/` and exposes the raw versioned tables, and a
+view of the game as of one patch.
+
+```rust
+let p = ps_data::patch("2026.9.9".parse()?)?;            // packages/rust
+assert_eq!(p.moves["rockslide"].accuracy, ps_data::Accuracy::Percent(90));
+```
+
+- `patch(id)` accepts any `YYYY.M.D` from the first patch on, so a patch
+  nobody recorded reads as the recorded patch in effect. `latest()` is the
+  newest.
+- A patch's tables hold the version of every entity that exists in it. Its
+  `regulations` are those played in it, and `regulation(name)` gives that
+  regulation's whitelist for the patch.
+- `learnset(species)` is a species' full learnset, as Showdown resolves it:
+  a forme without a learnset of its own (Megas, battle-only formes) uses its
+  `changesFrom`, which Showdown fills in from `battleOnly`, or else its base
+  species. A regulation's `learnset` limits that to the regulation's moves.
+- Types are complete: every field in `data/` is typed, and handlers are typed
+  per kind from `handlers.json`, down to the constants each may be.
+
+Building:
+
+```sh
+pnpm build:packages   # the Rust crate
+pnpm test:packages    # its tests
+```
+
+The crate parses every file in `data/` with `deny_unknown_fields` and checks
+that it round-trips, so a field upstream adds fails the package tests until
+the types are updated.
 
 ## Tests
 

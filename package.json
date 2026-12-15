@@ -9,7 +9,9 @@
   "scripts": {
     "sync": "node src/sync.ts",
     "test": "node --test 'test/**/*.test.ts'",
-    "typecheck": "tsc"
+    "typecheck": "tsc",
+    "build:packages": "cargo build --manifest-path packages/rust/Cargo.toml",
+    "test:packages": "cargo test --manifest-path packages/rust/Cargo.toml"
   },
   "devDependencies": {
     "@types/node": "22.20.2",

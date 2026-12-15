@@ -1,0 +1,14 @@
+[package]
+name = "ps-data"
+version = "0.0.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Pokémon Showdown's Champions data, versioned by game patch, with regulation whitelists."
+publish = false
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[build-dependencies]
+serde_json = "1"
