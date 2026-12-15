@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { describe, it } from 'node:test';
-import { fullLearnset, toID } from '../src/learnset.ts';
+import { changesFrom, fullLearnset, toID } from '../src/learnset.ts';
 import type { Learnset, Species } from '../src/types.ts';
 
 const species = (name: string, extra: Partial<Species> = {}): Species => ({
@@ -44,6 +44,29 @@ describe('fullLearnset', () => {
       species('Floette-Mega', { baseSpecies: 'Floette', forme: 'Mega', battleOnly: 'Floette-Eternal' }),
     );
     assert.deepEqual(fullLearnset('floettemega', pokedex, { floetteeternal: learn(['lightofruin']) }), ['lightofruin']);
+  });
+
+  it('uses the first entry of a battleOnly list (Necrozma-Ultra)', () => {
+    // Showdown's Necrozma-Ultra; no Champions species has a list today.
+    const ultra = species('Necrozma-Ultra', {
+      baseSpecies: 'Necrozma',
+      forme: 'Ultra',
+      battleOnly: ['Necrozma-Dawn-Wings', 'Necrozma-Dusk-Mane'],
+    });
+    assert.equal(changesFrom(ultra), 'Necrozma-Dawn-Wings');
+
+    const pokedex = dex(
+      species('Necrozma'),
+      species('Necrozma-Dusk-Mane', { baseSpecies: 'Necrozma', changesFrom: 'Necrozma' }),
+      species('Necrozma-Dawn-Wings', { baseSpecies: 'Necrozma', changesFrom: 'Necrozma' }),
+      ultra,
+    );
+    const learnsets = {
+      necrozma: learn(['photongeyser']),
+      necrozmaduskmane: learn(['sunsteelstrike']),
+      necrozmadawnwings: learn(['moongeistbeam']),
+    };
+    assert.deepEqual(fullLearnset('necrozmaultra', pokedex, learnsets), ['moongeistbeam', 'photongeyser']);
   });
 
   it('prefers changesFrom over baseSpecies, and continues through changesFrom after a learnset', () => {
