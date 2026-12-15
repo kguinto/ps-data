@@ -248,3 +248,46 @@ impl RegulationView<'_> {
         Some(all.into_iter().filter(|m| self.moves.contains(m)).collect())
     }
 }
+
+#[cfg(test)]
+mod tests {
+    // The embedded data never hits these cases (every allowed species has a
+    // learnset, and every learnset move is in its regulations' whitelists),
+    // so they start from the real data and change one thing.
+    use super::*;
+
+    #[test]
+    fn regulation_learnset_is_none_for_an_allowed_species_without_one() {
+        let p = latest();
+        let mut bare = p.clone();
+        bare.learnsets.clear();
+        let reg = RegulationView {
+            patch: &bare,
+            ..p.regulation("M-C").unwrap()
+        };
+        assert!(reg.allows_species("venusaur"));
+        assert_eq!(bare.learnset("venusaur"), None);
+        assert_eq!(reg.learnset("venusaur"), None);
+    }
+
+    #[test]
+    fn regulation_learnset_drops_moves_the_regulation_doesnt_allow() {
+        let p = latest();
+        let mut reg = p.regulation("M-C").unwrap();
+        let full = p.learnset("venusaur").unwrap();
+        assert_eq!(reg.learnset("venusaur").as_ref(), Some(&full));
+
+        let dropped = [full[0], full[full.len() - 1]];
+        for m in dropped {
+            reg.moves.remove(m);
+        }
+        let allowed = reg.learnset("venusaur").unwrap();
+        let expected: Vec<_> = full.into_iter().filter(|m| !dropped.contains(m)).collect();
+        assert_eq!(allowed, expected);
+        assert!(
+            dropped
+                .iter()
+                .all(|m| !reg.allows_move(m) && !allowed.contains(m))
+        );
+    }
+}
