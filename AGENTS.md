@@ -42,9 +42,12 @@ rewrites `data/`.
 
 - **Never hand-edit `data/`.** If the output is wrong, fix the transform in
   `src/` and regenerate with `pnpm sync`.
-- **Keep code and data in separate commits or PRs.** A data regeneration
-  commit contains only `data/` and says which upstream commit it was synced
-  at, so patch changes stay reviewable as data diffs.
+- **Keep code and data in separate commits.** A data regeneration commit
+  contains only `data/` and says which upstream commit it was synced at, so
+  patch changes stay reviewable as data diffs. When a code change alters the
+  output, put both commits in the same PR: CI reruns the sync at
+  `manifest.json`'s `commit` and fails if `data/` differs. Review such a PR
+  commit by commit; the squash merge combines them on `main`.
 - **Read everything from upstream.** The only hand-kept inputs are `PATCHES`,
   `REVIEWED_THROUGH` and `PINNED` in `src/sync.ts`, and `KIND_TYPES` in
   `src/handlers.ts`. Don't add hard-coded lists of moves, species,
@@ -124,12 +127,12 @@ results, not intentions:
 
 Leave an item unchecked, with a note, if it couldn't be run.
 
-**Data PRs.** A regeneration gets its own PR, titled
+**Data PRs.** A regeneration with no code change gets its own PR, titled
 "Add synced data at pokemon-showdown@<short-sha>" or similar. The body says
 which upstream commit it was synced at and reviewed through, that the data is
-generated, not hand-edited (fixes go in the code PR), and gives per-table
-file counts and the patch list. If it depends on a code PR, open it stacked
-on that branch and start the body with "Stacked on #N. Review that first."
+generated, not hand-edited, and gives per-table file counts and the patch
+list. A regeneration caused by a code change goes in that change's PR, as its
+own commit.
 
 **Footer.** If an agent helped, end with a line saying so and what it did,
 e.g. `🤖 Co-written with [Claude Code](https://claude.com/claude-code):
