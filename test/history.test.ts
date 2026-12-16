@@ -5,7 +5,6 @@ import {
   calver,
   changedIds,
   comparePatchIds,
-  includedPatches,
   pick,
   prune,
   reconstruct,
@@ -293,48 +292,6 @@ describe('buildPatches', () => {
     const root = new Map([['r', { ...commit('r', '2026-01-01T00:00:00Z', 'init'), parent: undefined }]]);
     assert.throws(() => buildPatches([['r']], root, 'head'), /has no parent/);
     assert.throws(() => buildPatches([[]], meta, 'head'), /at least one commit/);
-  });
-});
-
-describe('includedPatches', () => {
-  const patches = [['a1'], ['b1'], ['c1', 'c2']];
-  const inside = { status: 'behind' as const, notInSynced: [] };
-
-  it('counts every patch when the synced commit contains them all', () => {
-    assert.equal(includedPatches(patches, [inside, inside, { status: 'identical', notInSynced: [] }]), 3);
-  });
-
-  it('stops at the first patch the synced commit lacks', () => {
-    assert.equal(
-      includedPatches(patches, [inside, { status: 'ahead', notInSynced: ['b1'] }, { status: 'ahead', notInSynced: ['b1', 'c1', 'c2'] }]),
-      1,
-    );
-  });
-
-  it('throws between the commits of one patch', () => {
-    assert.throws(
-      () => includedPatches(patches, [inside, inside, { status: 'ahead', notInSynced: ['c2'] }]),
-      /only part of a patch: c1 but not c2/,
-    );
-  });
-
-  it('throws before the first patch', () => {
-    const outside = (shas: string[]) => ({ status: 'ahead' as const, notInSynced: shas });
-    assert.throws(
-      () => includedPatches(patches, [outside(['a1']), outside(['a1', 'b1']), outside(['a1', 'b1', 'c1', 'c2'])]),
-      /predates the first patch/,
-    );
-  });
-
-  it('throws when a later patch is in but an earlier one is not', () => {
-    assert.throws(
-      () => includedPatches(patches, [inside, { status: 'diverged', notInSynced: ['b1'] }, inside]),
-      /Patch 3 is in the synced commit but patch 2 isn't/,
-    );
-  });
-
-  it('needs one result per patch', () => {
-    assert.throws(() => includedPatches(patches, [inside]), /One containment result is needed per patch/);
   });
 });
 

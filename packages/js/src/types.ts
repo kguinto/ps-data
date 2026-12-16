@@ -279,7 +279,6 @@ export interface PatchInfo {
 export interface Manifest {
   readonly repository: string;
   readonly commit: string;
-  readonly reviewedThrough: string;
   readonly tables: Readonly<Record<string, { readonly paths: readonly string[]; readonly count: number }>>;
   /** The sim files handlers.json is read from, and the commits whose declarations it merges. */
   readonly handlers: { readonly paths: readonly string[]; readonly commits: readonly string[] };

@@ -1,7 +1,7 @@
 // What gets written and how it lands on disk: the entity file format, the
-// filename checks, and the swap of the whole tree into data/. writeTree is the
-// only function here that touches the filesystem.
-import { existsSync, mkdirSync, renameSync, rmSync, writeFileSync } from 'node:fs';
+// filename checks, and reading and swapping the whole tree in data/. readTree
+// and writeTree are the only functions here that touch the filesystem.
+import { existsSync, mkdirSync, readdirSync, readFileSync, renameSync, rmSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import type { Entry, Table } from './snapshot.ts';
 
@@ -28,6 +28,18 @@ export function entityFiles(dir: string, table: Table<Entry[]>): OutputFile[] {
     checkFileId(id);
     return { path: `${dir}/${id}.json`, content: json({ id, versions }) };
   });
+}
+
+/** Every file under `dir` by path, with `/` separators. Empty if there is no `dir`. */
+export function readTree(dir: string): Map<string, string> {
+  const out = new Map<string, string>();
+  if (!existsSync(dir)) return out;
+  for (const entry of readdirSync(dir, { recursive: true, withFileTypes: true })) {
+    if (!entry.isFile()) continue;
+    const file = path.join(entry.parentPath, entry.name);
+    out.set(path.relative(dir, file).split(path.sep).join('/'), readFileSync(file, 'utf8'));
+  }
+  return out;
 }
 
 /**

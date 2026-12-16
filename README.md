@@ -62,9 +62,7 @@ No version means the entity doesn't exist in that patch.
 
 ### `manifest.json`
 
-`repository`, the synced `commit`, `reviewedThrough` (see
-[Spotting new patches](#spotting-new-patches)), and per table the source
-`paths` read at the synced commit and the `count` of entity files. The count
+`repository`, the synced `commit`, and per table the source `paths` read at the synced commit and the `count` of entity files. The count
 lets anything that reads a table directory check that it found every file.
 `handlers` lists the `sim/` files `handlers.json` is read from and the
 commits whose declarations it merges.
@@ -237,8 +235,8 @@ the newest patch a version covers.
 
 ### How the versions are built
 
-The only hand-kept input is `PATCHES` in `src/sync.ts`: the upstream commits
-that implement each patch. Everything else is read from upstream.
+Everything is read from upstream, including which commits implement each
+patch (see [Finding patches](#finding-patches)).
 
 1. Build every table at the synced commit. That's the newest patch.
 2. For each patch from newest to second-oldest, build the tables just before
@@ -248,7 +246,8 @@ that implement each patch. Everything else is read from upstream.
    patch's. An entry the patch added is removed, and one it deleted is
    restored.
 
-Commits outside `PATCHES` count as Showdown fixes and stay in every patch.
+Every other commit counts as a Showdown fix, and its changes stay in every
+patch.
 Text counts too: a description a patch's own commits changed is reverted for
 older patches. A description fixed in a later commit is not, because that
 commit counts as a fix.
@@ -258,36 +257,37 @@ game (Qwilfish learned Barb Barrage in `cc17bb7`, after 1.1.0 added it), the
 older patch's learnset leaves the move out. The sync prints each one. In the
 newest patch, a nonstandard or unknown learnset move makes the sync throw.
 
-### Adding a patch
+### Finding patches
 
-Add the patch's commits to `PATCHES` as one entry, oldest first, and rerun.
-Commits from the same UTC day belong in one entry: two patches starting on the
-same day make the sync throw. If different commits state different game
-versions, the sync throws.
+Upstream doesn't mark patches, so the sync finds them by rule
+(`src/patches.ts`), in every commit since Champions was added. A commit
+belongs to a patch if it either
 
-### Spotting new patches
+- adds a VGC regulation to `config/formats.ts` that no earlier commit had, or
+- states a game version (`v1.3.0`) or says "balance changes" in its title,
+  touches a table file in `data/mods/champions/`, and changes a table.
 
-No upstream commit is marked as a patch, so deciding what counts as one is a
-human call. `REVIEWED_THROUGH` in `src/sync.ts` is the newest upstream commit
-whose table changes someone has checked. On each sync, if the tables differ
-between it and the synced commit, the sync lists each commit in between that
-changed a table source file, with per-table change counts:
+A commit joins the patch before it if it comes at most three days after that
+patch's first commit, unless the two state different game versions. Two
+patches that start on the same UTC day make the sync throw.
 
-```
-d5a4a8f Champions: Implement December 2026 balance changes — 15 moves, 1 abilities, 57 learnsets
-```
-
-It doesn't fail. Either add the commits to `PATCHES`, or, if they were fixes,
-move `REVIEWED_THROUGH` forward. Until you do, the list is printed on every
-sync.
+**What the rules can miss.** A patch that adds no regulation and whose title
+says neither counts as a fix, so its changes are applied to older patches too.
+Nothing fails when that happens. The sync prints every commit that changed a
+table since the last sync, marked as a patch or a fix, and the
+[report](#the-sync-report) lists them. To correct one, add its full SHA to
+`PATCH_OVERRIDES` in `src/sync.ts` as `'patch'` or `'fix'` and rerun. An
+override beats every rule, and the sync prints each one it applies. It throws
+on a shortened SHA, and warns about one that isn't in the history.
 
 ### Syncing an older commit
 
-`pnpm sync <commit>` uses only the patches whose commits the synced commit
-contains, so the output is what it would have been on that day. When patches
-are dropped, the sync prints them and proceeds with `--truncate`, asks on a
-terminal, and otherwise throws. A commit before the first patch, or one between
-the commits of a multi-commit patch, makes it throw.
+`pnpm sync <commit>` sees only the history up to that commit, so the output is
+what it would have been on that day. If that would drop a patch `data/` has,
+in whole or in part, the sync prints it and proceeds with `--truncate`, asks
+on a terminal, and otherwise throws. The same goes for a patch whose id would
+disappear because a correction merged it into the one before. A commit before
+the first patch makes the sync throw.
 
 ## Regulations
 
@@ -379,23 +379,54 @@ the sync throws.
 ```sh
 pnpm sync                       # from the current upstream master
 pnpm sync <commit>              # from a specific commit (or branch/tag)
-pnpm sync <commit> --truncate   # drop newer patches without asking
+pnpm sync <commit> --truncate   # drop patches it doesn't contain without asking
+pnpm sync --report=<dir>        # also write a report there (see below)
 ```
 
 Needs Node 22.18 or later, which runs the TypeScript sources directly. Set
 `GITHUB_TOKEN` to raise the GitHub API limit. Unauthenticated, it's 60 calls an
-hour, and a sync makes about a dozen.
+hour, and a sync makes about 20, growing slowly with upstream's history.
 
 The script reads [smogon/pokemon-showdown](https://github.com/smogon/pokemon-showdown)
 from GitHub, never from the `pokemon-showdown` npm package, which lags master
 by months. It resolves the ref to a full commit SHA, reads commit metadata
 through the API, and fetches every file from raw.githubusercontent.com at a
 SHA. Each TypeScript table, `config/formats.ts` included, is evaluated with
-esbuild.
+esbuild. A download that fails with a server error or a dropped connection is
+tried up to three times.
+
+`src/sources.ts` lists every upstream file the sync may read, and the sync
+throws if it needs another one. So a commit that touches none of them can't
+change `data/`.
 
 The sync builds everything in memory, writes the whole tree to `data.new/`,
 then swaps it in for `data/`. An entity that is no longer built leaves no file
 behind, and a failure leaves `data/` as it was.
+
+### The sync report
+
+`--report=<dir>` writes `report.json` and the same thing as Markdown,
+`report.md`, for CI to act on:
+
+```json
+{ "repository": "smogon/pokemon-showdown",
+  "previousCommit": "24c80eefd…", "commit": "…",
+  "changedFiles": ["moves/tackle.json"],
+  "upstream": {
+    "commits": [{ "sha": "…", "title": "…", "patch": null, "counts": { "moves": 1 } }],
+    "unattributed": {},
+    "complete": true } }
+```
+
+- `changedFiles` compares the new `data/` with the one it replaces, ignoring
+  the synced commit, which is written in `manifest.json` (`commit` and
+  `handlers.commits`) and in each regulation's `source`. Empty means there is
+  nothing worth committing.
+- `upstream.commits` are the commits between the two syncs that changed a
+  table: `patch` is the id of the patch each belongs to, or null for a fix.
+- `upstream.unattributed` are changed entries that none of those commits
+  account for, by table. `complete` is false if GitHub listed only part of
+  the changes, in which case commits may be missing.
 
 ### Overlay rules
 
@@ -429,7 +460,7 @@ Warnings, printed but not fatal:
 - **Other commits inside a multi-commit patch's range** that touch a table
   source file.
 - **Non-adjacent versions** (`||` in a range).
-- **Unreviewed changes** since `REVIEWED_THROUGH`.
+- **Table changes since the last sync** that no commit accounts for.
 
 ### Never hand-edit the JSON
 

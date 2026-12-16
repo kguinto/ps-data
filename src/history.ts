@@ -335,7 +335,7 @@ export const commitTitle = (message: string): string => message.split('\n', 1)[0
 const shortSha = (sha: string) => sha.slice(0, 7);
 
 /**
- * The patch list, oldest first, from PATCHES (commit SHAs per patch) and each
+ * The patch list, oldest first, from each patch's commit SHAs and each
  * commit's metadata. The id is the first commit's committer date (calver),
  * the version the one the messages state, the title the first commit's,
  * `files` every file the patch's commits touched. A patch's `end` is the next
@@ -386,48 +386,6 @@ export function buildPatches(
 }
 
 /**
- * How one patch's last commit relates to the synced commit: GitHub's compare
- * status for `synced...last`, and the commits of that range (the ones the
- * synced commit doesn't have).
- */
-export interface Containment {
-  status: 'ahead' | 'behind' | 'identical' | 'diverged';
-  notInSynced: readonly string[];
-}
-
-/**
- * How many patches, counted from the oldest, the synced commit contains. A
- * patch is in when its last commit is an ancestor of (or is) the synced
- * commit. Throws if the synced commit predates the first patch, has only part
- * of a patch's commits, or contains a patch without the one before it.
- */
-export function includedPatches(
-  patches: readonly (readonly string[])[],
-  containment: readonly Containment[],
-): number {
-  if (containment.length !== patches.length) throw new Error('One containment result is needed per patch');
-  let included = 0;
-  for (const [i, shas] of patches.entries()) {
-    const { status, notInSynced } = containment[i]!;
-    if (status === 'behind' || status === 'identical') {
-      if (included !== i) throw new Error(`Patch ${i + 1} is in the synced commit but patch ${included + 1} isn't`);
-      included++;
-      continue;
-    }
-    const missing = new Set(notInSynced);
-    const contained = shas.filter((c) => !missing.has(c));
-    if (contained.length) {
-      throw new Error(
-        `The synced commit has only part of a patch: ${contained.map(shortSha).join(', ')} but not ` +
-          shas.filter((c) => missing.has(c)).map(shortSha).join(', '),
-      );
-    }
-  }
-  if (!included) throw new Error('The synced commit predates the first patch');
-  return included;
-}
-
-/**
  * Which regulations belong to each patch: those whose format runs on
  * `rootMod` at the patch's end (`formatsAtEnd[i]`). Returns them per patch,
  * keyed and sorted by regulation, and all of them sorted. Throws if a
@@ -447,7 +405,7 @@ export function regulationsByPatch(
   if (missing.length) {
     throw new Error(
       `${missing.map((r) => `data/regulations/${r}.json`).join(', ')}: no patch up to the synced commit runs ` +
-        `${missing.length > 1 ? 'them' : 'it'} on ${rootMod}. Check PATCHES in src/sync.ts.`,
+        `${missing.length > 1 ? 'them' : 'it'} on ${rootMod}. Check how patches were detected (src/patches.ts).`,
     );
   }
   return { formats, regulations };
