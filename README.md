@@ -428,6 +428,23 @@ behind, and a failure leaves `data/` as it was.
   account for, by table. `complete` is false if GitHub listed only part of
   the changes, in which case commits may be missing.
 
+### Daily sync
+
+`.github/workflows/sync.yml` runs the sync every day, or by hand from the
+Actions tab. If `data/` changed, it opens or updates one pull request from the
+`sync/upstream` branch, with the report as its description. It closes the pull
+request when nothing is left to sync.
+
+If only the synced commit moved, it does nothing, unless `main` has had no
+commit for 30 days. GitHub turns off scheduled workflows in public
+repositories after 60 days without activity, so then it opens the pull request
+anyway, to bring the synced commit up to date.
+
+The pull request comes from a GitHub App, because CI doesn't run on ones opened
+with the workflow's default token. The App needs read and write access to this
+repository's contents and pull requests, and its credentials in the
+`SYNC_APP_CLIENT_ID` and `SYNC_APP_PRIVATE_KEY` secrets.
+
 ### Overlay rules
 
 Where a mod overlays a table, the snapshot holds the merged result. This

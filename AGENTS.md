@@ -140,6 +140,9 @@ generated, not hand-edited, and gives per-table file counts and the patch
 list. A regeneration caused by a code change goes in that change's PR, as its
 own commit.
 
+The Sync workflow opens these by itself from `sync/upstream`. Don't push to that
+branch: the next run overwrites it.
+
 **Footer.** If an agent helped, end with a line saying so and what it did,
 e.g. `🤖 Co-written with [Claude Code](https://claude.com/claude-code):
 handler extraction, tests, README, and PR description`.

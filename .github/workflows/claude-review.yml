@@ -6,8 +6,12 @@ on:
 
 jobs:
   review:
-    # Fork PRs don't receive secrets, so skip them instead of failing.
-    if: github.event.pull_request.head.repo.full_name == github.repository && !github.event.pull_request.draft
+    # Fork PRs don't receive secrets, so skip them instead of failing. The sync
+    # bot's PRs hold only generated data, and the action rejects bots anyway.
+    if: >-
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      !github.event.pull_request.draft &&
+      github.head_ref != 'sync/upstream'
     runs-on: ubuntu-latest
     permissions:
       contents: read
