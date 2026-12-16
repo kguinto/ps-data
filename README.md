@@ -276,15 +276,18 @@ says neither counts as a fix, so its changes are applied to older patches too.
 Nothing fails when that happens. The sync prints every commit that changed a
 table since the last sync, marked as a patch or a fix, and the
 [report](#the-sync-report) lists them. To correct one, add its full SHA to
-`PATCH_OVERRIDES` in `src/sync.ts` as `'patch'` or `'fix'` and rerun.
+`PATCH_OVERRIDES` in `src/sync.ts` as `'patch'` or `'fix'` and rerun. An
+override beats every rule, and the sync prints each one it applies. It throws
+on a shortened SHA, and warns about one that isn't in the history.
 
 ### Syncing an older commit
 
 `pnpm sync <commit>` sees only the history up to that commit, so the output is
-what it would have been on that day. If `data/` has a patch that the commit
-doesn't contain in full, the sync prints it and proceeds with `--truncate`,
-asks on a terminal, and otherwise throws. A commit before the first patch
-makes it throw.
+what it would have been on that day. If that would drop a patch `data/` has,
+in whole or in part, the sync prints it and proceeds with `--truncate`, asks
+on a terminal, and otherwise throws. The same goes for a patch whose id would
+disappear because a correction merged it into the one before. A commit before
+the first patch makes the sync throw.
 
 ## Regulations
 

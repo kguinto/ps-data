@@ -66,13 +66,27 @@ export function groupPatches(commits: readonly CommitMeta[]): string[][] {
 }
 
 /**
- * Patches data/ has that the new list lacks, whole or in part: what a sync to
- * an older commit would drop.
+ * Checks the corrections to the rules. Throws on a key that isn't a full
+ * commit SHA, which would never match. Returns those not in `history`:
+ * expected when syncing an older commit, otherwise a mistake.
+ */
+export function unmatchedOverrides(overrides: Readonly<Record<string, unknown>>, history: ReadonlySet<string>): string[] {
+  const shas = Object.keys(overrides);
+  const bad = shas.filter((sha) => !/^[0-9a-f]{40}$/.test(sha));
+  if (bad.length) throw new Error(`PATCH_OVERRIDES needs full commit SHAs, not ${bad.join(', ')}`);
+  return shas.filter((sha) => !history.has(sha));
+}
+
+/**
+ * Patches data/ has that the new list (commits per patch) would lose: those
+ * with a commit that is gone, as in a sync to an older commit, and those now
+ * merged into an earlier patch, since a patch's id comes from its first commit.
  */
 export function droppedPatches<T extends { commits: readonly string[] }>(
   onDisk: readonly T[],
   patches: readonly (readonly string[])[],
 ): T[] {
   const known = new Set(patches.flat());
-  return onDisk.filter((p) => p.commits.some((sha) => !known.has(sha)));
+  const first = new Set(patches.map((shas) => shas[0]));
+  return onDisk.filter((p) => !first.has(p.commits[0]) || p.commits.some((sha) => !known.has(sha)));
 }

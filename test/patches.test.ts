@@ -8,6 +8,7 @@ import {
   regulationNames,
   titleSuggestsPatch,
   touchesChampionsTable,
+  unmatchedOverrides,
 } from '../src/patches.ts';
 
 const vgc = (reg: string) => `\t{\n\t\tname: "[Gen 9 Champions] VGC 2026 Reg ${reg}",\n\t\tmod: 'champions',\n\t},\n`;
@@ -81,8 +82,28 @@ describe('groupPatches', () => {
     ];
     assert.deepEqual(groupPatches(commits), [['a', 'b'], ['c']]);
   });
+  it('keeps a commit without a version in the earlier patch when the next states another version', () => {
+    const commits = [
+      commit('a', '2026-12-02T00:00:00Z', 'v1.3.0'),
+      commit('b', '2026-12-03T00:00:00Z', 'balance changes'),
+      commit('c', '2026-12-04T00:00:00Z', 'v1.3.1'),
+    ];
+    assert.deepEqual(groupPatches(commits), [['a', 'b'], ['c']]);
+  });
   it('gives nothing for nothing', () => {
     assert.deepEqual(groupPatches([]), []);
+  });
+});
+
+describe('unmatchedOverrides', () => {
+  const [a, b] = ['a'.repeat(40), 'b'.repeat(40)];
+  it('returns the overrides that are not in the history', () => {
+    assert.deepEqual(unmatchedOverrides({ [a]: 'fix', [b]: 'patch' }, new Set([a])), [b]);
+    assert.deepEqual(unmatchedOverrides({}, new Set([a])), []);
+  });
+  it('throws on anything but a full SHA', () => {
+    assert.throws(() => unmatchedOverrides({ '53e05fe': 'fix' }, new Set([a])), /full commit SHAs, not 53e05fe/);
+    assert.throws(() => unmatchedOverrides({ [a.toUpperCase()]: 'fix' }, new Set([a])), /full commit SHAs/);
   });
 });
 
@@ -92,5 +113,8 @@ describe('droppedPatches', () => {
     assert.deepEqual(droppedPatches(onDisk, [['a'], ['b', 'c'], ['d']]), []);
     assert.deepEqual(droppedPatches(onDisk, [['a'], ['b']]).map((p) => p.id), ['2']);
     assert.deepEqual(droppedPatches(onDisk, [['a']]).map((p) => p.id), ['2']);
+  });
+  it('finds a patch whose id disappears because it merged into the one before', () => {
+    assert.deepEqual(droppedPatches(onDisk, [['a', 'b', 'c']]).map((p) => p.id), ['2']);
   });
 });

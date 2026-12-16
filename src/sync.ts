@@ -41,7 +41,14 @@ import {
 } from './handlers.ts';
 import { entityFiles, json, readTree, writeTree, type OutputFile } from './output.ts';
 import { allPages } from './pages.ts';
-import { droppedPatches, groupPatches, regulationCommits, titleSuggestsPatch, touchesChampionsTable } from './patches.ts';
+import {
+  droppedPatches,
+  groupPatches,
+  regulationCommits,
+  titleSuggestsPatch,
+  touchesChampionsTable,
+  unmatchedOverrides,
+} from './patches.ts';
 import {
   changedFiles,
   describeUpstream,
@@ -340,14 +347,25 @@ async function findPatchCommits(synced: string): Promise<CommitMeta[]> {
   }
   const addsRegulation = regulationCommits(formats);
 
+  const history = await commitsSince(synced);
+  for (const sha of unmatchedOverrides(PATCH_OVERRIDES, new Set(history.map((c) => c.sha)))) {
+    warn(`PATCH_OVERRIDES lists ${short(sha)}, which isn't in the history up to ${short(synced)}`);
+  }
   const out: CommitMeta[] = [];
-  for (const { sha, commit } of await commitsSince(synced)) {
+  for (const { sha, commit } of history) {
+    // A correction beats every rule, the regulation one included.
     const override = PATCH_OVERRIDES[sha];
+    if (override) {
+      const regulation = override === 'fix' && addsRegulation.has(sha) ? ', though it adds a regulation' : '';
+      console.log(`Override: ${short(sha)} (${title(commit.message)}) treated as a ${override}${regulation}`);
+    }
     if (override === 'fix') continue;
     const certain = override === 'patch' || addsRegulation.has(sha);
     if (!certain && !titleSuggestsPatch(commit.message)) continue;
     const meta = await commitMeta(sha);
     if (!certain) {
+      // The first parent is the only one: upstream squash-merges. For a merge
+      // commit it would still be right, giving what the merge brought in.
       if (!meta.parent || !touchesChampionsTable(meta.files)) continue;
       const changes = tableChanges((await tablesAt(meta.parent)).tables, (await tablesAt(sha)).tables);
       if (!Object.keys(changes).length) continue;
@@ -359,7 +377,7 @@ async function findPatchCommits(synced: string): Promise<CommitMeta[]> {
 
 async function confirmTruncation(dropped: readonly { id: string }[]): Promise<void> {
   const list = dropped.map((p) => p.id).join(', ');
-  console.warn(`data/ has ${dropped.length} patch(es) that the synced commit doesn't contain in full: ${list}.`);
+  console.warn(`This sync would drop ${dropped.length} patch(es) that data/ has: ${list}.`);
   if (process.argv.includes('--truncate')) return;
   if (!process.stdin.isTTY) throw new Error('Pass --truncate to drop patches from data/.');
   const rl = createInterface({ input: process.stdin, output: process.stdout });
