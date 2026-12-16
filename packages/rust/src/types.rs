@@ -891,7 +891,6 @@ pub struct ManifestHandlers {
 pub struct Manifest {
     pub repository: String,
     pub commit: String,
-    pub reviewed_through: String,
     pub tables: BTreeMap<String, ManifestTable>,
     pub handlers: ManifestHandlers,
 }

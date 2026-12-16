@@ -30,10 +30,14 @@ rewrites `data/`.
 
 | Path | What it does |
 |---|---|
-| `src/sync.ts` | Entry point: fetching, `TABLES`, and the hand-kept `PATCHES`, `REVIEWED_THROUGH` and `PINNED` |
+| `src/sync.ts` | Entry point: fetching, and the hand-kept `PINNED`, `HISTORY_START` and `PATCH_OVERRIDES` |
+| `src/sources.ts` | `TABLES` and the list of upstream files the sync may read |
 | `src/snapshot.ts` | Pure transforms for one commit: mod overlays, text, legality, banlists |
+| `src/patches.ts` | The rules that find game patches in upstream history |
 | `src/history.ts` | Patch reconstruction, version ranges, pruning |
 | `src/handlers.ts` | Reads handler declarations from upstream `sim/` with the TypeScript parser |
+| `src/report.ts` | The `--report` for CI: changed files, and the upstream patches and fixes behind them |
+| `src/retry.ts` | Repeats downloads that fail for a passing reason |
 | `src/output.ts` | Entity file format, filename checks, swapping the tree into `data/` |
 | `test/*.test.ts` | One test file per `src/` module except `sync.ts` |
 | `data/` | Generated. Never edit by hand |
@@ -48,8 +52,8 @@ rewrites `data/`.
   output, put both commits in the same PR: CI reruns the sync at
   `manifest.json`'s `commit` and fails if `data/` differs. Review such a PR
   commit by commit; the squash merge combines them on `main`.
-- **Read everything from upstream.** The only hand-kept inputs are `PATCHES`,
-  `REVIEWED_THROUGH` and `PINNED` in `src/sync.ts`, and `KIND_TYPES` in
+- **Read everything from upstream.** The only hand-kept inputs are `PINNED`,
+  `HISTORY_START` and `PATCH_OVERRIDES` in `src/sync.ts`, and `KIND_TYPES` in
   `src/handlers.ts`. Don't add hard-coded lists of moves, species,
   handlers or the like; derive them from upstream sources or declarations.
 - **Fetch from GitHub at a SHA**, never from the `pokemon-showdown` npm
@@ -58,8 +62,9 @@ rewrites `data/`.
   understand (an unknown handler, an unresolvable ban, a dangling reference),
   it throws. Keep it that way; warnings are only for the checks the README
   lists as non-fatal.
-- **Deciding what counts as a patch is a human call.** Don't add entries to
-  `PATCHES` or move `REVIEWED_THROUGH` unless asked.
+- **Patches are found by fixed rules** (`src/patches.ts`), so the sync can run
+  unattended. Don't loosen the rules or add to `PATCH_OVERRIDES` unless asked:
+  either one rewrites past versions in `data/`.
 - **Update the README** in the same change when you change output format,
   patch handling, legality or pruning.
 
@@ -129,7 +134,7 @@ Leave an item unchecked, with a note, if it couldn't be run.
 
 **Data PRs.** A regeneration with no code change gets its own PR, titled
 "Add synced data at pokemon-showdown@<short-sha>" or similar. The body says
-which upstream commit it was synced at and reviewed through, that the data is
+which upstream commit it was synced at, that the data is
 generated, not hand-edited, and gives per-table file counts and the patch
 list. A regeneration caused by a code change goes in that change's PR, as its
 own commit.

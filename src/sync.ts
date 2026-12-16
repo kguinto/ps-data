@@ -4,14 +4,15 @@
 //
 //   pnpm sync                       # from the current upstream master
 //   pnpm sync <commit>              # from a specific commit, branch or tag
-//   pnpm sync <commit> --truncate   # drop patches newer than <commit> without asking
+//   pnpm sync <commit> --truncate   # drop patches <commit> doesn't contain without asking
+//   pnpm sync --report=<dir>        # also write report.json and report.md there, for CI
 //
 // Sources come from github.com/smogon/pokemon-showdown, never the npm
 // package, which lags master by months. The ref is resolved to a full SHA
 // first and every file is fetched at a SHA. Set GITHUB_TOKEN to raise the API
 // rate limit. See README.md for the layout and the patch rules; the
 // transforms themselves are in snapshot.ts and history.ts.
-import { existsSync, readdirSync } from 'node:fs';
+import { existsSync, mkdirSync, readdirSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { createInterface } from 'node:readline/promises';
 import { fileURLToPath } from 'node:url';
@@ -19,7 +20,6 @@ import {
   buildPatches,
   changedIds,
   commitTitle,
-  includedPatches,
   pick,
   prune,
   reconstruct,
@@ -27,7 +27,6 @@ import {
   toRange,
   versionTable,
   type CommitMeta,
-  type Containment,
   type PruneTables,
   type Whitelist,
 } from './history.ts';
@@ -40,56 +39,52 @@ import {
   type HandlerSpec,
   type Kind,
 } from './handlers.ts';
-import { entityFiles, json, writeTree, type OutputFile } from './output.ts';
+import { entityFiles, json, readTree, writeTree, type OutputFile } from './output.ts';
+import { droppedPatches, groupPatches, regulationCommits, titleSuggestsPatch, touchesChampionsTable } from './patches.ts';
+import {
+  changedFiles,
+  describeUpstream,
+  formatCounts,
+  reportMarkdown,
+  type Changes,
+  type CommitChanges,
+  type Report,
+  type Upstream,
+} from './report.ts';
+import { HttpError, withRetry } from './retry.ts';
 import {
   applyMod,
   buildLearnsets,
   buildLegality,
-  buildPokedex,
   canonical,
-  capPP,
   evaluate,
-  filterTypeChart,
   findRegulations,
   fromLearnsetFlags,
   isLegal,
-  learnsetFlags,
   plain,
   resolveBans,
   whitelist,
-  withText,
   type Entry,
   type Format,
   type Table,
 } from './snapshot.ts';
+import { FORMATS, FORMATS_DATA, isSyncInput, ROOT_MOD, TABLES, tableSourceFiles, type TableName } from './sources.ts';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const OUT_DIR = path.join(ROOT, 'data');
 const REPO = 'smogon/pokemon-showdown';
-const ROOT_MOD = 'champions';
-const FORMATS = 'config/formats.ts';
 
 /**
- * Game patches, oldest first: the upstream commits that implement each one.
- * Everything else about a patch (id, version, title, files) is read from
- * upstream.
+ * When to start looking for patches: just before Champions was added to
+ * Showdown (b555f4d).
  */
-const PATCHES: string[][] = [
-  ['b555f4d8ce7250e72939fe0c12cc5b303741d203'], // Implement Champions
-  ['665f507b482364296086b8558b1454522d8341e8'], // Champions: Implement 1.1.0 changes
-  ['812501ede865eea397cd6e9a6f040d73ff57cc84'], // Add Champions Regulation M-C
-  [
-    '273d6e76726565894ff34b7f5f494515ad525878', // Implement Champions v1.3.0 data
-    'd5a4a8f1e89e9a996bf72665daf12dd851b48bda', // December 2026 balance changes
-  ],
-];
+const HISTORY_START = '2026-04-11T00:00:00Z';
 
 /**
- * Newest upstream commit whose table changes have been looked at and judged
- * to be Showdown fixes rather than a patch. See "Spotting new patches" in the
- * README.
+ * Corrections to the patch rules (src/patches.ts), by full commit SHA. Not
+ * needed unless the rules got a commit wrong.
  */
-const REVIEWED_THROUGH = '992df22beea6b6338e2a3f939b4e1f00c7625109';
+const PATCH_OVERRIDES: Record<string, 'patch' | 'fix'> = {};
 
 /**
  * Archive mods deleted upstream: the last commit that has them. Only used to
@@ -101,76 +96,6 @@ const PINNED: Record<string, string> = {
   'M-A': '81c39fb3facd0c82bc6753295b2b079190fa3e6f',
 };
 
-/**
- * The game-data tables, each built the same way: the base file (if any), then
- * each mod in the chain's copy of `mod` (if it exists), then `text`, then
- * `transform`.
- */
-const TABLES = [
-  {
-    name: 'pokedex',
-    base: 'data/pokedex.ts',
-    mod: 'pokedex.ts',
-    exportName: 'Pokedex',
-    text: 'data/text/pokedex.ts',
-    transform: (t: Table, text?: Table) => buildPokedex(t, text!),
-  },
-  {
-    name: 'abilities',
-    base: 'data/abilities.ts',
-    mod: 'abilities.ts',
-    exportName: 'Abilities',
-    text: 'data/text/abilities.ts',
-    transform: (t: Table, text?: Table) => withText(t, text!),
-  },
-  {
-    name: 'moves',
-    base: 'data/moves.ts',
-    mod: 'moves.ts',
-    exportName: 'Moves',
-    text: 'data/text/moves.ts',
-    // champions/scripts.ts caps PP in init(); every champions* mod inherits it.
-    transform: (t: Table, text?: Table) => capPP(withText(t, text!)),
-  },
-  {
-    name: 'items',
-    base: 'data/items.ts',
-    mod: 'items.ts',
-    exportName: 'Items',
-    text: 'data/text/items.ts',
-    transform: (t: Table, text?: Table) => withText(t, text!),
-  },
-  {
-    name: 'learnsets',
-    mod: 'learnsets.ts',
-    exportName: 'Learnsets',
-    // As { move: true }, so a patch's changes can be reverted move by move.
-    transform: (t: Table) => learnsetFlags(t),
-  },
-  {
-    name: 'typechart',
-    base: 'data/typechart.ts',
-    mod: 'typechart.ts',
-    exportName: 'TypeChart',
-    transform: (t: Table) => filterTypeChart(t as Parameters<typeof filterTypeChart>[0]),
-  },
-  {
-    name: 'natures',
-    base: 'data/natures.ts',
-    mod: 'natures.ts',
-    exportName: 'Natures',
-    transform: (t: Table) => t,
-  },
-] as const satisfies readonly {
-  name: string;
-  base?: string;
-  mod: string;
-  exportName: string;
-  text?: string;
-  transform: (t: Table, text?: Table) => Table;
-}[];
-
-type TableName = (typeof TABLES)[number]['name'];
 type Tables = Record<TableName, Table>;
 
 const short = (sha: string) => sha.slice(0, 7);
@@ -185,28 +110,32 @@ let apiCalls = 0;
 async function api<T>(route: string, accept = 'application/vnd.github+json'): Promise<T> {
   const url = `https://api.github.com/repos/${REPO}/${route}`;
   apiCalls++;
-  const res = await fetch(url, {
-    headers: { accept, 'x-github-api-version': '2022-11-28', ...(TOKEN && { authorization: `Bearer ${TOKEN}` }) },
+  return withRetry(async () => {
+    const res = await fetch(url, {
+      headers: { accept, 'x-github-api-version': '2022-11-28', ...(TOKEN && { authorization: `Bearer ${TOKEN}` }) },
+    });
+    if (!res.ok) {
+      const hint = res.status === 403 || res.status === 429 ? ' (rate limited? set GITHUB_TOKEN)' : '';
+      throw new HttpError(res.status, `${res.status} ${res.statusText} for ${url}${hint}`);
+    }
+    return (accept === 'application/vnd.github.sha' ? (await res.text()).trim() : await res.json()) as T;
   });
-  if (!res.ok) {
-    const hint = res.status === 403 || res.status === 429 ? ' (rate limited? set GITHUB_TOKEN)' : '';
-    throw new Error(`${res.status} ${res.statusText} for ${url}${hint}`);
-  }
-  return (accept === 'application/vnd.github.sha' ? (await res.text()).trim() : await res.json()) as T;
 }
 
 const fileCache = new Map<string, Promise<string | undefined>>();
 
 /** A file at a commit, or undefined if it doesn't exist there. Cached. */
 function fetchFile(commit: string, file: string): Promise<string | undefined> {
+  if (!isSyncInput(file)) throw new Error(`${file} is not listed as a sync input; add it in src/sources.ts`);
   const key = `${commit}/${file}`;
   let text = fileCache.get(key);
   if (!text) {
     const url = `https://raw.githubusercontent.com/${REPO}/${key}`;
-    text = fetch(url).then((res) => {
+    text = withRetry(async () => {
+      const res = await fetch(url);
       if (res.status === 404) return undefined;
-      if (!res.ok) throw new Error(`${res.status} ${res.statusText} for ${url}`);
-      return res.text();
+      if (!res.ok) throw new HttpError(res.status, `${res.status} ${res.statusText} for ${url}`);
+      return await res.text();
     });
     fileCache.set(key, text);
   }
@@ -350,17 +279,6 @@ function tablesAt(commit: string, chain: readonly string[] = [ROOT_MOD]): Promis
   return built;
 }
 
-/** Every file a table can be read from, for any mod in `chain`. */
-function tableSourceFiles(chain: readonly string[] = [ROOT_MOD]): Map<string, TableName> {
-  const files = new Map<string, TableName>();
-  for (const spec of TABLES) {
-    if ('base' in spec) files.set(spec.base, spec.name);
-    if ('text' in spec) files.set(spec.text, spec.name);
-    for (const mod of chain) files.set(`data/mods/${mod}/${spec.mod}`, spec.name);
-  }
-  return files;
-}
-
 // ----------------------------------------------------------------- patches
 
 interface CommitInfo {
@@ -391,50 +309,96 @@ async function commitMeta(sha: string): Promise<CommitMeta> {
   };
 }
 
-/** How each patch's last commit relates to `synced`: one compare call per patch. */
-async function containment(synced: string, patches: readonly string[][]): Promise<Containment[]> {
-  const out: Containment[] = [];
-  for (const commits of patches) {
-    const cmp = await api<Compare>(`compare/${synced}...${commits.at(-1)!}`);
-    out.push({ status: cmp.status, notInSynced: cmp.commits.map((c) => c.sha) });
+/** Every commit up to `synced` since HISTORY_START that touches `file`, or all of them. Oldest first. */
+async function commitsSince(synced: string, file?: string): Promise<CommitInfo[]> {
+  const out: CommitInfo[] = [];
+  for (let page = 1; ; page++) {
+    const query = new URLSearchParams({ sha: synced, since: HISTORY_START, per_page: '100', page: String(page) });
+    if (file) query.set('path', file);
+    const commits = await api<CommitInfo[]>(`commits?${query}`);
+    out.push(...commits);
+    if (commits.length < 100) return out.reverse();
+  }
+}
+
+/**
+ * The commits that make up the game patches `synced` contains, oldest first:
+ * those that add a regulation, and those whose title reads like a patch and
+ * that change a Champions table. See "Finding patches" in the README.
+ */
+async function findPatchCommits(synced: string): Promise<CommitMeta[]> {
+  const formats: { sha: string; source: string }[] = [];
+  const formatsCommits = await commitsSince(synced, FORMATS);
+  for (let i = 0; i < formatsCommits.length; i += 20) {
+    const batch = formatsCommits.slice(i, i + 20);
+    const sources = await Promise.all(batch.map((c) => fetchFile(c.sha, FORMATS)));
+    for (const [j, c] of batch.entries()) formats.push({ sha: c.sha, source: sources[j] ?? '' });
+  }
+  const addsRegulation = regulationCommits(formats);
+
+  const out: CommitMeta[] = [];
+  for (const { sha, commit } of await commitsSince(synced)) {
+    const override = PATCH_OVERRIDES[sha];
+    if (override === 'fix') continue;
+    const certain = override === 'patch' || addsRegulation.has(sha);
+    if (!certain && !titleSuggestsPatch(commit.message)) continue;
+    const meta = await commitMeta(sha);
+    if (!certain) {
+      if (!meta.parent || !touchesChampionsTable(meta.files)) continue;
+      const changes = tableChanges((await tablesAt(meta.parent)).tables, (await tablesAt(sha)).tables);
+      if (!Object.keys(changes).length) continue;
+    }
+    out.push(meta);
   }
   return out;
 }
 
-async function confirmTruncation(dropped: readonly string[][]): Promise<void> {
-  const list = dropped.map((commits) => commits.map(short).join('+')).join(', ');
-  console.warn(`The synced commit predates ${dropped.length} patch(es): ${list}. They will be left out of data/.`);
+async function confirmTruncation(dropped: readonly { id: string }[]): Promise<void> {
+  const list = dropped.map((p) => p.id).join(', ');
+  console.warn(`data/ has ${dropped.length} patch(es) that the synced commit doesn't contain in full: ${list}.`);
   if (process.argv.includes('--truncate')) return;
-  if (!process.stdin.isTTY) throw new Error('Pass --truncate to sync a commit older than the newest patch.');
+  if (!process.stdin.isTTY) throw new Error('Pass --truncate to drop patches from data/.');
   const rl = createInterface({ input: process.stdin, output: process.stdout });
   const answer = await rl.question('Continue? [y/N] ');
   rl.close();
   if (!/^y(es)?$/i.test(answer.trim())) throw new Error('Aborted.');
 }
 
+/** The ids that differ between two sets of tables. */
+function tableChanges(before: Tables, after: Tables): Changes {
+  const changes: Changes = {};
+  for (const { name } of TABLES) {
+    const ids = changedIds(before[name], after[name]);
+    if (ids.length) changes[name] = ids;
+  }
+  return changes;
+}
+
 /**
- * The commits between REVIEWED_THROUGH and `synced` that changed a table and
- * aren't part of a patch, with per-table change counts. Printed, never fatal.
+ * The upstream commits that changed a table between the previous synced
+ * commit and `synced`. Printed, and part of the report.
  */
-async function reportUnreviewed(synced: string, current: Tables, patchCommits: ReadonlySet<string>) {
-  const reviewed = (await tablesAt(REVIEWED_THROUGH)).tables;
-  const differs = TABLES.some(({ name }) => changedIds(reviewed[name], current[name]).length);
-  if (!differs) return;
-  const cmp = await api<Compare>(`compare/${REVIEWED_THROUGH}...${synced}`);
+async function upstreamChanges(
+  previous: string,
+  synced: string,
+  current: Tables,
+  patchOf: ReadonlyMap<string, string>,
+): Promise<Upstream> {
+  if (previous === synced) return { commits: [], unattributed: {}, complete: true };
+  const cmp = await api<Compare>(`compare/${previous}...${synced}`);
   if (cmp.status !== 'ahead') {
-    if (cmp.status === 'diverged') warn(`REVIEWED_THROUGH (${short(REVIEWED_THROUGH)}) is not an ancestor of ${short(synced)}`);
-    return;
+    warn(`${short(synced)} doesn't come after ${short(previous)}, the commit data/ was synced at; not listing the commits between them`);
+    return { commits: [], unattributed: {}, complete: false };
   }
-  if (cmp.total_commits > cmp.commits.length) {
-    warn(`${cmp.total_commits} commits since REVIEWED_THROUGH; only the first ${cmp.commits.length} are checked`);
-  }
+  const listedFiles = (cmp.files ?? []).map((f) => f.filename);
+  const complete = cmp.total_commits <= cmp.commits.length && listedFiles.length < 300;
+  if (!complete) warn(`GitHub lists only part of the changes since ${short(previous)}; some commits may be missing below`);
   const sources = tableSourceFiles();
-  const touched = (cmp.files ?? []).map((f) => f.filename).filter((f) => sources.has(f));
+  const touched = listedFiles.filter((f) => sources.has(f));
   // The compare lists files for the whole range only. Each changed table file
   // is then checked commit by commit, from raw files (not rate-limited).
-  const lines: string[] = [];
+  const commits: CommitChanges[] = [];
   for (const c of cmp.commits) {
-    if (patchCommits.has(c.sha)) continue;
     const parent = c.parents[0]?.sha;
     if (!parent) continue;
     let fileChanged = false;
@@ -442,17 +406,19 @@ async function reportUnreviewed(synced: string, current: Tables, patchCommits: R
       if ((await fetchFile(c.sha, file)) !== (await fetchFile(parent, file))) fileChanged = true;
     }
     if (!fileChanged) continue;
-    const [before, after] = [(await tablesAt(parent)).tables, (await tablesAt(c.sha)).tables];
-    const counts = TABLES.map(({ name }) => [name, changedIds(before[name], after[name]).length] as const)
-      .filter(([, n]) => n)
-      .map(([name, n]) => `${n} ${name}`);
-    lines.push(`  ${short(c.sha)} ${title(c.commit.message)} — ${counts.join(', ') || 'no table changes'}`);
+    const changes = tableChanges((await tablesAt(parent)).tables, (await tablesAt(c.sha)).tables);
+    commits.push({ sha: c.sha, title: title(c.commit.message), changes });
   }
-  console.warn(
-    `Unreviewed table changes since REVIEWED_THROUGH (${short(REVIEWED_THROUGH)}). Add the commits to PATCHES ` +
-      'if they are a game patch, or move REVIEWED_THROUGH forward if they are Showdown fixes:\n' +
-      (lines.join('\n') || '  (none attributable to a single commit)'),
-  );
+  const total = tableChanges((await tablesAt(previous)).tables, current);
+  const upstream = describeUpstream(total, commits, patchOf, complete);
+  if (upstream.commits.length) console.log(`Table changes since ${short(previous)}:`);
+  for (const c of upstream.commits) {
+    console.log(`  ${short(c.sha)} ${c.title} — ${formatCounts(c.counts)} (${c.patch ? `patch ${c.patch}` : 'fix'})`);
+  }
+  for (const [name, ids] of Object.entries(upstream.unattributed)) {
+    warn(`${ids.length} ${name} changed since ${short(previous)} in no commit the sync looked at: ${ids.join(' ')}`);
+  }
+  return upstream;
 }
 
 // ------------------------------------------------------------- regulations
@@ -471,10 +437,9 @@ interface RegulationVersion {
  * (CAP, Pokéstar) keep their base entries.
  */
 async function formatsDataAt(commit: string, chain: readonly string[]) {
-  const base = 'data/formats-data.ts';
   return overlay(commit, chain, 'formats-data.ts', 'FormatsData', {
-    table: await table(commit, base, 'FormatsData'),
-    paths: [base],
+    table: await table(commit, FORMATS_DATA, 'FormatsData'),
+    paths: [FORMATS_DATA],
   });
 }
 
@@ -500,18 +465,29 @@ async function buildWhitelist(commit: string, format: Format): Promise<{ list: R
 // -------------------------------------------------------------------- main
 
 const ref = process.argv.slice(2).find((a) => !a.startsWith('--')) ?? 'master';
+const reportArg = process.argv.slice(2).find((a) => a === '--report' || a.startsWith('--report='));
+const reportDir = reportArg?.slice('--report='.length);
+if (reportArg && !reportDir) throw new Error('Pass a directory: --report=<dir>');
 const synced = await api<string>(`commits/${ref}`, 'application/vnd.github.sha');
 console.log(`Syncing ${REPO} at ${short(synced)}`);
 
-// The patches the synced commit contains.
-const includedCount = includedPatches(PATCHES, await containment(synced, PATCHES));
-if (includedCount < PATCHES.length) await confirmTruncation(PATCHES.slice(includedCount));
-const patchCommits = PATCHES.slice(0, includedCount);
+const before = readTree(OUT_DIR);
+const onDiskJson = <T>(file: string): T | undefined => {
+  const content = before.get(file);
+  return content === undefined ? undefined : (JSON.parse(content) as T);
+};
 
-const meta = new Map<string, CommitMeta>();
-for (const sha of patchCommits.flat()) meta.set(sha, await commitMeta(sha));
+// The patches the synced commit contains.
+const patchMeta = await findPatchCommits(synced);
+const patchCommits = groupPatches(patchMeta);
+if (!patchCommits.length) throw new Error('The synced commit predates the first patch');
+const dropped = droppedPatches(onDiskJson<{ id: string; commits: string[] }[]>('patches.json') ?? [], patchCommits);
+if (dropped.length) await confirmTruncation(dropped);
+
+const meta = new Map(patchMeta.map((m) => [m.sha, m]));
 const patches = buildPatches(patchCommits, meta, synced);
 const patchIds = patches.map((p) => p.id);
+for (const p of patches) console.log(`Patch ${p.id}: ${p.commits.map(short).join(', ')} (${p.title})`);
 
 // Which regulations belong to each patch: those on `champions` at its end.
 // A regulation on disk that no patch has any more would silently vanish, so
@@ -720,7 +696,6 @@ files.push({
     $comment: 'Generated by src/sync.ts (pnpm sync); do not edit by hand.',
     repository: REPO,
     commit: synced,
-    reviewedThrough: REVIEWED_THROUGH,
     tables: manifestTables,
     handlers: { paths: [...HANDLER_SOURCES], commits: [...builtFrom] },
   }),
@@ -762,9 +737,25 @@ for (const { reg, commit, mod } of archives) {
   }
 }
 
-await reportUnreviewed(synced, current.tables, new Set(patches.flatMap((p) => p.commits)));
+const previousCommit = onDiskJson<{ commit: string }>('manifest.json')?.commit ?? null;
+const patchOf = new Map(patches.flatMap((p) => p.commits.map((sha) => [sha, p.id] as const)));
+const upstream: Upstream = previousCommit
+  ? await upstreamChanges(previousCommit, synced, current.tables, patchOf)
+  : { commits: [], unattributed: {}, complete: true };
 
 // ----------------------------------------------------------------- write
 
 writeTree(OUT_DIR, files);
+if (reportDir) {
+  const report: Report = {
+    repository: REPO,
+    previousCommit,
+    commit: synced,
+    changedFiles: changedFiles(before, new Map(files.map((f) => [f.path, f.content]))),
+    upstream,
+  };
+  mkdirSync(reportDir, { recursive: true });
+  writeFileSync(path.join(reportDir, 'report.json'), json(report));
+  writeFileSync(path.join(reportDir, 'report.md'), reportMarkdown(report));
+}
 console.log(`Wrote ${files.length} files to data/ (${apiCalls} GitHub API calls${TOKEN ? '' : ', unauthenticated'})`);

@@ -3,7 +3,7 @@ import { existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, 
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { describe, it } from 'node:test';
-import { entityFiles, writeTree } from '../src/output.ts';
+import { entityFiles, readTree, writeTree } from '../src/output.ts';
 
 describe('entityFiles', () => {
   it('writes one file per entity with its id inside', () => {
@@ -14,6 +14,20 @@ describe('entityFiles', () => {
   it('rejects reserved Windows names and ids outside [a-z0-9]', () => {
     assert.throws(() => entityFiles('items', { aux: [] }), /reserved on Windows/);
     assert.throws(() => entityFiles('items', { 'a-b': [] }), /isn't \[a-z0-9\]\+/);
+  });
+});
+
+describe('readTree', () => {
+  it('reads back what writeTree wrote, and nothing from a missing directory', () => {
+    const root = mkdtempSync(path.join(tmpdir(), 'ps-data-'));
+    try {
+      const dir = path.join(root, 'data');
+      assert.equal(readTree(dir).size, 0);
+      writeTree(dir, [{ path: 'manifest.json', content: 'm' }, { path: 'moves/tackle.json', content: 't' }]);
+      assert.deepEqual(new Map([...readTree(dir)].sort()), new Map([['manifest.json', 'm'], ['moves/tackle.json', 't']]));
+    } finally {
+      rmSync(root, { recursive: true, force: true });
+    }
   });
 });
 
