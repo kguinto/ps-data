@@ -37,6 +37,7 @@ rewrites `data/`.
 | `src/history.ts` | Patch reconstruction, version ranges, pruning |
 | `src/handlers.ts` | Reads handler declarations from upstream `sim/` with the TypeScript parser |
 | `src/report.ts` | The `--report` for CI: changed files, and the upstream patches and fixes behind them |
+| `src/pages.ts` | Reads every page of a GitHub listing |
 | `src/retry.ts` | Repeats downloads that fail for a passing reason |
 | `src/output.ts` | Entity file format, filename checks, swapping the tree into `data/` |
 | `test/*.test.ts` | One test file per `src/` module except `sync.ts` |

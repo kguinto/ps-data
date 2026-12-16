@@ -40,6 +40,7 @@ import {
   type Kind,
 } from './handlers.ts';
 import { entityFiles, json, readTree, writeTree, type OutputFile } from './output.ts';
+import { allPages } from './pages.ts';
 import { droppedPatches, groupPatches, regulationCommits, titleSuggestsPatch, touchesChampionsTable } from './patches.ts';
 import {
   changedFiles,
@@ -297,28 +298,31 @@ interface Compare {
 
 const title = commitTitle;
 
+/** A commit with every file it touched. GitHub lists 300 to a page and 3000 in all; past that, throws. */
 async function commitMeta(sha: string): Promise<CommitMeta> {
   const info = await api<CommitInfo>(`commits/${sha}`);
-  if ((info.files?.length ?? 0) >= 300) warn(`${short(sha)} touches 300+ files; patches.json lists only the first 300`);
+  const files = await allPages(
+    async (page) => (page === 1 ? info : await api<CommitInfo>(`commits/${sha}?page=${page}`)).files ?? [],
+    300,
+    3000,
+  );
   return {
     sha: info.sha,
     message: info.commit.message,
     date: info.commit.committer.date,
     parent: info.parents[0]?.sha,
-    files: (info.files ?? []).map((f) => f.filename),
+    files: files.map((f) => f.filename),
   };
 }
 
 /** Every commit up to `synced` since HISTORY_START that touches `file`, or all of them. Oldest first. */
 async function commitsSince(synced: string, file?: string): Promise<CommitInfo[]> {
-  const out: CommitInfo[] = [];
-  for (let page = 1; ; page++) {
+  const commits = await allPages((page) => {
     const query = new URLSearchParams({ sha: synced, since: HISTORY_START, per_page: '100', page: String(page) });
     if (file) query.set('path', file);
-    const commits = await api<CommitInfo[]>(`commits?${query}`);
-    out.push(...commits);
-    if (commits.length < 100) return out.reverse();
-  }
+    return api<CommitInfo[]>(`commits?${query}`);
+  }, 100);
+  return commits.reverse();
 }
 
 /**
