@@ -13,7 +13,11 @@ export function regulationNames(source: string): Set<string> {
   return new Set([...source.matchAll(REGULATION)].map((m) => m[2]!));
 }
 
-/** The commits that name a regulation for the first time, from formats.ts at each commit, oldest first. */
+/**
+ * The commits that name a regulation for the first time, from formats.ts at
+ * each commit, oldest first. The history must start before the first
+ * regulation was added: any the oldest commit already has are credited to it.
+ */
 export function regulationCommits(history: readonly { sha: string; source: string }[]): Set<string> {
   const seen = new Set<string>();
   const out = new Set<string>();

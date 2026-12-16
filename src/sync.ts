@@ -83,8 +83,9 @@ const OUT_DIR = path.join(ROOT, 'data');
 const REPO = 'smogon/pokemon-showdown';
 
 /**
- * When to start looking for patches: just before Champions was added to
- * Showdown (b555f4d).
+ * When to start looking for patches: just before Champions, and with it the
+ * first regulation, was added to Showdown (b555f4d). Compared with committer
+ * dates, which are set when a commit lands, so later commits can't predate it.
  */
 const HISTORY_START = '2026-04-11T00:00:00Z';
 
