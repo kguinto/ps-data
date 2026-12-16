@@ -33,10 +33,13 @@ jobs:
             Rust crate in `packages/rust` that embeds that data.
 
             Before writing anything:
-            - Read the whole diff with `gh pr diff`. The checkout is shallow, so
-              `git diff` against the base branch fails.
-            - Read the changed files under `test/` and `packages/*/test*/`. Don't ask
-              for a test that already exists.
+            - List the changed files with `gh pr diff --name-only`, then open each one with
+              the Read tool, tests included. Skip generated files under `data/`. Use
+              `gh pr diff` to see what changed, but don't rely on it alone: long output
+              is cut off, and the tests come last. The checkout is shallow, so `git diff`
+              against the base branch fails.
+            - Before saying that a test or a check is missing, search for it with Grep. If
+              it exists, don't raise the point.
             - Read the earlier comments with `gh pr view --comments`. Check each earlier
               point against the current code and drop it if it has been dealt with.
               Don't repeat points that were marked as needing no change.
@@ -52,5 +55,7 @@ jobs:
 
             Use inline comments for specific issues. Finish with one short top-level
             summary comment; if there is nothing worth flagging, say so briefly.
+            End the summary with the changed files you didn't open, other than those
+            under `data/`, or say that you opened them all.
           claude_args: |
             --allowedTools "mcp__github_inline_comment__create_inline_comment,Bash(gh pr comment:*),Bash(gh pr diff:*),Bash(gh pr view:*)"
