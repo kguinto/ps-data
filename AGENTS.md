@@ -46,7 +46,8 @@ rewrites `data/`.
   contains only `data/` and says which upstream commit it was synced at, so
   patch changes stay reviewable as data diffs. When a code change alters the
   output, put both commits in the same PR: CI reruns the sync at
-  `manifest.json`'s `commit` and fails if `data/` differs.
+  `manifest.json`'s `commit` and fails if `data/` differs. Review such a PR
+  commit by commit; the squash merge combines them on `main`.
 - **Read everything from upstream.** The only hand-kept inputs are `PATCHES`,
   `REVIEWED_THROUGH` and `PINNED` in `src/sync.ts`, and `KIND_TYPES` in
   `src/handlers.ts`. Don't add hard-coded lists of moves, species,

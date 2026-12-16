@@ -66,17 +66,22 @@ jobs:
   # Every input is pinned to a SHA, so the rerun is deterministic.
   data:
     name: Generated data (data/)
-    if: github.event_name == 'pull_request'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
         with:
           fetch-depth: 2 # the PR's merge commit and its parents
       # Skipped step by step, not with a `paths` filter: a required workflow
-      # that a filter skips stays pending and blocks the merge.
-      - name: Check whether the PR can affect data/
+      # that a filter skips stays pending and blocks the merge. Pushes to main
+      # always run it: one push can hold several commits, and PRs that pass
+      # separately can disagree once merged.
+      - name: Check whether data/ can be affected
         id: changes
         run: |
+          if [ "$GITHUB_EVENT_NAME" = push ]; then
+            echo "relevant=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
           files=$(git diff --name-only HEAD^1 HEAD -- \
             data src package.json pnpm-lock.yaml .github/workflows/ci.yml)
           echo "relevant=$([ -n "$files" ] && echo true || echo false)" >> "$GITHUB_OUTPUT"
