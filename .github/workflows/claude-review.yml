@@ -32,6 +32,15 @@ jobs:
             into `data/` (TypeScript sync in `src/`, tests in `test/`) and ships a typed
             Rust crate in `packages/rust` that embeds that data.
 
+            Before writing anything:
+            - Read the whole diff with `gh pr diff`. The checkout is shallow, so
+              `git diff` against the base branch fails.
+            - Read the changed files under `test/` and `packages/*/test*/`. Don't ask
+              for a test that already exists.
+            - Read the earlier comments with `gh pr view --comments`. Check each earlier
+              point against the current code and drop it if it has been dealt with.
+              Don't repeat points that were marked as needing no change.
+
             Focus on:
             - Correctness bugs and edge cases, especially in data parsing and sync logic
             - Drift between `data/`, the TypeScript code and the Rust types
