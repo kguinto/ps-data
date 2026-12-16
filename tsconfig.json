@@ -14,5 +14,5 @@
     "moduleResolution": "NodeNext",
     "types": ["node"]
   },
-  "include": ["src", "test"]
+  "include": ["src", "test", "packages/parity.ts"]
 }
